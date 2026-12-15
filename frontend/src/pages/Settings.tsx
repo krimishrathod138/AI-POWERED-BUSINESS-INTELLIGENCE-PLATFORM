@@ -32,12 +32,14 @@ export default function Settings() {
         </Card>
         <Card title={<span className="flex items-center gap-2"><Bot className="h-4 w-4" /> AI provider</span>} subtitle="Configured on the server via environment variables (AI_PROVIDER, OLLAMA_URL, OLLAMA_MODEL).">
           {ai.isLoading ? <Spinner /> : ai.data && (
-            <dl className="grid sm:grid-cols-2 gap-3 text-sm">
-              <div><dt className="text-muted text-xs">Provider</dt><dd>{ai.data.provider}</dd></div>
-              <div><dt className="text-muted text-xs">Status</dt><dd>{ai.data.available ? <Badge tone="green">Online</Badge> : <Badge tone="gray">Offline</Badge>}</dd></div>
-              <div><dt className="text-muted text-xs">Model</dt><dd>{ai.data.model ?? '—'}</dd></div>
-              <div><dt className="text-muted text-xs">Fallback</dt><dd>{ai.data.fallback}</dd></div>
-              {ai.data.reason && <div className="sm:col-span-2 text-xs text-muted">{ai.data.reason}</div>}
+            <div className="grid gap-3 text-sm">
+              <dl className="grid sm:grid-cols-2 gap-3">
+                <div><dt className="text-muted text-xs">Provider</dt><dd>{ai.data.provider}</dd></div>
+                <div><dt className="text-muted text-xs">Status</dt><dd>{ai.data.available ? <Badge tone="green">Online</Badge> : <Badge tone="gray">Offline</Badge>}</dd></div>
+                <div><dt className="text-muted text-xs">Model</dt><dd>{ai.data.model ?? '—'}</dd></div>
+                <div><dt className="text-muted text-xs">Fallback</dt><dd>{ai.data.fallback}</dd></div>
+              </dl>
+              {ai.data.reason && <p className="sm:col-span-2 text-xs text-muted">{ai.data.reason}</p>}
               {!ai.data.available && (
                 <div className="sm:col-span-2 text-xs rounded-md bg-surface2 p-3">
                   To enable natural-language answers from a local model, install <a className="text-accent-600 dark:text-accent-300 underline" href="https://ollama.com" target="_blank" rel="noreferrer">Ollama</a> and run
@@ -45,7 +47,7 @@ export default function Settings() {
                   <ul className="list-disc pl-5 mt-1">{(ai.data.supported_questions ?? []).map((q: string) => <li key={q}>{q}</li>)}</ul>
                 </div>
               )}
-            </dl>
+            </div>
           )}
         </Card>
         <Card title="Data & privacy">

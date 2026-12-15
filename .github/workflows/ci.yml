@@ -140,6 +140,37 @@ jobs:
         if: always()
         run: docker compose down -v
 
+  single-container:
+    name: Single container (Render / Spaces image)
+    runs-on: ubuntu-latest
+    needs: [backend, frontend]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: docker build -f deploy/container/Dockerfile -t insightiq-single .
+      - name: Run like Render (PORT injected, no SECRET_KEY)
+        run: docker run -d --name app -e PORT=10000 -p 10000:10000 insightiq-single
+      - name: Smoke test
+        run: |
+          set -euo pipefail
+          B=http://127.0.0.1:10000
+          for i in $(seq 1 60); do curl -fsS $B/api/health >/dev/null 2>&1 && break; sleep 2; done
+          curl -fsS $B/api/health | grep -q '"status":"ok"'
+          curl -fsS $B/ | grep -qi '<div id="root">'
+          curl -fsS $B/app/datasets | grep -qi '<div id="root">'
+          test "$(curl -s -o /dev/null -w '%{http_code}' $B/api/v1/nope)" = 404
+          EMAIL="ci.$(date +%s)@example.com"
+          curl -fsS -X POST $B/api/v1/auth/register -H 'Content-Type: application/json' \
+            -d "{\"email\":\"$EMAIL\",\"full_name\":\"CI Smoke\",\"password\":\"CiSmokePass1\"}" >/dev/null
+          curl -fsS -X POST $B/api/v1/auth/login -H 'Content-Type: application/json' \
+            -d "{\"email\":\"$EMAIL\",\"password\":\"CiSmokePass1\"}" | grep -q access_token
+          echo "Single container OK"
+      - name: Summarise failure as annotations
+        if: failure()
+        run: |
+          tail_text=$(docker logs --tail 30 app 2>&1 | sed 's/%/%25/g' | sed ':a;N;$!ba;s/\n/%0A/g')
+          echo "::error title=single-container logs::$tail_text"
+
   e2e:
     name: End-to-end (${{ matrix.browser }})
     runs-on: ubuntu-latest
