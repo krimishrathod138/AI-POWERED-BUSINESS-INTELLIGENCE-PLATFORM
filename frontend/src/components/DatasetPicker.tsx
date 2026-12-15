@@ -10,7 +10,7 @@ export function DatasetPicker({ value, onChange, label = 'Dataset', filter }: {
   if (!isLoading && ready.length === 0) {
     return (
       <div className="text-sm text-muted flex items-center gap-2">
-        <Database className="h-4 w-4" /> No ready datasets. <Link className="text-indigo-600 dark:text-indigo-300 font-medium" to="/app/upload">Upload data</Link>
+        <Database className="h-4 w-4" /> No ready datasets. <Link className="text-accent-600 dark:text-accent-300 font-medium" to="/app/upload">Upload data</Link>
       </div>
     )
   }

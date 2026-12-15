@@ -48,8 +48,8 @@ export default function Workspaces() {
         <div className="grid lg:grid-cols-3 gap-4">
           <div className="space-y-3">
             {workspaces.map((w) => (
-              <button key={w.id} onClick={() => select(w.id)} className={`card w-full text-left p-4 transition-shadow hover:shadow-pop ${w.id === wsId ? 'ring-2 ring-indigo-500' : ''}`}>
-                <div className="flex items-center justify-between gap-2"><span className="font-semibold truncate">{w.name}</span><Badge tone="indigo">{w.my_role.replace('_', ' ')}</Badge></div>
+              <button key={w.id} onClick={() => select(w.id)} className={`card w-full text-left p-4 transition-shadow hover:border-fg/60 ${w.id === wsId ? 'ring-2 ring-accent-500' : ''}`}>
+                <div className="flex items-center justify-between gap-2"><span className="font-semibold truncate">{w.name}</span><Badge tone="accent">{w.my_role.replace('_', ' ')}</Badge></div>
                 {w.description && <p className="text-xs text-muted mt-1 line-clamp-2">{w.description}</p>}
                 <div className="flex gap-4 mt-3 text-xs text-muted"><span>{w.dataset_count} datasets</span><span>{w.dashboard_count} dashboards</span><span>{w.member_count} members</span></div>
               </button>
@@ -70,7 +70,7 @@ export default function Workspaces() {
                       <div className="divide-y divide-line">
                         {members.data?.map((m) => (
                           <div key={m.id} className="flex flex-wrap items-center gap-3 py-3">
-                            <span className="h-8 w-8 rounded-full bg-surface2 grid place-items-center text-sm font-semibold">{m.full_name[0]}</span>
+                            <span className="h-8 w-8 rounded-[3px] bg-surface2 grid place-items-center text-sm font-semibold">{m.full_name[0]}</span>
                             <div className="flex-1 min-w-0"><div className="text-sm font-medium truncate">{m.full_name}</div><div className="text-xs text-muted truncate">{m.email}</div></div>
                             {isAdmin ? (
                               <select className="input py-1 w-auto" value={m.role} aria-label={`Role for ${m.email}`} onChange={(e) => setRole.mutate({ id: m.id, role: e.target.value as Role })}>

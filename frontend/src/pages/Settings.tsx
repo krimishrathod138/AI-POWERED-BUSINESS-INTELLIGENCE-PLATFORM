@@ -24,7 +24,7 @@ export default function Settings() {
           <div className="grid grid-cols-3 gap-2 max-w-md">
             {opts.map((o) => (
               <button key={o.v} onClick={() => choose(o.v)} aria-pressed={pref === o.v}
-                className={`rounded-lg border p-3 flex flex-col items-center gap-1 text-sm ${pref === o.v ? 'border-indigo-500 ring-1 ring-indigo-500 bg-indigo-500/5' : 'border-line hover:border-indigo-300'}`}>
+                className={`rounded-lg border p-3 flex flex-col items-center gap-1 text-sm ${pref === o.v ? 'border-accent-500 ring-1 ring-accent-500 bg-accent-500/5' : 'border-line hover:border-accent-300'}`}>
                 <o.icon className="h-5 w-5" />{o.label}
               </button>
             ))}
@@ -34,13 +34,13 @@ export default function Settings() {
           {ai.isLoading ? <Spinner /> : ai.data && (
             <dl className="grid sm:grid-cols-2 gap-3 text-sm">
               <div><dt className="text-muted text-xs">Provider</dt><dd>{ai.data.provider}</dd></div>
-              <div><dt className="text-muted text-xs">Status</dt><dd>{ai.data.available ? <Badge tone="green">Online</Badge> : <Badge tone="amber">Offline</Badge>}</dd></div>
+              <div><dt className="text-muted text-xs">Status</dt><dd>{ai.data.available ? <Badge tone="green">Online</Badge> : <Badge tone="gray">Offline</Badge>}</dd></div>
               <div><dt className="text-muted text-xs">Model</dt><dd>{ai.data.model ?? '—'}</dd></div>
               <div><dt className="text-muted text-xs">Fallback</dt><dd>{ai.data.fallback}</dd></div>
               {ai.data.reason && <div className="sm:col-span-2 text-xs text-muted">{ai.data.reason}</div>}
               {!ai.data.available && (
                 <div className="sm:col-span-2 text-xs rounded-md bg-surface2 p-3">
-                  To enable natural-language answers from a local model, install <a className="text-indigo-600 dark:text-indigo-300 underline" href="https://ollama.com" target="_blank" rel="noreferrer">Ollama</a> and run
+                  To enable natural-language answers from a local model, install <a className="text-accent-600 dark:text-accent-300 underline" href="https://ollama.com" target="_blank" rel="noreferrer">Ollama</a> and run
                   <code className="mx-1 px-1 rounded bg-surface">ollama pull {ai.data.model || 'llama3.1:8b'}</code>. Until then the deterministic engine answers the supported question types:
                   <ul className="list-disc pl-5 mt-1">{(ai.data.supported_questions ?? []).map((q: string) => <li key={q}>{q}</li>)}</ul>
                 </div>

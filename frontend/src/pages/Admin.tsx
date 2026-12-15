@@ -62,7 +62,7 @@ export default function Admin() {
                 <DataTable columns={['name', 'email', 'role', 'status', 'last_login', 'created', 'actions']}
                   rows={users.data!.items.map((u) => ({ id: u.id, name: u.full_name, email: u.email, role: u.role, status: u.is_active, last_login: fmtDate(u.last_login_at, true), created: fmtDate(u.created_at), actions: u.id }))}
                   render={{
-                    role: (v: string) => <Badge tone={v === 'super_admin' ? 'indigo' : 'gray'}>{v === 'super_admin' ? 'Super admin' : 'User'}</Badge>,
+                    role: (v: string) => <Badge tone={v === 'super_admin' ? 'accent' : 'gray'}>{v === 'super_admin' ? 'Super admin' : 'User'}</Badge>,
                     status: (v: boolean) => <Badge tone={v ? 'green' : 'red'}>{v ? 'Active' : 'Disabled'}</Badge>,
                     actions: (id: string) => {
                       const u = users.data!.items.find((x) => x.id === id)!

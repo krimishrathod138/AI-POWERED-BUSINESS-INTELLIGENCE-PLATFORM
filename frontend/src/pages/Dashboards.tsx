@@ -59,8 +59,8 @@ export default function Dashboards() {
         : (
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {list.data.map((d) => (
-              <div key={d.id} className="card p-4 flex flex-col hover:shadow-pop transition-shadow">
-                <Link to={`/app/dashboards/${d.id}`} className="font-semibold hover:text-indigo-600 dark:hover:text-indigo-300 truncate">{d.name}</Link>
+              <div key={d.id} className="card p-4 flex flex-col hover:border-fg/60 transition-shadow">
+                <Link to={`/app/dashboards/${d.id}`} className="font-semibold hover:text-accent-600 dark:hover:text-accent-300 truncate">{d.name}</Link>
                 <p className="text-sm text-muted mt-1 line-clamp-2 min-h-[2.5rem]">{d.description || 'No description'}</p>
                 <div className="flex items-center justify-between mt-3 text-xs text-muted">
                   <span>{d.widget_count} widgets · updated {fmtDate(d.updated_at)}</span>

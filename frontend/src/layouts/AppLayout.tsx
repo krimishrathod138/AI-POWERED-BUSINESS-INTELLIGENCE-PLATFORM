@@ -63,7 +63,7 @@ function WorkspaceSwitcher() {
   return (
     <label className="relative flex items-center gap-2 min-w-0">
       <FolderKanban className="h-4 w-4 text-muted shrink-0" aria-hidden />
-      <select aria-label="Active workspace" className="input py-1.5 pr-8 max-w-[220px] appearance-none" value={current?.id ?? ''} onChange={(e) => select(e.target.value)}>
+      <select aria-label="Active workspace" className="input py-1.5 pr-8 max-w-[280px] appearance-none" value={current?.id ?? ''} onChange={(e) => select(e.target.value)}>
         {workspaces.map((w) => <option key={w.id} value={w.id}>{w.name}</option>)}
       </select>
       <ChevronDown className="h-3.5 w-3.5 absolute right-2.5 text-muted pointer-events-none" aria-hidden />
@@ -85,20 +85,20 @@ export function AppLayout() {
 
   const sidebar = (mobile: boolean) => (
     <nav className="flex flex-col h-full" aria-label="Main">
-      <div className={clsx('flex items-center h-16 px-4 border-b border-white/10', collapsed && !mobile ? 'justify-center' : 'justify-between')}>
+      <div className={clsx('flex items-center h-16 px-5 border-b border-white/10', collapsed && !mobile ? 'justify-center' : 'justify-between')}>
         <Link to="/app" className="flex items-center gap-2 text-white"><Logo compact={collapsed && !mobile} /></Link>
         {mobile && <button className="text-white/70 hover:text-white" onClick={() => setMobileOpen(false)} aria-label="Close menu"><X className="h-5 w-5" /></button>}
       </div>
-      <div className="flex-1 overflow-y-auto py-3">
+      <div className="flex-1 overflow-y-auto py-3 [scrollbar-color:rgba(255,255,255,.2)_transparent]">
         {NAV.map((g) => (
           <div key={g.section} className="mb-3">
-            {(!collapsed || mobile) && <div className="px-5 pb-1 text-[10px] font-semibold tracking-widest uppercase text-white/60">{g.section}</div>}
+            {(!collapsed || mobile) && <div className="px-5 pt-2 pb-1.5 text-[10.5px] font-semibold tracking-[0.14em] uppercase text-[#A9C4B8]">{g.section}</div>}
             {g.items.filter((i) => !('admin' in i && i.admin) || user?.role === 'super_admin').map((i) => (
               <NavLink key={i.to} to={i.to} end={'end' in i ? i.end : false} title={i.label}
-                className={({ isActive }) => clsx('mx-2 flex items-center gap-3 rounded-lg px-3 py-2 text-sm transition-colors',
+                className={({ isActive }) => clsx('mx-2 flex items-center gap-3 rounded-[3px] px-3 py-[7px] text-[13.5px] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70',
                   collapsed && !mobile && 'justify-center',
-                  isActive ? 'bg-white/10 text-white font-medium shadow-[inset_2px_0_0_#22d3ee]' : 'text-white/65 hover:text-white hover:bg-white/5')}>
-                <i.icon className="h-4 w-4 shrink-0" aria-hidden />
+                  isActive ? 'bg-[#E7EEE9] text-rail font-semibold' : 'text-white/75 hover:text-white hover:bg-white/[0.07]')}>
+                <i.icon className="h-4 w-4 shrink-0" strokeWidth={1.75} aria-hidden />
                 {(!collapsed || mobile) && <span className="truncate">{i.label}</span>}
               </NavLink>
             ))}
@@ -106,7 +106,7 @@ export function AppLayout() {
         ))}
       </div>
       {!mobile && (
-        <button className="flex items-center justify-center gap-2 h-11 border-t border-white/10 text-white/60 hover:text-white text-xs" onClick={() => setCollapsed(!collapsed)}
+        <button className="flex items-center justify-center gap-2 h-11 border-t border-white/10 text-white/70 hover:text-white text-xs" onClick={() => setCollapsed(!collapsed)}
           aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}>
           {collapsed ? <ChevronsRight className="h-4 w-4" /> : <><ChevronsLeft className="h-4 w-4" /> Collapse</>}
         </button>
@@ -116,27 +116,27 @@ export function AppLayout() {
 
   return (
     <div className="flex h-full">
-      <aside className={clsx('hidden lg:flex flex-col shrink-0 bg-navy-900 dark:bg-[#0a1020] border-r border-navy-950 transition-[width] duration-200', collapsed ? 'w-[72px]' : 'w-64')}>
+      <aside className={clsx('hidden lg:flex flex-col shrink-0 bg-rail border-r border-black/20 transition-[width] duration-200', collapsed ? 'w-[72px]' : 'w-[232px]')}>
         {sidebar(false)}
       </aside>
       {mobileOpen && (
         <div className="lg:hidden fixed inset-0 z-40">
           <div className="absolute inset-0 bg-black/50" onClick={() => setMobileOpen(false)} />
-          <aside className="absolute inset-y-0 left-0 w-72 bg-navy-900 shadow-pop animate-fadein">{sidebar(true)}</aside>
+          <aside className="absolute inset-y-0 left-0 w-72 bg-rail shadow-pop animate-fadein">{sidebar(true)}</aside>
         </div>
       )}
       <div className="flex-1 flex flex-col min-w-0">
-        <header className="h-16 shrink-0 bg-surface/90 backdrop-blur border-b border-line flex items-center gap-3 px-4 sm:px-6 sticky top-0 z-30">
+        <header className="h-16 shrink-0 bg-page border-b border-line flex items-center gap-3 px-4 sm:px-8 sticky top-0 z-30">
           <button className="lg:hidden btn-ghost p-2 -ml-2" onClick={() => setMobileOpen(true)} aria-label="Open menu"><Menu className="h-5 w-5" /></button>
           <WorkspaceSwitcher />
-          {current && <span className="hidden md:inline chip bg-surface2 text-muted capitalize">{current.my_role.replace('_', ' ')}</span>}
+          {current && <span className="hidden md:inline chip bg-surface2 text-muted">{current.my_role.replace('_', ' ')}</span>}
           <div className="flex-1" />
-          <Link to="/app/ai" className="hidden sm:inline-flex btn-secondary py-1.5"><Bot className="h-4 w-4 text-indigo-500" /> Ask AI</Link>
+          <Link to="/app/ai" className="hidden sm:inline-flex btn-secondary py-1.5"><Bot className="h-4 w-4" strokeWidth={1.75} /> Ask AI</Link>
           <ThemeToggle />
           <div className="relative">
-            <button className="flex items-center gap-2 rounded-full pl-1 pr-2 py-1 hover:bg-surface2" onClick={() => setMenu(!menu)} aria-haspopup="menu" aria-expanded={menu}>
+            <button className="flex items-center gap-2 rounded-[3px] pl-1 pr-2 py-1 hover:bg-fg/[0.06] focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-500" onClick={() => setMenu(!menu)} aria-haspopup="menu" aria-expanded={menu}>
               {/* Accessible name = visible name + "account menu" (WCAG 2.5.3 label in name). */}
-              <span aria-hidden="true" className="h-8 w-8 rounded-full bg-indigo-600 text-white grid place-items-center text-sm font-semibold">{user?.full_name?.[0]?.toUpperCase()}</span>
+              <span aria-hidden="true" className="h-8 w-8 rounded-[3px] bg-rail text-white grid place-items-center text-sm font-semibold">{user?.full_name?.[0]?.toUpperCase()}</span>
               <span className="hidden md:block text-sm font-medium max-w-[140px] truncate">{user?.full_name}</span>
               <span className="sr-only">account menu</span>
             </button>
@@ -155,7 +155,7 @@ export function AppLayout() {
           </div>
         </header>
         <main className="flex-1 overflow-y-auto">
-          <div className="max-w-[1500px] mx-auto px-4 sm:px-6 py-6 animate-fadein" key={loc.pathname}>
+          <div className="max-w-[1500px] mx-auto px-4 sm:px-8 py-7 animate-fadein" key={loc.pathname}>
             <Outlet />
           </div>
         </main>

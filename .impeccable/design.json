@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "title": "Design System: InsightIQ",
+  "extensions": {
+    "colorMeta": {
+      "paper": { "role": "neutral", "displayName": "Paper", "canonical": "rgb(244 245 241)", "cssVar": "--page", "night": "#0C1310", "tonalRamp": ["#0C1411", "#26302B", "#3B443E", "#6E786F", "#9AA39C", "#C7CDC4", "#DFE3DB", "#F4F5F1"] },
+      "sheet": { "role": "neutral", "displayName": "Sheet", "canonical": "rgb(251 251 248)", "cssVar": "--surface", "night": "#131D19", "tonalRamp": ["#0C1411", "#26302B", "#3B443E", "#6E786F", "#9AA39C", "#C7CDC4", "#EEF0EA", "#FBFBF8"] },
+      "sheet-recessed": { "role": "neutral", "displayName": "Recessed Sheet", "canonical": "rgb(236 239 232)", "cssVar": "--surface-2", "night": "#1A2621" },
+      "hairline": { "role": "neutral", "displayName": "Hairline", "canonical": "rgb(211 216 207)", "cssVar": "--line", "night": "#2C3A33" },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "rgb(24 33 28)", "cssVar": "--fg", "night": "#E4EAE5", "tonalRamp": ["#151E1A", "#26302B", "#3B443E", "#535C56", "#6E786F", "#9AA39C", "#C7CDC4", "#EEF0EA"] },
+      "ink-muted": { "role": "neutral", "displayName": "Muted Ink", "canonical": "rgb(83 92 86)", "cssVar": "--muted", "night": "#9AA8A0" },
+      "rail-green": { "role": "primary", "displayName": "Rail Green", "canonical": "rgb(14 59 46)", "cssVar": "--rail", "night": "#0C2E24", "tonalRamp": ["#082319", "#0E3B2E", "#164A39", "#235C48", "#3F7A63", "#6C9E88", "#9DBFAF", "#EAF2EE"] },
+      "rail-active": { "role": "primary", "displayName": "Rail Active", "canonical": "#E7EEE9" },
+      "rail-label": { "role": "primary", "displayName": "Rail Label", "canonical": "#A9C4B8" },
+      "ledger-green": { "role": "primary", "displayName": "Ledger Green", "canonical": "#1F6149", "night": "#7BB597", "tonalRamp": ["#071C15", "#113E2F", "#174E3B", "#1F6149", "#2D7A5D", "#4C9776", "#A8CFB9", "#EDF5F0"] },
+      "focus-green": { "role": "primary", "displayName": "Focus Green", "canonical": "#2D7A5D" },
+      "series-green": { "role": "primary", "displayName": "Series Green", "canonical": "#1F8A63", "night": "#2BA676", "tonalRamp": ["#0E4E37", "#1C6C4D", "#2E8A64", "#55A783", "#86C3A6", "#B5DCC8", "#D0EADA", "#ECF6F0"] },
+      "note-vermilion": { "role": "secondary", "displayName": "Note Vermilion", "canonical": "rgb(180 68 28)", "cssVar": "--note", "night": "#E8805A", "tonalRamp": ["#3A160A", "#5E2310", "#863217", "#B4441C", "#D2643A", "#E8805A", "#F3B49B", "#FBEAE2"] },
+      "caveat-amber": { "role": "secondary", "displayName": "Caveat Amber", "canonical": "rgb(176 122 14)", "cssVar": "--warn", "night": "#E2AC42", "tonalRamp": ["#4F350A", "#6B470B", "#86590A", "#A8720C", "#C98A12", "#E0B451", "#F5E5BD", "#FBF4E3"] },
+      "caveat-amber-text": { "role": "secondary", "displayName": "Caveat Amber Text", "canonical": "#6B470B", "night": "#E0B451" },
+      "caveat-amber-wash": { "role": "secondary", "displayName": "Caveat Amber Wash", "canonical": "#FBF4E3" },
+      "gain-green": { "role": "neutral", "displayName": "Gain Green", "canonical": "#176D4E", "night": "#4FB07E", "tonalRamp": ["#11533C", "#176D4E", "#1F8A63", "#2BA676", "#4FB07E", "#7CC39C", "#D0EADA", "#ECF6F0"] },
+      "loss-red": { "role": "neutral", "displayName": "Loss Red", "canonical": "#B23A2E", "night": "#DB6E5A", "tonalRamp": ["#4A1813", "#76261F", "#952F25", "#B23A2E", "#C9483A", "#DB6E5A", "#F5D3CC", "#FBEDEA"] },
+      "neutral-other": { "role": "neutral", "displayName": "Other Grey", "canonical": "#9AA39C" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The headline figure only, one per page; 56px base, 72px at sm, 84px at xl." },
+      "hero": { "displayName": "Hero", "purpose": "Landing headline (40px base, 56px at sm); auth panel steps to 34px." },
+      "headline": { "displayName": "Headline", "purpose": "Page titles (26px base, 30px at sm), followed by a muted basis line, never preceded by a kicker." },
+      "figure": { "displayName": "Figure", "purpose": "KPI strip values, tabular." },
+      "title": { "displayName": "Title", "purpose": "Unboxed section heads; boxed card heads 13.5px; modal heads 16px." },
+      "body": { "displayName": "Body", "purpose": "Tables, forms, buttons." },
+      "note": { "displayName": "Note", "purpose": "Note bodies in the Notes margin." },
+      "source": { "displayName": "Source", "purpose": "The source line that closes every dashboard section." },
+      "caption": { "displayName": "Caption", "purpose": "KPI and table-column captions, Notes heading; labels 0.1em, chips 0.06em, rail group labels 10.5px at 0.14em." }
+    },
+    "shadows": [
+      { "name": "card", "value": "none", "purpose": "Panels on the page are flat." },
+      { "name": "pop", "value": "0 12px 32px -12px rgba(12, 28, 22, 0.32), 0 2px 6px rgba(12, 28, 22, 0.08)", "purpose": "Overlays only: modal, account menu, toast, mobile rail drawer." },
+      { "name": "chart-tooltip", "value": "0 6px 18px rgba(14,30,24,.14)", "purpose": "ECharts tooltip, with 3px corners and an ink border." },
+      { "name": "specimen-lift", "value": "0 24px 60px -28px rgba(0,0,0,.6)", "purpose": "The paper report specimen on the rail-green landing hero; that object only." }
+    ],
+    "motion": [
+      { "name": "fadein", "value": "fadein .28s cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Route content, overlays and menus: opacity 0 to 1 with a 3px rise." },
+      { "name": "colors", "value": "150ms", "purpose": "Button and control colour transitions." },
+      { "name": "note-highlight", "value": "200ms", "purpose": "Note wash when its key is hovered or focused." },
+      { "name": "rail-width", "value": "width 200ms", "purpose": "Rail collapse between 232px and 72px." },
+      { "name": "reduced-motion", "value": "0.01ms", "purpose": "prefers-reduced-motion clamps all animation and transition durations." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px", "purpose": "Rail appears; below it the rail is a drawer." },
+      { "name": "xl", "value": "1280px", "purpose": "Notes move into the 288px right margin." }
+    ],
+    "charts": {
+      "categoricalLight": ["#1F8A63", "#2F75D6", "#DA6624", "#7A55D8", "#0E98B0", "#B0702A", "#D9579A", "#6D9C1F"],
+      "categoricalDark": ["#2BA676", "#4A8AE8", "#E5733A", "#9478EA", "#22AFC6", "#C9863C", "#E46AA6", "#7CA52C"],
+      "other": "#9AA39C",
+      "sequentialGreen": ["#DCEFE5", "#B5DCC8", "#86C3A6", "#55A783", "#2E8A64", "#1C6C4D", "#0E4E37"],
+      "status": { "good": "#1F8A63", "warning": "#C98A12", "serious": "#DA6624", "critical": "#C2362F" },
+      "chromeLight": { "surface": "#FBFBF8", "text": "#18211C", "muted": "#535C56", "grid": "#E3E6DF", "axis": "#B9BFB5" },
+      "chromeDark": { "surface": "#131D19", "text": "#E4EAE5", "muted": "#9AA8A0", "grid": "#24312B", "axis": "#3C4A43" },
+      "forecast": "Actual solid 2px; 'Forecast (estimate)' dashed 2px with a 15% interval band; holdout dotted."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Solid ink action; one per view, top right of the page header.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Generate report</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 3px; padding: 8px 14px; font: 600 14px/20px 'Libre Franklin', system-ui, sans-serif; cursor: pointer; transition: background-color 150ms, color 150ms; } .ds-btn:focus { outline: none; } .ds-btn:focus-visible { box-shadow: 0 0 0 2px #F4F5F1, 0 0 0 4px #2D7A5D; } .ds-btn:disabled { opacity: .5; cursor: not-allowed; } .ds-btn-primary { background: #18211C; color: #F4F5F1; border: 1px solid #18211C; } .ds-btn-primary:hover { background: rgba(24,33,28,.85); } .ds-btn-primary:active { background: #18211C; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Outlined ink action beside the primary.",
+      "html": "<button class=\"ds-btn-secondary\">Upload</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; gap: 8px; border-radius: 3px; padding: 8px 14px; font: 600 14px/20px 'Libre Franklin', system-ui, sans-serif; background: transparent; color: #18211C; border: 1px solid rgba(24,33,28,.7); cursor: pointer; transition: background-color 150ms; } .ds-btn-secondary:hover { background: rgba(24,33,28,.06); } .ds-btn-secondary:active { background: rgba(24,33,28,.1); } .ds-btn-secondary:focus { outline: none; } .ds-btn-secondary:focus-visible { box-shadow: 0 0 0 2px #F4F5F1, 0 0 0 4px #2D7A5D; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Muted text action for icon buttons and in-section links.",
+      "html": "<button class=\"ds-btn-ghost\">All insights</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; gap: 8px; border-radius: 3px; padding: 8px 14px; font: 500 14px/20px 'Libre Franklin', system-ui, sans-serif; background: transparent; color: #535C56; border: 0; cursor: pointer; transition: background-color 150ms, color 150ms; } .ds-btn-ghost:hover { color: #18211C; background: rgba(24,33,28,.06); } .ds-btn-ghost:active { background: rgba(24,33,28,.1); } .ds-btn-ghost:focus { outline: none; } .ds-btn-ghost:focus-visible { box-shadow: 0 0 0 2px #F4F5F1, 0 0 0 4px #2D7A5D; }"
+    },
+    {
+      "name": "Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Sheet field under a tracked caption label.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-label\">Email</span><input class=\"ds-input\" type=\"email\" placeholder=\"name@company.com\"></label>",
+      "css": ".ds-field { display: block; font-family: 'Libre Franklin', system-ui, sans-serif; } .ds-label { display: block; margin-bottom: 6px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: #535C56; } .ds-input { width: 100%; box-sizing: border-box; border-radius: 3px; border: 1px solid #D3D8CF; background: #FBFBF8; padding: 8px 12px; font: 400 14px/20px inherit; font-family: inherit; color: #18211C; caret-color: #1F6149; transition: border-color 150ms, box-shadow 150ms; } .ds-input::placeholder { color: rgba(83,92,86,.8); } .ds-input:hover { border-color: #C7CDC4; } .ds-input:focus, .ds-input:focus-visible { outline: none; border-color: #1F6149; box-shadow: 0 0 0 2px rgba(45,122,93,.25); }"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Small tracked label; grey default, amber only for data-quality caveats.",
+      "html": "<span class=\"ds-chip\">medium</span> <span class=\"ds-chip ds-chip-caveat\">missing values</span>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 4px; border-radius: 2px; padding: 2px 6px; font: 600 11px/16px 'Libre Franklin', system-ui, sans-serif; text-transform: uppercase; letter-spacing: .06em; background: #EEF0EA; color: #3B443E; } .ds-chip-caveat { background: #FBF4E3; color: #6B470B; }"
+    },
+    {
+      "name": "Report Section",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Unboxed dashboard section: title over an ink rule, content, closing source line.",
+      "html": "<section class=\"ds-section\"><header class=\"ds-section-head\"><h2>Spend by category</h2><p>Top 8 of 14, the rest as Other</p></header><div class=\"ds-section-body\">Marketing 412,300 · 31%</div><p class=\"ds-source\">Source: Expenses.xlsx v2 · 4,812 rows</p></section>",
+      "css": ".ds-section { font-family: 'Libre Franklin', system-ui, sans-serif; color: #18211C; font-variant-numeric: tabular-nums; } .ds-section-head { padding-bottom: 10px; border-bottom: 1px solid #18211C; } .ds-section-head h2 { margin: 0; font-size: 15px; font-weight: 600; } .ds-section-head p { margin: 2px 0 0; font-size: 12px; color: #535C56; } .ds-section-body { padding-top: 16px; font-size: 14px; } .ds-source { margin: 12px 0 0; padding-top: 8px; border-top: 1px solid #D3D8CF; font-size: 11.5px; color: #535C56; }"
+    },
+    {
+      "name": "KPI Figure",
+      "kind": "custom",
+      "refersTo": "kpi-figure",
+      "description": "A figure in the report strip: 2px ink rule, caption, tabular value, signed delta with arrow.",
+      "html": "<div class=\"ds-kpi\"><span class=\"ds-caption\">Gross margin</span><div class=\"ds-kpi-value\">32.4%</div><span class=\"ds-delta\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" aria-hidden=\"true\"><path d=\"M7 17 17 7M7 7h10v10\"/></svg>+2.1%<span class=\"ds-delta-label\">MoM</span></span></div>",
+      "css": ".ds-kpi { display: flex; flex-direction: column; gap: 4px; border-top: 2px solid #18211C; padding: 12px 0 4px; font-family: 'Libre Franklin', system-ui, sans-serif; color: #18211C; font-variant-numeric: tabular-nums; } .ds-caption { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: #535C56; } .ds-kpi-value { font-size: 26px; font-weight: 600; letter-spacing: -.02em; line-height: 1.25; } .ds-delta { display: inline-flex; align-items: center; gap: 2px; font-size: 12px; font-weight: 600; color: #176D4E; } .ds-delta-label { margin-left: 4px; font-weight: 400; color: #535C56; }"
+    },
+    {
+      "name": "Note Key and Notes",
+      "kind": "custom",
+      "refersTo": "note-key",
+      "description": "Signature: vermilion superscript key linked to a numbered note; hover or focus on either highlights the pair.",
+      "html": "<div class=\"ds-notes-demo\"><div class=\"ds-figure\">2.4M<a href=\"#ds-note-1\" class=\"ds-note-key\" aria-label=\"Note 1\">1</a></div><aside class=\"ds-notes\"><h2 class=\"ds-notes-title\">Notes</h2><ol><li id=\"ds-note-1\" class=\"ds-note\"><span class=\"ds-note-n\">1</span><div><strong>Basis of figures</strong><div class=\"ds-note-body\">Sum of revenue across 18,204 rows of Sales_Report (v3).</div></div></li></ol></aside></div>",
+      "css": ".ds-notes-demo { font-family: 'Libre Franklin', system-ui, sans-serif; color: #18211C; font-variant-numeric: tabular-nums; } .ds-figure { font-size: 84px; font-weight: 600; line-height: .9; letter-spacing: -.04em; } .ds-note-key { display: inline-flex; justify-content: center; min-width: 1.1em; margin-left: 4px; padding: 0 2px; border-radius: 2px; vertical-align: super; font-size: 17px; font-weight: 700; line-height: 1; letter-spacing: 0; color: #B4441C; text-decoration: none; outline: none; transition: background-color 150ms, color 150ms; } .ds-note-key:hover, .ds-note-key:focus-visible, .ds-note-key:active { background: #B4441C; color: #FBFBF8; } .ds-note-key:focus-visible { box-shadow: 0 0 0 2px rgba(180,68,28,.6); } .ds-notes { margin-top: 24px; max-width: 288px; background: #FBFBF8; border: 1px solid #D3D8CF; padding: 16px 20px 8px; } .ds-notes-title { margin: 0; padding-bottom: 10px; border-bottom: 1px solid #18211C; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; } .ds-notes ol { margin: 0; padding: 0; list-style: none; } .ds-note { display: grid; grid-template-columns: 22px 1fr; padding: 12px 0; border-bottom: 1px solid #D3D8CF; font-size: 12.5px; line-height: 1.625; transition: background-color 200ms; } .ds-note:hover { background: rgba(180,68,28,.07); } .ds-note-n { font-weight: 700; color: #B4441C; } .ds-note strong { font-weight: 600; } .ds-note-body { color: #535C56; }"
+    },
+    {
+      "name": "Rail Navigation",
+      "kind": "nav",
+      "refersTo": "rail",
+      "description": "Rail-green wayfinding column with tracked group labels and a pale active plate.",
+      "html": "<nav class=\"ds-rail\" aria-label=\"Main\"><div class=\"ds-rail-group\">Overview</div><a class=\"ds-rail-item ds-rail-item-active\" href=\"#\" aria-current=\"page\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" aria-hidden=\"true\"><path d=\"m12 14 4-4\"/><path d=\"M3.34 19a10 10 0 1 1 17.32 0\"/></svg>Dashboard</a><a class=\"ds-rail-item\" href=\"#\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" aria-hidden=\"true\"><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M3 5v14a9 3 0 0 0 18 0V5\"/><path d=\"M3 12a9 3 0 0 0 18 0\"/></svg>Datasets</a></nav>",
+      "css": ".ds-rail { width: 232px; padding: 12px 0; background: #0E3B2E; font-family: 'Libre Franklin', system-ui, sans-serif; } .ds-rail-group { padding: 8px 20px 6px; font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; color: #A9C4B8; } .ds-rail-item { margin: 0 8px; display: flex; align-items: center; gap: 12px; border-radius: 3px; padding: 7px 12px; font-size: 13.5px; color: rgba(255,255,255,.75); text-decoration: none; transition: background-color 150ms, color 150ms; } .ds-rail-item:hover { color: #fff; background: rgba(255,255,255,.07); } .ds-rail-item:active { background: rgba(255,255,255,.12); } .ds-rail-item:focus { outline: none; } .ds-rail-item:focus-visible { box-shadow: 0 0 0 2px rgba(255,255,255,.7); } .ds-rail-item-active, .ds-rail-item-active:hover { background: #E7EEE9; color: #0E3B2E; font-weight: 600; }"
+    },
+    {
+      "name": "Tabs",
+      "kind": "nav",
+      "refersTo": "tabs",
+      "description": "Text tabs on a hairline baseline; selected tab takes a 2px ink underline.",
+      "html": "<div class=\"ds-tabs\" role=\"tablist\"><button class=\"ds-tab\" role=\"tab\" aria-selected=\"true\">Summary</button><button class=\"ds-tab\" role=\"tab\" aria-selected=\"false\">Columns</button></div>",
+      "css": ".ds-tabs { display: flex; gap: 20px; border-bottom: 1px solid #D3D8CF; font-family: 'Libre Franklin', system-ui, sans-serif; } .ds-tab { margin-bottom: -1px; padding: 10px 0; border: 0; border-bottom: 2px solid transparent; background: none; font-size: 14px; font-weight: 500; color: #535C56; cursor: pointer; transition: color 150ms; } .ds-tab:hover { color: #18211C; } .ds-tab:focus { outline: none; } .ds-tab:focus-visible { color: #18211C; border-bottom-color: #2D7A5D; } .ds-tab:active { color: #18211C; } .ds-tab[aria-selected=\"true\"] { color: #18211C; font-weight: 600; border-bottom-color: #18211C; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Annual Report",
+    "overview": "Every screen is set like a page of a printed annual report: one stated figure at the top, the working beneath it, and numbered notes that say exactly where each number came from. The page is cool paper with green-black ink; structure comes from rules, not boxes. A one-pixel ink rule sits under every section head, hairlines divide rows and cells, and sections below the headline are unboxed, each closing on a source line the way a printed exhibit does.\n\nColour is spent sparingly and by office. A deep green rail carries wayfinding inside the app and becomes the field the paper specimen sits on at the landing hero and the auth brand panel. Vermilion is the note key and nothing else. Amber marks data-quality caveats. Everything else is ink, paper, and the ledger green of links and focus. The dark theme is a night edition of the same paper: deep green-black ground, the same accents re-stepped for contrast.\n\nThe system rejects the SaaS default of identical white cards with floating numbers and a blue primary button: no drop-shadowed panels, no rounded tiles, no icon badges beside titles, no kickers above headings.",
+    "keyCharacteristics": [
+      "One monumental figure per page (84px), with its trend and its notes beside it.",
+      "Hairlines and ink rules instead of shadows; corners never past 4px.",
+      "Numbered vermilion note keys linked to a Notes margin, hover or focus on either side highlighting the pair.",
+      "Libre Franklin throughout, tabular numerals everywhere.",
+      "Every dashboard section ends in a source line naming dataset, version and rows.",
+      "WCAG AA in both themes; every text token clears 4.5:1 on paper, sheet and recessed sheet."
+    ],
+    "rules": [
+      { "name": "The One Office Rule", "body": "Each signal colour has one job. Vermilion is only a note key. Amber is only a data-quality caveat. Rail green is only wayfinding in the app and the field under the landing hero and auth panel. Neither vermilion nor amber is ever a chart series.", "section": "colors" },
+      { "name": "The Night Edition Rule", "body": "Dark mode is the same paper at night, not an inverted theme: every light token has a night step, and each text token is re-checked to 4.5:1 against all three night grounds.", "section": "colors" },
+      { "name": "The Tabular Figures Rule", "body": "Every number is set in tabular figures, and deltas always carry a sign and an arrow so direction never rests on colour.", "section": "typography" },
+      { "name": "The Ruled Page Rule", "body": "If it sits on the page, it is separated by a rule, not lifted by a shadow. Shadows belong only to overlays and to the paper specimen on the green field.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do put one headline figure per page in Display (84px, -0.04em) with a note key, and its basis in the Notes.",
+      "Do end every dashboard section with a source line (11.5px muted over a hairline) naming dataset, version and rows.",
+      "Do separate sections with a 1px ink rule under the head and rows with hairlines (#D3D8CF).",
+      "Do keep corners at 2px for sheets and chips, 3px for controls, never above 4px.",
+      "Do draw forecasts dashed and label them \"Forecast (estimate)\".",
+      "Do pair every delta with an arrow and a signed value; never encode direction by colour alone.",
+      "Do keep chart colour attached to the entity and fold anything past eight series into Other Grey (#9AA39C).",
+      "Do check every new text colour to 4.5:1 against paper, sheet and recessed sheet in both themes; the build passes axe in both."
+    ],
+    "donts": [
+      "Don't use amber for anything but data-quality caveats.",
+      "Don't use vermilion for anything but note keys and their note numerals, and never as a chart series.",
+      "Don't use rail green outside the app rail, the landing hero field and the auth brand panel.",
+      "Don't put shadows on panels; shadows belong to overlays (pop) and the landing's paper specimen only.",
+      "Don't set kickers or eyebrows above headings; a page title is followed by its basis line, not preceded by a label.",
+      "Don't put icon tiles beside page or card titles.",
+      "Don't cycle the categorical palette or reorder it by rank.",
+      "Don't use a blue primary button or rounded white tiles; the primary action is solid ink."
+    ]
+  }
+}

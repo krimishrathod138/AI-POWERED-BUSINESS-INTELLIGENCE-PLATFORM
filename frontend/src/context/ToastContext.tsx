@@ -13,7 +13,7 @@ export function ToastProvider({ children }: { children: ReactNode }) {
     setTimeout(() => setToasts((t) => t.filter((x) => x.id !== id)), kind === 'error' ? 7000 : 4000)
   }, [])
   const Icon = { success: CheckCircle2, error: AlertTriangle, info: Info }
-  const color = { success: 'text-emerald-500', error: 'text-red-500', info: 'text-indigo-500' }
+  const color = { success: 'text-emerald-500', error: 'text-red-500', info: 'text-accent-500' }
   return (
     <Ctx.Provider value={push}>
       {children}

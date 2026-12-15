@@ -178,7 +178,7 @@ export default function Cleaning() {
                   {!history.data?.length ? <p className="text-sm text-muted">No transformations yet.</p> : (
                     <ol className="space-y-3">
                       {history.data.slice().reverse().map((h) => (
-                        <li key={h.id} className="text-sm border-l-2 border-indigo-500/40 pl-3">
+                        <li key={h.id} className="text-sm border-l-2 border-accent-500/40 pl-3">
                           <div className="font-medium">{titleCase(h.operation)} <span className="text-muted font-normal">→ v{h.output_version}</span></div>
                           <div className="text-xs text-muted">{h.summary}</div>
                           <div className="text-xs text-muted">{fmtNumber(h.rows_before)} → {fmtNumber(h.rows_after)} rows · {fmtDate(h.created_at, true)}</div>

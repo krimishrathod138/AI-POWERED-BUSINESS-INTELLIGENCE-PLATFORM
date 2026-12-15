@@ -72,7 +72,7 @@ export default function Profiling() {
               <KpiCard label="Columns" value={fmtNumber(p.column_count)} />
               <KpiCard label="Missing cells" value={fmtNumber(p.missing_cells)} hint={`${p.missing_pct}% of all cells`} />
               <KpiCard label="Duplicate rows" value={fmtNumber(p.duplicate_rows)} />
-              <KpiCard label="Quality score" value={`${p.quality_score}%`} hint="60% completeness · 25% uniqueness · 15% validity" />
+              <KpiCard label="Quality score" value={`${p.quality_score}%`} hint="Weighted 60% completeness · 25% uniqueness · 15% validity" />
             </div>
             <div className="grid lg:grid-cols-3 gap-4">
               <Card title="Column types">{typeOpt && <EChart option={typeOpt} height={220} ariaLabel="Column types" />}</Card>
@@ -96,7 +96,7 @@ export default function Profiling() {
                     <div className="flex items-start justify-between gap-2">
                       <div className="min-w-0"><div className="font-medium truncate flex items-center gap-1.5"><I className="h-4 w-4 text-muted shrink-0" />{c.name}</div>
                         <div className="text-xs text-muted">{c.dtype}{c.business_role && <> · role <b>{c.business_role}</b></>}</div></div>
-                      <Badge tone={c.semantic_type === 'numeric' ? 'indigo' : c.semantic_type === 'date' ? 'cyan' : c.semantic_type === 'identifier' ? 'amber' : 'gray'}>{c.semantic_type}</Badge>
+                      <Badge tone={c.semantic_type === 'numeric' ? 'accent' : c.semantic_type === 'date' ? 'cyan' : c.semantic_type === 'identifier' ? 'gray' : 'gray'}>{c.semantic_type}</Badge>
                     </div>
                     <div className="grid grid-cols-3 gap-2 my-3 text-xs">
                       <div><div className="text-muted">Missing</div><div className="font-medium num">{fmtNumber(c.null_count)} <span className="text-muted">({c.null_pct}%)</span></div></div>

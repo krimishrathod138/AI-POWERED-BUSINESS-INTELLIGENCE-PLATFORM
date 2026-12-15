@@ -34,7 +34,7 @@ export default function ExportHistory() {
           : <DataTable columns={['title', 'format', 'sections', 'size', 'created_by', 'created', 'actions']} maxHeight={640}
               rows={rows.map((r) => ({ id: r.id, title: r.title, format: r.format, sections: r.sections?.length ?? 0, size: fmtBytes(r.file_size), created_by: r.created_by ?? '—', created: fmtDate(r.created_at, true), actions: r.id }))}
               render={{
-                format: (v: string) => <Badge tone="indigo">{v.toUpperCase()}</Badge>,
+                format: (v: string) => <Badge tone="accent">{v.toUpperCase()}</Badge>,
                 sections: (v: number, row) => <span title={byId.get(row.id)?.sections.map(titleCase).join(', ')}>{v}</span>,
                 actions: (id: string) => {
                   const r = byId.get(id)!

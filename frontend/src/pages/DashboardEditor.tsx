@@ -50,7 +50,7 @@ function WidgetCard({ w, batch, global, editing, onEdit, onRemove, onMove }: {
   return (
     <Card className={`col-span-12 ${span(w.width)}`} title={w.title}
       subtitle={<span className="flex flex-wrap gap-1 items-center">{ds.data?.name}
-        {path.map((p) => <Badge key={p.dim} tone="indigo">{p.dim}: {p.value}</Badge>)}
+        {path.map((p) => <Badge key={p.dim} tone="accent">{p.dim}: {p.value}</Badge>)}
         {canDrill && !level && <span className="text-[11px]">· click a mark to drill into {hierarchy[1]}</span>}</span>}
       actions={<>
         {level > 0 && <button className="btn-ghost p-1.5" title="Drill up" aria-label="Drill up" onClick={() => setPath(path.slice(0, -1))}><Undo2 className="h-4 w-4" /></button>}
@@ -218,7 +218,7 @@ export default function DashboardEditor() {
             <Field label="Dashboard name"><input className="input" value={draft.name} onChange={(e) => setDraft({ ...draft, name: e.target.value })} maxLength={160} /></Field>
             <Field label="Description"><input className="input" value={draft.description} onChange={(e) => setDraft({ ...draft, description: e.target.value })} /></Field>
           </div>
-          {dirty && <p className="text-xs text-amber-700 dark:text-amber-300 mt-2">Unsaved changes. Global filters are also saved as the dashboard default.</p>}
+          {dirty && <p className="text-xs font-semibold text-fg mt-2">Unsaved changes. Global filters are also saved as the dashboard default.</p>}
         </Card>
       )}
 
@@ -236,7 +236,7 @@ export default function DashboardEditor() {
           </>}
           <div className="flex flex-wrap gap-1 items-center">
             {(global.filters ?? []).map((f) => (
-              <span key={f.column} className="chip bg-indigo-50 text-indigo-700 dark:bg-indigo-500/15 dark:text-indigo-300">{f.column} = {String(f.value)}
+              <span key={f.column} className="chip bg-accent-50 text-accent-700 dark:bg-accent-500/15 dark:text-accent-300">{f.column} = {String(f.value)}
                 <button aria-label={`Remove filter ${f.column}`} onClick={() => setGlobal({ ...global, filters: global.filters!.filter((x) => x.column !== f.column) })}><X className="h-3 w-3" /></button></span>
             ))}
             {(global.filters?.length || global.date_range?.start || global.date_range?.end) ? <button className="text-xs text-muted hover:text-fg ml-1" onClick={() => setGlobal({})}>Clear all</button> : null}

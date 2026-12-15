@@ -54,8 +54,8 @@ export default function Reports() {
                     const F = FORMATS[k]
                     return (
                       <button key={k} type="button" onClick={() => setFormat(k)} aria-pressed={format === k}
-                        className={`text-left rounded-lg border p-3 ${format === k ? 'border-indigo-500 bg-indigo-500/5 ring-1 ring-indigo-500' : 'border-line hover:border-indigo-300'}`}>
-                        <F.icon className="h-5 w-5 text-indigo-600 dark:text-indigo-300 mb-1" /><div className="font-medium text-sm">{F.label}</div><div className="text-xs text-muted">{F.desc}</div>
+                        className={`text-left rounded-lg border p-3 ${format === k ? 'border-accent-500 bg-accent-500/5 ring-1 ring-accent-500' : 'border-line hover:border-accent-300'}`}>
+                        <F.icon className="h-5 w-5 text-accent-600 dark:text-accent-300 mb-1" /><div className="font-medium text-sm">{F.label}</div><div className="text-xs text-muted">{F.desc}</div>
                       </button>
                     )
                   })}
@@ -63,8 +63,8 @@ export default function Reports() {
               </div>
               <div>
                 <span className="label flex justify-between">Sections
-                  <span className="space-x-2"><button type="button" className="text-indigo-600 dark:text-indigo-300" onClick={() => setChosen(sections.data ?? [])}>All</button>
-                    <button type="button" className="text-indigo-600 dark:text-indigo-300" onClick={() => setChosen([])}>None</button></span></span>
+                  <span className="space-x-2"><button type="button" className="text-accent-600 dark:text-accent-300" onClick={() => setChosen(sections.data ?? [])}>All</button>
+                    <button type="button" className="text-accent-600 dark:text-accent-300" onClick={() => setChosen([])}>None</button></span></span>
                 {sections.isLoading ? <Spinner /> : (
                   <div className="grid grid-cols-2 sm:grid-cols-3 gap-1.5">
                     {sections.data?.map((s) => (
@@ -82,12 +82,12 @@ export default function Reports() {
             </div>
           )}
         </Card>
-        <Card title="Recent reports" actions={<Link to="/app/exports" className="text-xs text-indigo-600 dark:text-indigo-300">View all</Link>}>
+        <Card title="Recent reports" actions={<Link to="/app/exports" className="text-xs text-accent-600 dark:text-accent-300">View all</Link>}>
           {recent.isLoading ? <Spinner /> : !recent.data?.length ? <EmptyState title="No reports yet" /> : (
             <ul className="divide-y divide-line -my-2">
               {recent.data.slice(0, 8).map((r) => (
                 <li key={r.id} className="py-2 flex items-center gap-3">
-                  <Badge tone="indigo">{r.format.toUpperCase()}</Badge>
+                  <Badge tone="accent">{r.format.toUpperCase()}</Badge>
                   <div className="min-w-0 flex-1"><div className="text-sm truncate">{r.title}</div><div className="text-xs text-muted">{fmtDate(r.created_at, true)} · {fmtBytes(r.file_size)}</div></div>
                   <button className="btn-ghost p-1.5" aria-label={`Download ${r.title}`} onClick={() => downloadFile(`/workspaces/${wsId}/reports/${r.id}/download`, reportFilename(r)).catch((e) => toast('error', errorMessage(e)))}><Download className="h-4 w-4" /></button>
                 </li>

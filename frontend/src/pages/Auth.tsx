@@ -9,19 +9,19 @@ import { api, errorMessage } from '../services/api'
 function Shell({ title, subtitle, children, footer }: { title: string; subtitle: string; children: ReactNode; footer?: ReactNode }) {
   return (
     <div className="min-h-full grid lg:grid-cols-2">
-      <div className="hidden lg:flex flex-col justify-between bg-navy-900 text-white p-10">
+      <div className="hidden lg:flex flex-col justify-between bg-rail text-white p-10">
         <Link to="/"><Logo /></Link>
         <div>
-          <h2 className="text-3xl font-semibold tracking-tight max-w-md">Business intelligence grounded in your own data.</h2>
-          <p className="mt-3 text-white/60 max-w-md">Upload files, clean data, build dashboards, forecast and ask questions – every number traceable to its calculation.</p>
+          <h2 className="text-[34px] font-semibold tracking-[-0.025em] leading-tight max-w-md text-balance">Business intelligence grounded in your own data.</h2>
+          <p className="mt-4 text-white max-w-md leading-relaxed">Upload files, clean data, build dashboards, forecast and ask questions – every number traceable to its calculation.</p>
         </div>
-        <p className="text-xs text-white/60">© InsightIQ</p>
+        <p className="text-xs text-white/90">© InsightIQ</p>
       </div>
       <div className="flex items-center justify-center p-6 sm:p-10">
         <div className="w-full max-w-sm">
-          <div className="lg:hidden mb-8 bg-navy-900 rounded-xl p-3 inline-flex text-white"><Logo /></div>
-          <h1 className="text-2xl font-semibold tracking-tight">{title}</h1>
-          <p className="text-sm text-muted mt-1 mb-6">{subtitle}</p>
+          <div className="lg:hidden mb-8 bg-rail rounded-[3px] p-3 inline-flex text-white"><Logo /></div>
+          <h1 className="text-[28px] font-semibold tracking-[-0.02em] border-b border-fg pb-3">{title}</h1>
+          <p className="text-sm text-muted mt-3 mb-7">{subtitle}</p>
           {children}
           {footer && <div className="mt-6 text-sm text-muted">{footer}</div>}
         </div>
@@ -31,7 +31,7 @@ function Shell({ title, subtitle, children, footer }: { title: string; subtitle:
 }
 
 function Err({ msg }: { msg: string | null }) {
-  return msg ? <div className="rounded-lg bg-red-50 dark:bg-red-500/10 text-red-700 dark:text-red-300 text-sm px-3 py-2" role="alert">{msg}</div> : null
+  return msg ? <div className="rounded-[3px] border border-red-300 bg-red-50 dark:border-red-500/40 dark:bg-red-500/10 text-red-700 dark:text-red-300 text-sm px-3 py-2" role="alert">{msg}</div> : null
 }
 
 export function Login() {
@@ -49,12 +49,12 @@ export function Login() {
   }
   return (
     <Shell title="Sign in" subtitle="Welcome back to InsightIQ."
-      footer={<>No account? <Link className="text-indigo-600 dark:text-indigo-300 font-medium" to="/register">Create one</Link></>}>
+      footer={<>No account? <Link className="text-accent-600 dark:text-accent-300 font-medium" to="/register">Create one</Link></>}>
       <form onSubmit={submit} className="space-y-4">
         <Err msg={err} />
         <label className="block"><span className="label">Email</span><input className="input" type="email" autoComplete="email" required value={email} onChange={(e) => setEmail(e.target.value)} /></label>
         <label className="block">
-          <span className="label flex justify-between">Password <Link to="/forgot-password" className="text-indigo-600 dark:text-indigo-300">Forgot?</Link></span>
+          <span className="label flex justify-between">Password <Link to="/forgot-password" className="text-accent-600 dark:text-accent-300">Forgot?</Link></span>
           <input className="input" type="password" autoComplete="current-password" required value={password} onChange={(e) => setPassword(e.target.value)} />
         </label>
         <button className="btn-primary w-full" disabled={busy}>{busy && <Loader2 className="h-4 w-4 animate-spin" />} Sign in</button>
@@ -83,7 +83,7 @@ export function Register() {
   }
   return (
     <Shell title="Create your account" subtitle="Start turning raw data into business intelligence."
-      footer={<>Already registered? <Link className="text-indigo-600 dark:text-indigo-300 font-medium" to="/login">Sign in</Link></>}>
+      footer={<>Already registered? <Link className="text-accent-600 dark:text-accent-300 font-medium" to="/login">Sign in</Link></>}>
       <form onSubmit={submit} className="space-y-4">
         <Err msg={err} />
         <label className="block"><span className="label">Full name</span><input className="input" required minLength={2} value={form.full_name} onChange={(e) => setForm({ ...form, full_name: e.target.value })} /></label>
@@ -106,13 +106,13 @@ export function ForgotPassword() {
     try { setRes((await api.post('/auth/forgot-password', { email })).data) } catch (x) { setErr(errorMessage(x)) }
   }
   return (
-    <Shell title="Reset your password" subtitle="We'll send a reset link to your email." footer={<Link className="text-indigo-600 dark:text-indigo-300" to="/login">Back to sign in</Link>}>
+    <Shell title="Reset your password" subtitle="We'll send a reset link to your email." footer={<Link className="text-accent-600 dark:text-accent-300" to="/login">Back to sign in</Link>}>
       {res ? (
         <div className="space-y-3">
-          <div className="rounded-lg bg-emerald-50 dark:bg-emerald-500/10 text-emerald-800 dark:text-emerald-300 text-sm px-3 py-2">{res.message}</div>
+          <div className="rounded-[3px] bg-emerald-50 dark:bg-emerald-500/10 text-emerald-800 dark:text-emerald-300 text-sm px-3 py-2">{res.message}</div>
           {res.dev_reset_token && (
-            <div className="text-xs text-muted border border-dashed border-line rounded-lg p-3">
-              Development mode (no mail server): <Link className="text-indigo-600 dark:text-indigo-300 font-medium" to={`/reset-password?token=${encodeURIComponent(res.dev_reset_token)}`}>open the reset link</Link>.
+            <div className="text-xs text-muted border border-dashed border-line rounded-[3px] p-3">
+              Development mode (no mail server): <Link className="text-accent-600 dark:text-accent-300 font-medium" to={`/reset-password?token=${encodeURIComponent(res.dev_reset_token)}`}>open the reset link</Link>.
             </div>
           )}
         </div>

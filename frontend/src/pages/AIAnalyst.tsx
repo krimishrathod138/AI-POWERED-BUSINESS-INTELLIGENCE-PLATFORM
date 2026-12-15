@@ -29,7 +29,7 @@ function Answer({ p }: { p: AIPayload }) {
   return (
     <div className="space-y-3">
       <div className="flex flex-wrap gap-1.5">
-        {p.engine === 'llm' ? <Badge tone="indigo"><Sparkles className="h-3 w-3" /> AI ({p.model ?? 'local LLM'})</Badge>
+        {p.engine === 'llm' ? <Badge tone="accent"><Sparkles className="h-3 w-3" /> AI ({p.model ?? 'local LLM'})</Badge>
           : <Badge tone="cyan"><Cpu className="h-3 w-3" /> Deterministic engine</Badge>}
         {p.datasets.map((d) => <Badge key={d.id}>{d.name}</Badge>)}
         {p.unanswerable && <Badge tone="amber">Not answerable from data</Badge>}
@@ -119,7 +119,7 @@ export default function AIAnalyst() {
         subtitle={<span className="inline-flex items-center gap-2 flex-wrap">Ask business questions in plain English. Every number comes from a validated, read-only query.
           {st && (st.available
             ? <Badge tone="green">LLM online · {st.model}</Badge>
-            : <Badge tone="amber" >LLM offline: using the deterministic engine</Badge>)}</span>} />
+            : <Badge tone="gray" >LLM offline: using the deterministic engine</Badge>)}</span>} />
       <div className="flex-1 min-h-0 grid lg:grid-cols-[260px_1fr] gap-4">
         <aside className="hidden lg:flex flex-col card p-3 min-h-0">
           <button className="btn-primary w-full mb-3" onClick={() => setConvId(null)}><MessageSquarePlus className="h-4 w-4" /> New conversation</button>
@@ -136,7 +136,7 @@ export default function AIAnalyst() {
           <div className="text-xs font-medium text-muted uppercase tracking-wide mb-1">History</div>
           <div className="flex-1 overflow-y-auto space-y-0.5">
             {convs.data?.map((c) => (
-              <div key={c.id} className={`group flex items-center gap-1 rounded-md px-2 py-1.5 text-sm cursor-pointer ${c.id === convId ? 'bg-indigo-500/10 text-indigo-700 dark:text-indigo-300' : 'hover:bg-surface2'}`}
+              <div key={c.id} className={`group flex items-center gap-1 rounded-md px-2 py-1.5 text-sm cursor-pointer ${c.id === convId ? 'bg-accent-500/10 text-accent-700 dark:text-accent-300' : 'hover:bg-surface2'}`}
                 onClick={() => setConvId(c.id)}>
                 <span className="flex-1 truncate">{c.title}</span>
                 <button className="opacity-0 group-hover:opacity-100 text-muted hover:text-red-600" aria-label="Delete conversation" onClick={(e) => { e.stopPropagation(); del.mutate(c.id) }}><Trash2 className="h-3.5 w-3.5" /></button>
@@ -152,7 +152,7 @@ export default function AIAnalyst() {
                 <div className="max-w-2xl mx-auto py-6">
                   <EmptyState icon={<Sparkles className="h-6 w-6" />} title="What would you like to know?" text="Try one of these, or ask your own. If the data can't answer a question, the analyst will say so instead of guessing." />
                   <div className="grid sm:grid-cols-2 gap-2">
-                    {examples.map((q) => <button key={q} className="text-left text-sm rounded-lg border border-line px-3 py-2 hover:border-indigo-400 hover:bg-indigo-500/5" onClick={() => submit(q)}>{q}</button>)}
+                    {examples.map((q) => <button key={q} className="text-left text-sm rounded-lg border border-line px-3 py-2 hover:border-accent-400 hover:bg-accent-500/5" onClick={() => submit(q)}>{q}</button>)}
                   </div>
                 </div>
               ) : (
@@ -160,7 +160,7 @@ export default function AIAnalyst() {
                   {conv.isLoading && <Spinner />}
                   {messages.map((m) => (
                     <div key={m.id} className="flex gap-3">
-                      <div className={`h-7 w-7 shrink-0 rounded-full flex items-center justify-center ${m.role === 'user' ? 'bg-surface2' : 'bg-indigo-600 text-white'}`}>
+                      <div className={`h-7 w-7 shrink-0 rounded-[3px] flex items-center justify-center ${m.role === 'user' ? 'bg-surface2' : 'bg-accent-600 text-white'}`}>
                         {m.role === 'user' ? <UserIcon className="h-4 w-4" /> : <Bot className="h-4 w-4" />}
                       </div>
                       <div className="min-w-0 flex-1">
@@ -171,8 +171,8 @@ export default function AIAnalyst() {
                   ))}
                   {pending && (
                     <>
-                      <div className="flex gap-3"><div className="h-7 w-7 rounded-full bg-surface2 flex items-center justify-center"><UserIcon className="h-4 w-4" /></div><p className="text-sm pt-1">{pending}</p></div>
-                      <div className="flex gap-3"><div className="h-7 w-7 rounded-full bg-indigo-600 text-white flex items-center justify-center"><Bot className="h-4 w-4" /></div><Spinner label="Analysing your data…" className="py-1 justify-start" /></div>
+                      <div className="flex gap-3"><div className="h-7 w-7 rounded-[3px] bg-surface2 flex items-center justify-center"><UserIcon className="h-4 w-4" /></div><p className="text-sm pt-1">{pending}</p></div>
+                      <div className="flex gap-3"><div className="h-7 w-7 rounded-[3px] bg-accent-600 text-white flex items-center justify-center"><Bot className="h-4 w-4" /></div><Spinner label="Analysing your data…" className="py-1 justify-start" /></div>
                     </>
                   )}
                 </>
@@ -182,7 +182,7 @@ export default function AIAnalyst() {
           <div className="border-t border-line p-3">
             {lastFollowups.length > 0 && !pending && (
               <div className="flex flex-wrap gap-1.5 mb-2">
-                {lastFollowups.slice(0, 4).map((f) => <button key={f} className="chip bg-surface2 hover:bg-indigo-500/10 text-xs" onClick={() => submit(f)}>{f}</button>)}
+                {lastFollowups.slice(0, 4).map((f) => <button key={f} className="chip bg-surface2 hover:bg-accent-500/10 text-xs" onClick={() => submit(f)}>{f}</button>)}
               </div>
             )}
             <form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); submit(input) }}>

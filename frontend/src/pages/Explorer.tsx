@@ -128,7 +128,7 @@ export default function Explorer() {
                         <select className="input py-1 w-auto text-xs" value={drillDim} onChange={(e) => setDrillDim(e.target.value)} aria-label="Drill-down dimension">
                           <option value="">(off)</option>{dimCols.filter((c) => c.name !== spec.dimensions?.[0]).map((c) => <option key={c.name}>{c.name}</option>)}
                         </select>
-                        {drill.map((d, i) => <Badge key={i} tone="indigo">{d.label}</Badge>)}
+                        {drill.map((d, i) => <Badge key={i} tone="accent">{d.label}</Badge>)}
                         {drill.length > 0 && <button className="btn-ghost text-xs py-0.5" onClick={() => { setSpec(drill[drill.length - 1].spec); setDrill(drill.slice(0, -1)) }}><Undo2 className="h-3.5 w-3.5" /> Back</button>}
                       </div>
                     )}

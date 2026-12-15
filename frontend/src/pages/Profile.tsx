@@ -38,7 +38,7 @@ export default function Profile() {
       <div className="space-y-4">
         <Card title="Account">
           <div className="flex flex-wrap gap-2 mb-4 text-xs">
-            <Badge tone={user.role === 'super_admin' ? 'indigo' : 'gray'}>{user.role === 'super_admin' ? 'Super admin' : 'User'}</Badge>
+            <Badge tone={user.role === 'super_admin' ? 'accent' : 'gray'}>{user.role === 'super_admin' ? 'Super admin' : 'User'}</Badge>
             <span className="text-muted">Member since {fmtDate(user.created_at)}{user.last_login_at ? ` · last sign-in ${fmtDate(user.last_login_at, true)}` : ''}</span>
           </div>
           <form className="grid sm:grid-cols-2 gap-3" onSubmit={(e) => { e.preventDefault(); save.mutate() }}>

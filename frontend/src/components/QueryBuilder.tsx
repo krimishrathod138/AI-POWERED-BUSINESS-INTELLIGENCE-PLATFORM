@@ -58,10 +58,10 @@ export function QueryBuilder({ columns, spec, onChange, chart, onChart }: Props)
     <div className="space-y-4 text-sm">
       <div>
         <span className="label">Chart type</span>
-        <div className="grid grid-cols-5 gap-1">
+        <div className="grid grid-cols-3 gap-1">
           {CHARTS.map((c) => (
             <button key={c.value} type="button" onClick={() => onChart(c.value)} aria-pressed={chart === c.value}
-              className={`rounded-md border px-1.5 py-1 text-xs ${chart === c.value ? 'border-indigo-500 bg-indigo-500/10 text-indigo-700 dark:text-indigo-300' : 'border-line text-muted hover:text-fg'}`}>{c.label}</button>
+              className={`rounded-[3px] border px-2 py-1.5 text-xs leading-tight text-center ${chart === c.value ? 'border-fg bg-fg text-page font-semibold' : 'border-line text-muted hover:text-fg'}`}>{c.label}</button>
           ))}
         </div>
       </div>
@@ -85,7 +85,7 @@ export function QueryBuilder({ columns, spec, onChange, chart, onChart }: Props)
         ))}
       </div>
       <div>
-        <span className="label flex justify-between">Measures <button type="button" className="text-indigo-600 dark:text-indigo-300" onClick={() => set({ measures: [...measures, { column: nums[0]?.name ?? '*', agg: nums[0] ? 'sum' : 'count' }] })}><Plus className="h-3.5 w-3.5 inline" /> add</button></span>
+        <span className="label flex justify-between">Measures <button type="button" className="text-accent-600 dark:text-accent-300" onClick={() => set({ measures: [...measures, { column: nums[0]?.name ?? '*', agg: nums[0] ? 'sum' : 'count' }] })}><Plus className="h-3.5 w-3.5 inline" /> add</button></span>
         {measures.map((m, i) => (
           <div key={i} className="flex gap-1 mb-1">
             <select className="input py-1.5 w-28" value={m.agg} aria-label="Aggregation" onChange={(e) => { const ms = [...measures]; ms[i] = { ...m, agg: e.target.value, column: e.target.value === 'count' && m.column === '*' ? '*' : m.column }; set({ measures: ms }) }}>
@@ -100,7 +100,7 @@ export function QueryBuilder({ columns, spec, onChange, chart, onChart }: Props)
         ))}
       </div>
       <div>
-        <span className="label flex justify-between">Filters <button type="button" className="text-indigo-600 dark:text-indigo-300" onClick={() => set({ filters: [...filters, { column: dims[0]?.name ?? columns[0].name, op: 'eq', value: '' }] })}><Plus className="h-3.5 w-3.5 inline" /> add</button></span>
+        <span className="label flex justify-between">Filters <button type="button" className="text-accent-600 dark:text-accent-300" onClick={() => set({ filters: [...filters, { column: dims[0]?.name ?? columns[0].name, op: 'eq', value: '' }] })}><Plus className="h-3.5 w-3.5 inline" /> add</button></span>
         {filters.map((f, i) => (
           <div key={i} className="flex gap-1 mb-1">
             <select className="input py-1.5" value={f.column} aria-label="Filter column" onChange={(e) => { const fs = [...filters]; fs[i] = { ...f, column: e.target.value }; set({ filters: fs }) }}>

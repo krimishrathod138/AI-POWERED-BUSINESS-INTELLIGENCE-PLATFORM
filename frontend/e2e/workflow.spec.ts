@@ -71,7 +71,7 @@ test('complete analytics workflow', async ({ page }) => {
 
   // 7. KPIs on the business dashboard ----------------------------------------------------
   await nav(page, 'Dashboard')
-  const revenue = page.getByTestId('kpi-card').filter({ hasText: 'Total revenue' })
+  const revenue = page.getByTestId('headline-figure').filter({ hasText: 'Total revenue' })
   await expect(revenue).toBeVisible({ timeout: 30_000 })
   await expect(revenue).not.toContainText('—')
 

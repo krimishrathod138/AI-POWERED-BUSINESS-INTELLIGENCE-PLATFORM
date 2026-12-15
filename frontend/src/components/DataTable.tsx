@@ -20,7 +20,7 @@ interface Props {
 export function DataTable({ columns, rows, sort, onSort, maxHeight = 480, highlight, render, dense, empty = 'No rows', label = 'Data table' }: Props) {
   return (
     // Focusable + labelled so keyboard users can scroll it (WCAG 2.1.1, axe "scrollable-region-focusable").
-    <div className="overflow-auto rounded-lg border border-line focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500/50"
+    <div className="overflow-auto rounded-lg border border-line focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-500/50"
       style={{ maxHeight }} tabIndex={0} role="region" aria-label={label}>
       <table className="min-w-full text-left">
         <thead className="sticky top-0 z-10 bg-surface2">

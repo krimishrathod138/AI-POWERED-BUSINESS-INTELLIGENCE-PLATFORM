@@ -10,7 +10,7 @@ import { api, downloadFile, errorMessage } from '../services/api'
 import type { Dataset } from '../types'
 import { fmtBytes, fmtDate, fmtNumber } from '../utils/format'
 
-export const kindTone = (k?: string | null) => (k === 'sales' ? 'indigo' : k === 'expenses' ? 'amber' : k === 'customers' ? 'cyan' : k === 'products' ? 'green' : 'gray') as any
+export const kindTone = (k?: string | null) => (k === 'sales' ? 'accent' : k === 'expenses' ? 'cyan' : k === 'customers' ? 'gray' : k === 'products' ? 'green' : 'gray') as any
 
 export default function Datasets() {
   const { wsId, can } = useWorkspace()
@@ -48,11 +48,11 @@ export default function Datasets() {
                 {rows.map((d) => (
                   <tr key={d.id} className="hover:bg-surface2/60">
                     <td className="px-4 py-3">
-                      <Link to={`/app/datasets/${d.id}`} className="font-medium hover:text-indigo-600">{d.name}</Link>
+                      <Link to={`/app/datasets/${d.id}`} className="font-medium hover:text-accent-600">{d.name}</Link>
                       <div className="text-xs text-muted font-mono">{d.table_name}</div>
                     </td>
                     <td className="px-4 py-3">
-                      {d.status === 'processing' ? <Badge tone="indigo"><Loader2 className="h-3 w-3 animate-spin" /> processing</Badge>
+                      {d.status === 'processing' ? <Badge tone="accent"><Loader2 className="h-3 w-3 animate-spin" /> processing</Badge>
                         : d.status === 'failed' ? <Badge tone="red">failed</Badge> : <Badge tone={kindTone(d.kind)}>{d.kind}</Badge>}
                     </td>
                     <td className="px-4 py-3 text-sm num">{fmtNumber(d.row_count)}</td>

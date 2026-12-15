@@ -115,7 +115,7 @@ export default function Anomalies() {
                   <div className="flex flex-wrap gap-1.5 max-w-2xl">
                     {nums.map((c) => (
                       <button key={c.name} type="button" aria-pressed={features.includes(c.name)} onClick={() => setFeatures(features.includes(c.name) ? features.filter((f) => f !== c.name) : [...features, c.name].slice(0, 8))}
-                        className={`chip border ${features.includes(c.name) ? 'border-indigo-500 bg-indigo-500/10 text-indigo-700 dark:text-indigo-300' : 'border-line text-muted'}`}>{c.name}</button>
+                        className={`chip border ${features.includes(c.name) ? 'border-accent-500 bg-accent-500/10 text-accent-700 dark:text-accent-300' : 'border-line text-muted'}`}>{c.name}</button>
                     ))}
                   </div>
                 </div>

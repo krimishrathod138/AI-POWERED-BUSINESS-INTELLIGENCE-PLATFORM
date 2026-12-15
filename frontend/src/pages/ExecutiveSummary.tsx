@@ -53,7 +53,7 @@ export default function ExecutiveSummary() {
             </div>
             )}
             <div className="grid lg:grid-cols-2 gap-4">
-              <Card title={<span className="flex items-center gap-2">Narrative {s.engine === 'llm' ? <Badge tone="indigo"><Sparkles className="h-3 w-3" /> AI-generated</Badge> : <Badge tone="cyan"><Cpu className="h-3 w-3" /> Template (no LLM)</Badge>}</span>}
+              <Card title={<span className="flex items-center gap-2">Narrative {s.engine === 'llm' ? <Badge tone="accent"><Sparkles className="h-3 w-3" /> AI-generated</Badge> : <Badge tone="cyan"><Cpu className="h-3 w-3" /> Template (no LLM)</Badge>}</span>}
                 subtitle={s.engine === 'llm' ? 'Written by the local LLM from the verified facts only; numbers were checked against the facts.' : 'Assembled from verified facts; no language model was used.'}>
                 <div className="text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: miniMarkdown(s.ai_narrative ?? s.summary ?? '') }} />
               </Card>
@@ -65,7 +65,7 @@ export default function ExecutiveSummary() {
               <Card title={<span className="flex items-center gap-2"><ShieldAlert className="h-4 w-4 text-red-600" /> Key risks</span>}>
                 {s.risks?.length ? <ul className="text-sm list-disc pl-5 space-y-1">{s.risks.map((r, i) => <li key={i}>{r}</li>)}</ul> : <p className="text-sm text-muted">No critical risks detected.</p>}
               </Card>
-              <Card title={<span className="flex items-center gap-2"><ListChecks className="h-4 w-4 text-indigo-600" /> Recommended investigations</span>}>
+              <Card title={<span className="flex items-center gap-2"><ListChecks className="h-4 w-4 text-accent-600" /> Recommended investigations</span>}>
                 {s.actions?.length ? <ul className="text-sm list-disc pl-5 space-y-1">{s.actions.map((r, i) => <li key={i}>{r}</li>)}</ul> : <p className="text-sm text-muted">Nothing urgent to investigate.</p>}
               </Card>
             </div>

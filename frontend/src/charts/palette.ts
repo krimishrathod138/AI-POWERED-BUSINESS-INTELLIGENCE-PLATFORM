@@ -1,21 +1,25 @@
 /**
- * Chart palette – validated reference categorical palette (CVD-safe in fixed order, never cycled).
- * Light and dark are separately selected steps of the same eight hues.
+ * Chart palette: eight categorical hues in a fixed order, never cycled.
+ * Validated with the dataviz six-checks script against the chart surfaces
+ * (light #FBFBF8, dark #131D19): lightness band, chroma floor, adjacent CVD ΔE ≥ 8,
+ * normal-vision floor, contrast ≥ 3:1. Light and dark are separately chosen steps of the same hues.
+ * Vermilion (note keys) and amber (data-quality caveats) are reserved and not used for series.
  */
-export const SERIES_LIGHT = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#008a17', '#6a4ce2', '#ec4647']
-export const SERIES_DARK = ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#0aac23', '#9887ef', '#eb6263']
-export const OTHER = '#94a3b8'
+export const SERIES_LIGHT = ['#1F8A63', '#2F75D6', '#DA6624', '#7A55D8', '#0E98B0', '#B0702A', '#D9579A', '#6D9C1F']
+export const SERIES_DARK = ['#2BA676', '#4A8AE8', '#E5733A', '#9478EA', '#22AFC6', '#C9863C', '#E46AA6', '#7CA52C']
+export const OTHER = '#9AA39C'
 
-export const SEQ_BLUE = ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac', '#0e3d7e']
+/** Single-hue sequential ramp (light → dark) for magnitude. */
+export const SEQ_GREEN = ['#DCEFE5', '#B5DCC8', '#86C3A6', '#55A783', '#2E8A64', '#1C6C4D', '#0E4E37']
 
-export const STATUS = { good: '#0aac23', warning: '#fbb315', serious: '#f18a59', critical: '#dc3c3d' }
+export const STATUS = { good: '#1F8A63', warning: '#C98A12', serious: '#DA6624', critical: '#C2362F' }
 
 export const chrome = (dark: boolean) => ({
-  surface: dark ? '#151c2c' : '#ffffff',
-  text: dark ? '#e6ebf5' : '#191919',
-  muted: dark ? '#9ca3b4' : '#666666',
-  grid: dark ? '#2c364c' : '#e7e7e7',
-  axis: dark ? '#475066' : '#c2c2c2',
+  surface: dark ? '#131D19' : '#FBFBF8',
+  text: dark ? '#E4EAE5' : '#18211C',
+  muted: dark ? '#9AA8A0' : '#535C56',
+  grid: dark ? '#24312B' : '#E3E6DF',
+  axis: dark ? '#3C4A43' : '#B9BFB5',
 })
 
 export const series = (dark: boolean) => (dark ? SERIES_DARK : SERIES_LIGHT)

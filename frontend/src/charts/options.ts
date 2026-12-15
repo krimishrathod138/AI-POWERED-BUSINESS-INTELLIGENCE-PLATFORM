@@ -1,19 +1,19 @@
 import type { ChartType, Row } from '../types'
 import { fmtCompact, fmtNumber } from '../utils/format'
-import { chrome, colorFor, OTHER, SEQ_BLUE, series } from './palette'
+import { chrome, colorFor, OTHER, SEQ_GREEN, series } from './palette'
 
 /** Shared axis/tooltip styling: recessive grid, secondary ink, crosshair on line/area. */
 export function base(dark: boolean) {
   const c = chrome(dark)
   return {
-    textStyle: { fontFamily: 'Inter, system-ui, sans-serif', color: c.text },
+    textStyle: { fontFamily: '"Libre Franklin", system-ui, sans-serif', color: c.text },
     grid: { left: 8, right: 16, top: 32, bottom: 8, containLabel: true },
     tooltip: {
-      backgroundColor: dark ? '#1b2336' : '#ffffff', borderColor: dark ? '#2c364c' : '#e2e8f0',
-      textStyle: { color: c.text, fontSize: 12 }, extraCssText: 'box-shadow:0 8px 24px rgba(0,0,0,.15);border-radius:8px;',
+      backgroundColor: c.surface, borderColor: dark ? '#3C4A43' : '#18211C',
+      textStyle: { color: c.text, fontSize: 12 }, extraCssText: 'box-shadow:0 6px 18px rgba(14,30,24,.14);border-radius:3px;font-variant-numeric:tabular-nums;',
       valueFormatter: (v: unknown) => (typeof v === 'number' ? fmtNumber(v, Math.abs(v) < 100 ? 2 : 0) : String(v ?? '—')),
     },
-    legend: { top: 0, left: 0, textStyle: { color: c.muted, fontSize: 11 }, icon: 'roundRect', itemWidth: 10, itemHeight: 10 },
+    legend: { top: 0, left: 0, textStyle: { color: c.muted, fontSize: 11 }, icon: 'rect', itemWidth: 10, itemHeight: 10 },
   }
 }
 
@@ -81,7 +81,7 @@ export function buildOption(type: ChartType, columns: string[], rows: Row[], mea
       ...b, tooltip: { ...b.tooltip, trigger: 'item' }, grid: { ...b.grid, bottom: 48 },
       xAxis: axis(dark, 'category', xs), yAxis: axis(dark, 'category', ys),
       visualMap: { min: Math.min(...vals), max: Math.max(...vals), calculable: true, orient: 'horizontal', left: 'center', bottom: 0,
-        inRange: { color: dark ? [...SEQ_BLUE].reverse() : SEQ_BLUE }, textStyle: { color: chrome(dark).muted } },
+        inRange: { color: dark ? [...SEQ_GREEN].reverse() : SEQ_GREEN }, textStyle: { color: chrome(dark).muted } },
       series: [{ type: 'heatmap', data: rows.map((r) => [xs.indexOf(label(r[x])), ys.indexOf(label(r[split])), r[m]]),
         itemStyle: { borderColor: chrome(dark).surface, borderWidth: 2, borderRadius: 3 } }],
     }
@@ -117,7 +117,7 @@ export function buildOption(type: ChartType, columns: string[], rows: Row[], mea
       name: s.name,
       type: isLine ? 'line' : 'bar',
       data: horizontal ? [...s.data].reverse() : s.data,
-      smooth: false, showSymbol: cats.length < 40, symbolSize: 8,
+      smooth: false, showSymbol: cats.length <= 16, symbolSize: 8,
       lineStyle: { width: 2 },
       areaStyle: type === 'area' ? { opacity: 0.18 } : undefined,
       stack: type === 'area' && many ? 'total' : undefined,

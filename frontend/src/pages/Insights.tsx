@@ -9,7 +9,7 @@ import { fmtCell, titleCase } from '../utils/format'
 
 const SEV = {
   critical: { icon: AlertOctagon, tone: 'red', label: 'Critical' },
-  warning: { icon: AlertTriangle, tone: 'amber', label: 'Warning' },
+  warning: { icon: AlertTriangle, tone: 'gray', label: 'Warning' },
   positive: { icon: CheckCircle2, tone: 'green', label: 'Positive' },
   info: { icon: Info, tone: 'gray', label: 'Info' },
 } as const
@@ -36,7 +36,7 @@ export function InsightCard({ i }: { i: Insight }) {
               ))}
             </dl>
           )}
-          {i.suggested_investigation && <p className="text-xs mt-3 flex gap-1.5"><Search className="h-3.5 w-3.5 shrink-0 mt-0.5 text-indigo-500" /><span><span className="font-medium">Investigate:</span> {i.suggested_investigation}</span></p>}
+          {i.suggested_investigation && <p className="text-xs mt-3 flex gap-1.5"><Search className="h-3.5 w-3.5 shrink-0 mt-0.5 text-accent-500" /><span><span className="font-medium">Investigate:</span> {i.suggested_investigation}</span></p>}
         </div>
       </div>
     </div>
@@ -64,7 +64,7 @@ export default function Insights() {
             <div className="flex flex-wrap gap-2 mb-4">
               {(['all', 'critical', 'warning', 'positive', 'info'] as const).map((s) => (
                 <button key={s} onClick={() => setSev(s)} aria-pressed={sev === s}
-                  className={`chip border ${sev === s ? 'border-indigo-500 bg-indigo-500/10 text-indigo-700 dark:text-indigo-300' : 'border-line text-muted'}`}>
+                  className={`chip border ${sev === s ? 'border-accent-500 bg-accent-500/10 text-accent-700 dark:text-accent-300' : 'border-line text-muted'}`}>
                   {s === 'all' ? 'All' : SEV[s].label} <span className="num">({s === 'all' ? q.data.insights.length : q.data.counts?.[s] ?? 0})</span>
                 </button>
               ))}

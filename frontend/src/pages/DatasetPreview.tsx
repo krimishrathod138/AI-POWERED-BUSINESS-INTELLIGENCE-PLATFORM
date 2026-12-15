@@ -36,7 +36,7 @@ export function MetricConfig({ datasetId }: { datasetId: string }) {
       <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
         {ROLES.map((r) => (
           <label key={r} className="block">
-            <span className="label flex items-center gap-1">{titleCase(r)} {manual.has(r) && <Badge tone="indigo">manual</Badge>}</span>
+            <span className="label flex items-center gap-1">{titleCase(r)} {manual.has(r) && <Badge tone="accent">manual</Badge>}</span>
             <select className="input py-1.5" value={roles[r] ?? ''} disabled={!can('analyst')} onChange={(e) => setRoles({ ...roles, [r]: e.target.value || null })}>
               <option value="">— not set —</option>
               {ds.columns!.map((c) => <option key={c.name} value={c.name}>{c.name} ({c.semantic_type})</option>)}
@@ -138,7 +138,7 @@ export default function DatasetPreview() {
               {tab === 'columns' && (
                 <DataTable columns={['name', 'type', 'role', 'dtype', 'missing', 'unique', 'identifier']}
                   rows={(d.columns ?? []).map((c) => ({ name: c.name, type: c.semantic_type, role: c.business_role ?? '', dtype: c.dtype, missing: c.null_count, unique: c.unique_count, identifier: c.is_identifier ? 'yes' : '' }))}
-                  render={{ type: (v) => <Badge tone={v === 'numeric' ? 'indigo' : v === 'date' ? 'cyan' : v === 'identifier' ? 'amber' : 'gray'}>{v}</Badge>, role: (v) => (v ? <Badge tone="green">{v}</Badge> : '') }} />
+                  render={{ type: (v) => <Badge tone={v === 'numeric' ? 'accent' : v === 'date' ? 'cyan' : v === 'identifier' ? 'gray' : 'gray'}>{v}</Badge>, role: (v) => (v ? <Badge tone="green">{v}</Badge> : '') }} />
               )}
               {tab === 'metrics' && <MetricConfig datasetId={d.id} />}
               {tab === 'versions' && (
