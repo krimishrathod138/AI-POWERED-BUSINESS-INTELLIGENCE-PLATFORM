@@ -70,20 +70,20 @@ docker compose --profile ai up -d && docker compose exec ollama ollama pull llam
 
 Set `SMTP_HOST` (and friends, see `.env.example`) so password-reset emails can be sent in production.
 
-## Free demo hosting (Hugging Face Spaces)
+## Free demo hosting (Render)
 
-[deploy/huggingface/](deploy/huggingface/) packages the app as one container: the API serves the built frontend,
-SQLite and uploads live on the Space's temporary disk, and the deterministic engine answers questions. Free Spaces
-sleep when idle and lose their data on restart, so this is a demo, not a place for real business data.
+[deploy/container/](deploy/container/) packages the app as one container: the API serves the built frontend,
+SQLite and uploads live on the instance's temporary disk, and the deterministic engine answers questions.
+[render.yaml](render.yaml) describes it as one free Render web service.
 
-```bash
-pip install huggingface_hub
-hf auth login                                                # a token with write access
-python scripts/deploy_huggingface.py <username>/insightiq    # uploads the last commit (git-tracked files only)
-```
+1. Push this repository to GitHub.
+2. On [render.com](https://render.com), sign in with GitHub → **New → Blueprint** → pick the repository → **Apply**.
 
-The app is then at `https://<username>-insightiq.hf.space`. To keep sessions across restarts, add a `SECRET_KEY`
-secret in the Space settings; otherwise a random key is generated on every start.
+Free instances have 512 MB RAM, sleep after 15 minutes without traffic (the next visit takes about a minute)
+and lose their data on every restart or redeploy, so this is a demo, not a place for real business data.
+
+The same container also runs on Hugging Face Spaces (`python scripts/deploy_huggingface.py <user>/insightiq`),
+but Docker Spaces there need a PRO subscription.
 
 ## Tests
 

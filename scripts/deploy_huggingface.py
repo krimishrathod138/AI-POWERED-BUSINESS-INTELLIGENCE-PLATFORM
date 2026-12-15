@@ -1,8 +1,10 @@
 """Publish the committed project to a Hugging Face Space (Docker SDK).
 
 Only files tracked by git at HEAD are uploaded (via `git archive`), so .env, the local database,
-uploads and virtualenvs can never be included. The Space gets deploy/huggingface/Dockerfile and
-README.md at its root.
+uploads and virtualenvs can never be included. The Space gets deploy/container/Dockerfile and
+deploy/container/SPACE_README.md (as README.md) at its root.
+
+Note: Hugging Face requires a PRO subscription to run Docker Spaces on its free CPU hardware.
 
 Usage (needs `pip install huggingface_hub` and a write token from https://huggingface.co/settings/tokens):
     hf auth login                      # or set HF_TOKEN in the environment
@@ -21,7 +23,9 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SPACE_FILES = ROOT / "deploy" / "huggingface"
+SPACE_FILES = ROOT / "deploy" / "container"
+# The Space page shows the app in a frame on huggingface.co, so allow that origin and a cross-site cookie.
+SPACE_VARIABLES = {"PORT": "7860", "FRAME_ANCESTORS": "https://huggingface.co", "REFRESH_COOKIE_SAMESITE": "none"}
 
 
 def main() -> int:
@@ -46,7 +50,7 @@ def main() -> int:
             tar.extractall(snap, filter="data")
         shutil.rmtree(snap / ".github", ignore_errors=True)  # CI belongs to GitHub, not the Space
         shutil.copy(SPACE_FILES / "Dockerfile", snap / "Dockerfile")
-        shutil.copy(SPACE_FILES / "README.md", snap / "README.md")
+        shutil.copy(SPACE_FILES / "SPACE_README.md", snap / "README.md")
 
         if a.dry_run:
             files = sorted(str(f.relative_to(snap)).replace("\\", "/") for f in snap.rglob("*") if f.is_file())
@@ -54,6 +58,8 @@ def main() -> int:
             print("\n".join(files))
             return 0
         api.create_repo(a.space, repo_type="space", space_sdk="docker", private=a.private, exist_ok=True)
+        for key, value in SPACE_VARIABLES.items():
+            api.add_space_variable(a.space, key, value)
         api.upload_folder(repo_id=a.space, repo_type="space", folder_path=str(snap),
                           commit_message="Deploy InsightIQ", delete_patterns="*")
     print(f"Uploaded. Build progress: https://huggingface.co/spaces/{a.space}")

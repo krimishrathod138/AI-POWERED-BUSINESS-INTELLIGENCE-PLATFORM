@@ -1,0 +1,16 @@
+# Render Blueprint: one free web service running the single-container build.
+# Free instances sleep after 15 minutes without traffic and lose uploaded data on every restart/redeploy.
+services:
+  - type: web
+    name: insightiq
+    runtime: docker
+    plan: free
+    dockerfilePath: ./deploy/container/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: MAX_UPLOAD_MB
+        value: "20"
