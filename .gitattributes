@@ -1,0 +1,7 @@
+# Keep LF line endings in the repository and working copy (CI and Docker images run on Linux).
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.png binary
+*.xlsx binary
+*.xls binary
+*.pdf binary
