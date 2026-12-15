@@ -3,10 +3,11 @@ from __future__ import annotations
 
 import logging
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 from fastapi import FastAPI, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import FileResponse, JSONResponse
 
 from app.api.router import api_router
 from app.core.config import get_settings
@@ -50,12 +51,20 @@ app.add_middleware(
 )
 
 
+FRAME_ANCESTORS = " ".join(o for o in settings.frame_ancestors.split() if o.startswith("https://")) or "'none'"
+CSP = ("default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; "
+       f"img-src 'self' data: blob:; connect-src 'self'; frame-ancestors {FRAME_ANCESTORS}")
+
+
 @app.middleware("http")
 async def security_headers(request: Request, call_next):
     response = await call_next(request)
     response.headers.setdefault("X-Content-Type-Options", "nosniff")
-    response.headers.setdefault("X-Frame-Options", "DENY")
+    if FRAME_ANCESTORS == "'none'":
+        response.headers.setdefault("X-Frame-Options", "DENY")
     response.headers.setdefault("Referrer-Policy", "strict-origin-when-cross-origin")
+    if not request.url.path.startswith("/api/"):
+        response.headers.setdefault("Content-Security-Policy", CSP)
     return response
 
 
@@ -72,3 +81,18 @@ app.include_router(api_router, prefix=settings.api_prefix)
 @app.get("/api/health", tags=["System"])
 def health():
     return {"status": "ok", "app": settings.app_name, "environment": settings.environment}
+
+
+# Single-container hosting: serve the built frontend (SPA) when STATIC_DIR points at it.
+_static = Path(settings.static_dir).resolve() if settings.static_dir else None
+if _static and (_static / "index.html").is_file():
+
+    @app.get("/{path:path}", include_in_schema=False)
+    def spa(path: str):
+        if path.startswith("api/"):
+            return JSONResponse({"detail": "Not Found"}, status_code=404)
+        target = (_static / path).resolve()
+        if path and target.is_file() and target.is_relative_to(_static):
+            cache = "public, max-age=31536000, immutable" if path.startswith("assets/") else "no-cache"
+            return FileResponse(target, headers={"Cache-Control": cache})
+        return FileResponse(_static / "index.html", headers={"Cache-Control": "no-cache"})

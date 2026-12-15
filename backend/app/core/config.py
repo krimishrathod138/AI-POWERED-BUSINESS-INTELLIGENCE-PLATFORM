@@ -55,6 +55,13 @@ class Settings(BaseSettings):
 
     cors_origins: list[str] =["http://localhost:5173", "http://127.0.0.1:5173", "http://localhost:8080"]
 
+    # Single-container hosting (e.g. Hugging Face Spaces): serve the built frontend from this directory.
+    static_dir: str = ""
+    # Space-separated origins allowed to embed the app in a frame (empty = no framing allowed).
+    frame_ancestors: str = ""
+    # SameSite for the refresh cookie: strict (default) | lax | none (needed when the app is embedded cross-site).
+    refresh_cookie_samesite: str = "strict"
+
     # Storage / uploads
     storage_dir: Path = PROJECT_DIR / "storage"
     max_upload_mb: int = 50

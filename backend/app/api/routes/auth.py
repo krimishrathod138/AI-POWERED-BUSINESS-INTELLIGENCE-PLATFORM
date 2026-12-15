@@ -27,13 +27,16 @@ REFRESH_COOKIE = "iq_refresh"
 
 def _set_refresh_cookie(response: Response, token: str) -> None:
     s = get_settings()
+    samesite = s.refresh_cookie_samesite.lower()
+    if samesite not in ("strict", "lax", "none"):
+        samesite = "strict"
     response.set_cookie(
         REFRESH_COOKIE,
         token,
         max_age=s.refresh_token_days * 86400,
         httponly=True,
-        secure=s.environment == "production",
-        samesite="strict",
+        secure=s.environment == "production" or samesite == "none",  # browsers drop SameSite=None without Secure
+        samesite=samesite,
         path=f"{s.api_prefix}/auth",
     )
 
@@ -88,7 +91,12 @@ def logout(
     db: Session = Depends(get_db),
 ):
     auth_service.logout(db, (body.refresh_token if body else None) or cookie_token)
-    response.delete_cookie(REFRESH_COOKIE, path=f"{get_settings().api_prefix}/auth")
+    s = get_settings()
+    samesite = s.refresh_cookie_samesite.lower()
+    if samesite == "none":  # a cross-site (embedded) browser only accepts the clearing cookie with the same attributes
+        response.delete_cookie(REFRESH_COOKIE, path=f"{s.api_prefix}/auth", secure=True, httponly=True, samesite="none")
+    else:
+        response.delete_cookie(REFRESH_COOKIE, path=f"{s.api_prefix}/auth")
     response.status_code = 204
     return response
 

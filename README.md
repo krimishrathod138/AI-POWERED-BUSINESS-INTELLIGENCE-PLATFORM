@@ -70,6 +70,21 @@ docker compose --profile ai up -d && docker compose exec ollama ollama pull llam
 
 Set `SMTP_HOST` (and friends, see `.env.example`) so password-reset emails can be sent in production.
 
+## Free demo hosting (Hugging Face Spaces)
+
+[deploy/huggingface/](deploy/huggingface/) packages the app as one container: the API serves the built frontend,
+SQLite and uploads live on the Space's temporary disk, and the deterministic engine answers questions. Free Spaces
+sleep when idle and lose their data on restart, so this is a demo, not a place for real business data.
+
+```bash
+pip install huggingface_hub
+hf auth login                                                # a token with write access
+python scripts/deploy_huggingface.py <username>/insightiq    # uploads the last commit (git-tracked files only)
+```
+
+The app is then at `https://<username>-insightiq.hf.space`. To keep sessions across restarts, add a `SECRET_KEY`
+secret in the Space settings; otherwise a random key is generated on every start.
+
 ## Tests
 
 ```powershell
