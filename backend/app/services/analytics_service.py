@@ -111,9 +111,17 @@ def overview(db: Session, workspace_id: str, dataset_ids: list[str] | None = Non
     if sales_ds:
         k = dataset_kpis(db, workspace_id, sales_ds.id)
         sales = k.get("sales")
-        out["sales_dataset"] = k["dataset"]
-        out["sales"] = sales
-        out["customers"] = k.get("customers")
+        totals = (sales or {}).get("totals") or {}
+        if sales and (totals.get("records", 0) < 2 or not totals.get("revenue")):
+            # A tiny or revenue-less file (e.g. a one-row tax summary detected as "sales") would put
+            # "Revenue 0" on the dashboard and in reports. Skip it and say why instead of showing a fake KPI.
+            out["skipped_datasets"] = [{"name": k["dataset"]["name"], "version": k["dataset"]["version"],
+                                        "reason": f"only {totals.get('records', 0)} row(s)" if totals.get("records", 0) < 2 else "no revenue values"}]
+            sales, sales_ds = None, None
+        else:
+            out["sales_dataset"] = k["dataset"]
+            out["sales"] = sales
+            out["customers"] = k.get("customers")
     if exp_ds:
         k = dataset_kpis(db, workspace_id, exp_ds.id)
         out["expense_dataset"] = k["dataset"]

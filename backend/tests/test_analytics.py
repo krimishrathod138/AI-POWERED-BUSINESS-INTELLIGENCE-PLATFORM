@@ -100,6 +100,18 @@ def test_overview_with_net_profit_and_customers(client, user):
     assert sum(s["customers"] for s in c["rfm_segments"]) == c["total_customers"]
 
 
+def test_overview_skips_unusable_single_row_sales_dataset(client, user):
+    """A one-row return file must not become the headline 'Revenue 0 / Orders 1' on dashboards and reports."""
+    ws = create_workspace(client, user)
+    one_row = SALES.head(1).to_csv(index=False).encode()
+    upload_dataset(client, user, ws, SAMPLE_DIR / "x.csv", name="Tiny", content=one_row, filename="tiny.csv")
+    upload_dataset(client, user, ws, SAMPLE_DIR / "Expenses.xlsx", name="Expenses", sheet="Expenses")
+    ov = client.get(f"/api/v1/workspaces/{ws}/analytics/overview", headers=user["headers"]).json()
+    assert not ov.get("sales")
+    assert [s["name"] for s in ov["skipped_datasets"]] == ["Tiny"]
+    assert ov["expenses"]["totals"]["expenses"] > 0
+
+
 def test_query_endpoint_and_errors(client, user):
     ws = create_workspace(client, user)
     ds = upload_dataset(client, user, ws, SAMPLE_DIR / "Sales_Sample_3k.csv")
