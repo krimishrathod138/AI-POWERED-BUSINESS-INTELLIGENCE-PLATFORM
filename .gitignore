@@ -1,0 +1,32 @@
+# secrets
+.env
+*.env.local
+backend/.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# node / build
+node_modules/
+frontend/dist/
+frontend/playwright-report/
+frontend/test-results/
+frontend/screenshots/
+*.tsbuildinfo
+
+# runtime data (uploads, parquet versions, reports, sqlite db, embedded postgres)
+storage/*
+!storage/.gitkeep
+pgdata/
+.pgdata/
+
+# os / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

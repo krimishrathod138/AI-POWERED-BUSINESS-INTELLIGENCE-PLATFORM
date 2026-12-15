@@ -1,0 +1,2041 @@
+Order_ID,Order_Date,Customer_Name,Product,Category,Region,Quantity,Sales,Cost
+SO-130127,2026-06-01,,NAS 2-Bay,Storage,North,9,2665.82,1690.81
+SO-148665,2025-07-11,Redwood Traders,View 27 QHD,Monitors,South,3,-823.27,657.31
+SO-127597,2025-11-15,Juniper Traders,Wireless Mouse,Accessories,East,20,638.65,373.95
+SO-119323,2025-01-21,Delta Labs,Portable 15,Monitors,South,3,910.22,632.68
+SO-149214,2025-04-09,Vertex Solutions,Range Extender,Networking,East,6,420.95,308.8
+SO-146929,2024-07-10,Meridian Industries,Project Planner,Software,North,4,553.46,216.55
+SO-132846,2026-11-25,Fusion Systems,NAS 2-Bay,Storage,West,5,985.58,1016.0
+SO-100938,2024-07-09,Orbit Traders,View 27 QHD,Monitors,West,14,3288.28,3087.12
+SO-112249,2026-10-04,Evergreen Group,Wireless Mouse,Accessories,North,1,29.67,18.33
+SO-146595,2025-12-29,Lumen Labs,NAS 2-Bay,Storage,South,1,315.72,198.71
+SO-133233,2026-08-16,Sofia Patel,Mesh Kit 3,Networking,South,1,221.76,179.89
+SO-120693,2026-01-05,Pinnacle Retail,NAS 2-Bay,Storage,South,10,3068.52,2019.57
+SO-105762,2025-08-03,Ravi Nair,Laptop Sleeve,Accessories,North,2,152.77,82.04
+SO-143674,2024-12-12,Kabir Taylor,WorkStation Z,Laptops,Central,2,2516.55,2094.51
+SO-128991,2025-12-07,Meridian Industries,WorkStation Z,Laptops,North,24,33311.41,24716.96
+SO-117018,2025-12-01,Granite Industries,HDD 4TB,Storage,,1,212.07,180.0
+SO-146790,2025-04-25,Quartz Group,Dev Tools Pro,Software,EAST,6,1317.72,366.61
+SO-145202,2026-10-07,Pinnacle Traders,USB Drive 256GB,Storage,East,7,N/A,1933.81
+SO-123774,2026-06-09,Bluewave Group,Range Extender,Networking,North,17,1211.44,864.23
+SO-116681,2025-02-25,Apex Group,Access Point,Networking,East,5,1031.38,748.11
+SO-128370,2026-11-04,Pinnacle Retail,USB Drive 256GB,Storage,South,6,2060.13,1668.65
+SO-111509,2026-05-18,Evergreen Retail,NAS 2-Bay,Storage,North,5,1438.29,1017.82
+SO-110033,2025-05-13,Vertex Solutions,StudentBook,Laptops,east,8,9646.84,8983.76
+SO-119594,2026-11-09,Meridian Industries,Docking Station,Accessories,North,12,196.14,112.42
+SO-105991,2026-10-12,Pinnacle Traders,View 27 QHD,Monitors,East,7,1904.15,1577.73
+SO-112093,2026-03-19,Kabir Taylor,NAS 2-Bay,Storage,Central,1,291.44,196.01
+SO-102858,2026-06-04,Mateo Rossi,View 27 QHD,Monitors,West,2,398.88,452.81
+SO-104511,2025-12-27,Meridian Industries,Antivirus 1Y,Software,North,23,14285.75,4032.22
+SO-139998,2026-05-13,Sofia Nair,Design Studio,Software,West,2,260.69,94.23
+SO-133307,2026-09-16,Delta Industries,Docking Station,Accessories,West,2,25.12,18.32
+SO-140031,2026-09-21,Chloe Kumar,Docking Station,Accessories,North,3,46.06,28.12
+SO-121407,2026-09-24,Bluewave Group,Laptop Sleeve,Accessories,North,7,436.96,288.4
+SO-103593,2025-10-16,Delta Retail,Portable SSD 1TB,Storage,South,2,293.62,236.67
+SO-142496,2025-12-06,Evergreen Retail,Laptop Sleeve,Accessories,North,3,207.56,128.18
+SO-119014,2026-07-06,Ion Retail,NAS 2-Bay,Storage,South,9,2784.18,1825.83
+SO-130248,2026-01-19,Liam Brown,Portable SSD 1TB,Storage,,3,477.73,364.91
+SO-111524,2025-07-28,Orbit Traders,Mech Keyboard,Accessories,West,15,1193.1,761.94
+SO-102082,2026-10-06,Pinnacle Retail,GamerPro 17,Laptops,East,15,18459.22,19382.68
+SO-119190,2025-11-10,Maya Iyer,NAS 2-Bay,Storage,West,3,872.35,600.67
+SO-133883,2025-07-10,Kabir Lopez,NAS 2-Bay,Storage,West,3,891.14,608.31
+SO-144081,2024-04-23,Leah Silva,Portable 15,Monitors,South,3,949.12,682.46
+SO-144038,2025-11-06,Meridian Industries,StudentBook,Laptops,North,21,26163.68,23137.9
+SO-103933,2024-12-31,Pinnacle Industries,NAS 2-Bay,Storage,West,14,-3999.58,2859.66
+SO-125412,2025-06-16,Meridian Industries,UltraBook 13,Laptops,,11,17046.58,14643.85
+SO-137094,2024-12-09,Lumen Industries,Docking Station,Accessories,East,8,118.69,75.01
+SO-132783,2025-12-12,Delta Industries,Range Extender,Networking,East,14,1067.75,698.03
+SO-125453,2026-06-13,Keystone Labs,EcoBook Air,Laptops,South,2,3212.47,2604.02
+SO-125887,2025-03-27,Pinnacle Retail,NAS 2-Bay,Storage,South,10,3135.84,2027.1
+SO-117816,2026-10-08,Pinnacle Retail,NAS 2-Bay,Storage,,16,4362.75,3276.53
+SO-115689,2025-01-24,Bluewave Systems,UltraBook 13,Laptops,Central,9,12844.62,11985.46
+SO-148960,2024-07-10,Meridian Industries,NAS 2-Bay,Storage,North,24,7124.7,4782.12
+SO-141928,2026-06-09,Bluewave Group,Range Extender,Networking,North,17,1200.9,832.66
+SO-134382,2026-10-07,Bluewave Group,Range Extender,Networking,North,23,1426.1,1127.47
+SO-114086,2026-02-03,Delta Retail,Docking Station,Accessories,,3,53.39,29.04
+SO-115136,2024-03-13,Redwood Traders,NAS 2-Bay,Storage,SOUTH,22,5737.23,4492.82
+SO-142656,2026-10-11,Granite Traders,Docking Station,Accessories,Central,3,,28.6
+SO-103727,2025-07-24,Omar Lopez,Access Point,Networking,North,1,205.03,147.64
+SO-138866,2024-08-09,Juniper Traders,Range Extender,Networking,West,3,215.09,147.78
+SO-122066,2026-08-16,Sofia Patel,Docking Station,Accessories,South,3,50.45,28.19
+SO-113427,2025-05-10,Keystone Retail,SSD 1TB,Storage,West,1,122.52,111.07
+SO-106069,2025-12-10,Juniper Group,USB-C Hub,Accessories,Central,24,550.11,303.99
+SO-103037,2025-12-08,Keystone Partners,NAS 2-Bay,Storage,East,4,1217.45,818.59
+SO-127800,2024-06-18,Pinnacle Industries,NAS 2-Bay,Storage,West,21,-6130.54,4374.48
+SO-126329,2025-09-01,Redwood Traders,USB-C Hub,Accessories,South,20,499.15,251.56
+SO-113116,2025-11-08,Juniper Systems,NAS 4-Bay,Storage,North,15,4195.78,3332.42
+SO-131009,2026-02-17,Keystone Retail,Range Extender,Networking,West,3,205.1,147.71
+SO-144586,2024-01-01,Ivy Rossi,NAS 2-Bay,Storage,North,2,615.46,398.93
+SO-131364,2026-08-15,Meridian Systems,USB-C Hub,Accessories,North,8,203.45,100.93
+SO-102810,2025-07-19,Keystone Industries,Laptop Sleeve,Accessories,Central,5,357.57,211.84
+SO-148750,2025-08-01,,Laptop Sleeve,Accessories,East,9,593.36,391.22
+SO-144918,06/04/2026,Lumen Industries,USB Drive 256GB,Storage,North,8,2637.47,2207.18
+SO-100178,2026-10-02,Ethan Brown,USB-C Hub,Accessories,South,1,24.16,12.3
+SO-133133,2024-07-04,Juniper Traders,Mech Keyboard,Accessories,West,5,405.71,252.07
+SO-120260,2026-06-09,Bluewave Group,UltraBook 13,Laptops,North,24,33226.92,32536.38
+SO-123471,2025-11-06,Redwood Systems,USB-C Hub,Accessories,North,9,235.95,114.05
+SO-143122,15/08/2026,Meridian Systems,WiFi Router AX,Networking,North,7,1522.86,1065.84
+SO-121390,11/02/2024,Omar Brown,Wireless Mouse,Accessories,North,3,92.82,54.68
+SO-131291,2025-12-29,Summit Partners,Portable 15,Monitors,East,5,1433.01,1144.75
+SO-116379,2025-10-07,Leah Garcia,Backup Cloud,Software,West,1,279.42,94.0
+SO-149622,2026-06-09,Bluewave Group,Portable 15,Monitors,North,19,6051.04,4157.32
+SO-121160,2025-05-19,Redwood Traders,Office Suite,Software,South,16,10849.78,4063.31
+SO-123337,2026-04-08,Cedar Retail,Backup Cloud,Software,North,10,2909.11,962.22
+SO-106710,2025-11-06,Redwood Systems,Dev Tools Pro,Software,North,7,1693.88,436.6
+SO-147775,2024-03-18,Pinnacle Retail,USB Drive 256GB,Storage,South,4,1378.74,1051.37
+SO-142979,2026-07-13,Northstar Systems,NAS 4-Bay,Storage,South,3,863.54,678.75
+SO-138052,2026-09-18,Keystone Industries,EcoBook Air,Laptops,Central,8,10072.32,10269.97
+SO-137843,2025-09-23,Redwood Labs,Headset Pro,Accessories,East,9,273.51,179.75
+SO-147133,2026-06-08,Cedar Retail,View 27 QHD,Monitors,South,3,784.66,662.46
+SO-105039,2026-06-08,Cedar Retail,NAS 2-Bay,Storage,South,22,6645.86,4503.37
+SO-119926,2025-09-22,Evergreen Traders,Range Extender,Networking,South,23,1532.75,1137.54
+SO-139310,2026-08-12,Ravi Lopez,View 27 QHD,Monitors,Central,2,524.32,450.4
+SO-108341,2024-10-12,Cedar Systems,StudentBook,Laptops,East,8,9327.37,9193.28
+SO-103114,2026-08-04,Meridian Industries,Design Studio,Software,North,24,3878.69,1212.9
+SO-136776,04/09/2025,Bluewave Systems,View 27 QHD,Monitors,South,1,248.54,221.74
+SO-106726,2025-08-16,Apex Retail,USB Drive 256GB,Storage,North,9,3196.29,2482.64
+SO-139810,2025-01-13,Maya Iyer,NAS 2-Bay,Storage,West,1,305.22,205.12
+SO-114625,2024-08-15,Aarav Silva,Portable 15,Monitors,North,3,885.32,670.65
+SO-113058,2026-06-27,Northstar Traders,SSD 2TB,Storage,Central,1,97.35,83.39
+SO-107323,2024-04-18,Cedar Labs,Range Extender,Networking,West,4,297.11,
+SO-136539,2025-10-07,Fusion Systems,NAS 2-Bay,Storage,West,5,1465.76,1005.49
+SO-145241,2025-07-21,Apex Group,UltraBook 13,Laptops,East,8,11432.27,10748.86
+SO-117988,2024-09-10,Maya Iyer,Mesh Kit 3,Networking,West,3,678.3,537.31
+SO-133056,2025-01-28,Apex Partners,HDD 4TB,Storage,West,19,4138.11,3289.03
+SO-101806,2026-07-30,Pinnacle Retail,NAS 2-Bay,Storage,South,11,2776.55,2247.26
+SO-121842,2025-07-30,Anaya Rossi,Laptop Sleeve,Accessories,North,1,69.37,40.86
+SO-141775,2024-06-30,Ivy Mehta,USB Drive 256GB,Storage,South,1,338.8,268.24
+SO-143521,2025-10-08,Arjun Taylor,USB Drive 256GB,Storage,East,3,981.91,803.98
+SO-119398,2026-06-08,Cedar Retail,NAS 2-Bay,Storage,South,9,2744.35,1802.34
+SO-141182,2026-03-07,Fusion Retail,Portable 15,Monitors,East,7,1766.14,1591.77
+SO-118070,2024-10-18,Orbit Solutions,NAS 2-Bay,Storage,East,6,1705.12,1240.16
+SO-125131,2026-09-22,Anaya Garcia,NAS 4-Bay,Storage,North,2,561.49,446.26
+SO-139164,2026-10-25,Orbit Traders,Laptop Sleeve,Accessories,West,21,1017.71,845.0
+SO-140652,2026-03-30,Meridian Traders,USB-C Hub,Accessories,North,12,292.89,149.54
+SO-115943,2026-11-08,Leah Wilson,Mesh Kit 3,Networking,West,2,291.12,351.94
+SO-122473,2025-01-01,Horizon Industries,Portable 15,Monitors,West,23,6667.56,5324.7
+SO-138050,2026-03-31,Quartz Systems,StudentBook,Laptops,East,6,7677.04,6938.79
+SO-104067,2026-09-02,Meridian Systems,View 27 QHD,Monitors,North,6,1289.02,1322.63
+SO-147236,2025-07-28,Maya Iyer,Antivirus 1Y,Software,West,1,594.43,182.26
+SO-132971,2026-06-05,Granite Labs,EcoBook Air,Laptops,North,8,12565.2,10555.38
+SO-117980,2026-08-03,Granite Labs,NAS 2-Bay,Storage,North,11,3364.17,2263.6
+SO-101464,2026-04-08,Cedar Retail,Wireless Mouse,Accessories,North,16,490.55,291.08
+SO-126720,2025-03-07,,View 27 QHD,Monitors,,17,4254.91,3710.8
+SO-122589,2026-03-04,Fusion Systems,StudentBook,Laptops,West,2,1771.69,2177.34
+SO-117765,2026-08-16,Sofia Patel,WiFi Router AX,Networking,South,3,650.99,463.01
+SO-102156,2025-07-25,Granite Labs,NAS 4-Bay,Storage,East,8,2453.68,1806.66
+SO-145990,2026-05-06,Meridian Industries,HDD 4TB,Storage,North,11,2440.66,1906.86
+SO-103178,2025-02-01,Liam Garcia,Docking Station,Accessories,North,3,51.26,28.23
+SO-140437,2025-09-04,Fusion Solutions,Wireless Mouse,Accessories,Central,4,138.8,76.28
+SO-129604,2026-07-29,Vertex Partners,Dev Tools Pro,Software,East,21,5259.55,1304.42
+SO-141769,2024-10-05,Vertex Systems,NAS 2-Bay,Storage,East,3,862.55,603.51
+SO-142406,2024-09-20,Delta Partners,USB-C Hub,Accessories,Central,unknown,248.89,139.19
+SO-128361,2026-07-05,Arjun Khan,NAS 2-Bay,Storage,South,2,572.76,408.2
+SO-134747,2024-07-10,Meridian Industries,NAS 2-Bay,Storage,North,22,6493.14,
+SO-113785,2025-09-13,Horizon Systems,HDD 4TB,Storage,Central,10,2362.64,1754.16
+SO-101112,2025-08-28,Summit Retail,NAS 2-Bay,Storage,central,12,3442.69,2363.61
+SO-118645,2024-12-22,Orbit Retail,Mesh Kit 3,Networking,West,6,1279.44,1066.93
+SO-127808,2026-03-11,Meridian Traders,Range Extender,Networking,North,20,1405.9,1040.03
+SO-112601,2024-06-11,Summit Retail,NAS 2-Bay,Storage,West,4,,789.38
+SO-121756,2025-05-10,Keystone Retail,UltraBook 13,Laptops,West,8,11715.94,10846.02
+SO-115940,2025-05-17,,View 24 FHD,Monitors,East,19,4234.22,2851.29
+SO-119806,2024-06-03,Pinnacle Retail,NAS 2-Bay,Storage,South,23,7277.18,4745.68
+SO-120591,2026-04-09,Keystone Traders,USB Drive 256GB,Storage,South,5,1652.15,1375.42
+SO-147410,2026-11-15,Delta Industries,NAS 2-Bay,Storage,East,18,5392.42,3615.83
+SO-143256,2025-07-17,Granite Retail,NAS 2-Bay,Storage,East,1,305.17,201.23
+SO-100272,2026-04-26,Northstar Solutions,GamerPro 17,Laptops,East,8,12768.45,10274.06
+SO-146715,2026-10-05,Emma Nair,NAS 2-Bay,Storage,East,1,262.39,200.09
+SO-123113,2026-11-11,Summit Retail,Dev Tools Pro,Software,Central,18,3862.7,1081.34
+SO-100928,2026-07-22,Granite Labs,Office Suite,Software,East,3,1993.26,764.27
+SO-108664,2026-05-12,Apex Group,Wireless Mouse,Accessories,East,15,425.22,276.06
+SO-113604,2025-08-03,Pinnacle Retail,CurveWide 34,Monitors,West,9,3014.64,2122.66
+SO-149011,2026-04-30,Keystone Retail,CurveWide 34,Monitors,South,4,1369.36,936.7
+SO-124369,2026-04-08,Cedar Retail,NAS 2-Bay,Storage,North,11,2983.2,2254.1
+SO-116239,2026-08-15,Meridian Systems,NAS 2-Bay,Storage,North,7,2129.69,1394.82
+SO-127404,2026-11-11,Meridian Systems,NAS 2-Bay,Storage,North,4,1098.24,787.75
+SO-109090,2026-10-10,Meridian Industries,NAS 2-Bay,Storage,North,23,5119.95,4657.11
+SO-122372,2024-01-09,Evergreen Systems,EcoBook Air,Laptops,Central,13,19229.24,17018.05
+SO-107209,2025-09-17,Meridian Industries,Range Extender,Networking,North,15,1065.57,757.53
+SO-149162,2026-06-08,,Wireless Mouse,Accessories,South,4,109.77,73.05
+SO-126890,2024-12-08,Vertex Systems,NAS 2-Bay,Storage,East,1,290.38,203.19
+SO-138407,2026-06-30,Summit Systems,USB-C Hub,Accessories,West,13,244.43,168.36
+SO-127992,2026-11-03,Orbit Traders,NAS 2-Bay,Storage,West,19,4269.07,3747.95
+SO-141494,2025-07-11,Arjun Kumar,NAS 2-Bay,Storage,North,3,811.15,615.02
+SO-145591,2025-07-19,Keystone Industries,Wireless Mouse,Accessories,Central,10,299.81,184.93
+SO-120459,28/03/2026,Keystone Industries,Mesh Kit 3,Networking,Central,4,791.93,721.19
+SO-138300,2025-07-18,Granite Labs,Portable SSD 1TB,Storage,North,9,1462.7,1074.34
+SO-109370,2025-08-30,Granite Traders,Wireless Mouse,Accessories,West,6,165.2,110.46
+SO-104533,2026-10-19,Meridian Industries,EcoBook Air,Laptops,North,23,35706.3,29037.9
+SO-127773,2025-10-05,Orbit Partners,View 24 FHD,Monitors,North,6,1159.99,897.56
+SO-139759,2026-04-28,Meridian Industries,UltraBook 13,Laptops,North,8,12204.15,10772.95
+SO-140038,2026-03-06,Vertex Retail,USB Drive 256GB,Storage,West,5,1225.41,1347.98
+SO-101104,2024-07-01,Orbit Traders,Mesh Kit 3,Networking,West,7,1537.83,1252.34
+SO-149741,2026-04-23,Apex Labs,Access Point,Networking,Central,2,366.46,295.27
+SO-136843,2024-01-05,Redwood Traders,View 32 4K,Monitors,South,10,1905.77,1512.9
+SO-126950,2025-07-19,Keystone Industries,NAS 2-Bay,Storage,Central,7,2069.36,1475.03
+SO-119758,2026-06-18,Pinnacle Retail,WiFi Router AX,Networking,Central,8,1590.52,1216.09
+SO-129796,2026-03-17,Keystone Retail,NAS 4-Bay,Storage,West,2,450.0,442.8
+SO-144203,2026-06-24,Granite Traders,Dev Tools Pro,Software,Central,9,2444.17,544.19
+SO-105880,2026-09-30,Granite Retail,USB Drive 256GB,Storage,South,1,286.55,271.01
+SO-121872,2026-04-08,Aarav Rossi,Portable 15,Monitors,East,3,800.69,692.89
+SO-109906,2025-03-21,Lumen Industries,Docking Station,Accessories,  North,9,138.88,83.47
+SO-117997,2025-07-27,Aarav Shah,Portable 15,Monitors,North,2,618.32,451.2
+SO-119682,2024-09-20,Delta Partners,NAS 2-Bay,Storage,Central ,11,3347.14,2216.77
+SO-145813,2025-10-23,Orbit Retail,HDD 4TB,Storage,west,1,236.77,182.7
+SO-106579,2025-08-10,Keystone Retail,Webcam HD,Accessories,West,1,74.4,36.78
+SO-121630,22/03/2026,Lucas Silva,EcoBook Air,Laptops,,1,1627.7,1327.24
+SO-104213,2025-01-13,Meridian Systems,View 27 QHD,Monitors,North,5,1534.04,1117.46
+SO-139284,2025-05-10,Keystone Retail,View 27 QHD,Monitors,West,5,1421.56,1098.25
+SO-100328,2026-08-16,Sofia Patel,Range Extender,Networking,South,1,66.72,47.7
+SO-126231,2026-08-31,Sofia Chen,StudentBook,Laptops,Central,2,2268.13,2197.05
+SO-105139,2025-02-26,Bluewave Industries,Backup Cloud,Software,  North,7,2004.02,653.15
+SO-112421,2025-05-26,Quartz Systems,NAS 2-Bay,Storage,South,5,1390.3,1004.25
+SO-124434,17/12/2024,Vertex Partners,Wireless Mouse,Accessories,East,14,433.92,263.22
+SO-126934,2024-10-16,Anaya Silva,CurveWide 34,Monitors,West,2,674.5,478.43
+SO-135386,2026-05-12,Fusion Industries,EcoBook Air,Laptops,East,23,34864.55,29169.8
+SO-129031,2026-11-30,Redwood Traders,Wireless Mouse,Accessories,South,4,113.57,76.06
+SO-103720,2024-05-18,Granite Solutions,Switch 24P,Networking,South,12,1222.85,1053.82
+SO-114167,2025-11-17,Delta Systems,NAS 2-Bay,Storage,East,3,805.99,597.83
+SO-135979,2026-10-06,Pinnacle Industries,NAS 2-Bay,Storage,West,21,4326.17,4372.04
+SO-112976,2026-01-19,Ethan Brown,USB-C Hub,Accessories,South,3,70.51,37.7
+SO-103206,2026-05-22,Keystone Partners,NAS 2-Bay,Storage,North,18,5843.74,3603.31
+SO-135281,2025-03-17,Orbit Traders,UltraBook 13,Laptops,West,18,28400.76,24514.64
+SO-115244,2026-10-29,Leah Wilson,WiFi Router AX,Networking,West,3,438.6,473.35
+SO-107899,2024-07-10,Meridian Industries,View 27 QHD,Monitors,North,10,2517.18,2244.05
+SO-106382,2026-07-20,Meridian Traders,Portable 15,Monitors,East,24,6927.05,5274.06
+SO-125251,2025-08-25,Arjun Shah,Portable 15,Monitors,South,1,311.52,222.84
+SO-104250,2025-10-28,Pinnacle Industries,NAS 2-Bay,Storage,West,22,6167.52,4441.92
+SO-135148,2024-04-07,Redwood Industries,NAS 2-Bay,Storage,North,12,3187.25,2428.17
+SO-148792,2026-06-09,Bluewave Group,Wireless Mouse,Accessories,North,19,578.89,352.38
+SO-147139,2026-02-09,Lumen Labs,View 27 QHD,Monitors,South,4,1125.54,889.49
+SO-146644,2026-06-08,Leah Rossi,Mech Keyboard,Accessories,North,2,150.64,98.48
+SO-120443,2024-05-18,Fusion Industries,WiFi Router AX,Networking,East,9,1863.71,1390.81
+SO-141262,2024-11-12,Keystone Solutions,USB Drive 256GB,Storage,Central,5,1764.94,1375.42
+SO-115513,2025-10-05,Juniper Group,NAS 2-Bay,Storage,  Central,16,5040.26,3170.33
+SO-108309,2025-12-02,Pinnacle Retail,NAS 2-Bay,Storage,South,17,4574.2,3560.34
+SO-133236,2026-03-06,Vertex Retail,View 27 QHD,Monitors,West,18,3650.91,4009.31
+SO-134456,2025-03-08,Quartz Traders,UltraBook 13,Laptops,West,24,37646.64,31721.92
+SO-132335,2024-06-03,Pinnacle Retail,NAS 2-Bay,Storage,South,6,1872.28,1183.69
+SO-130839,2026-06-05,Granite Labs,USB Drive 256GB,Storage,North,10,3455.83,2745.43
+SO-132627,2026-01-14,Leah Wilson,StudentBook,Laptops,West,2,2620.83,2265.21
+SO-108899,2026-01-07,Horizon Labs,Range Extender,Networking,Central,3,211.09,144.8
+SO-108657,2024-01-14,Pinnacle Retail,EcoBook Air,Laptops,South,11,16768.58,14116.04
+SO-125827,2025-12-19,Juniper Traders,Wireless Mouse,Accessories,West,5,177.05,89.06
+SO-110158,2026-06-05,Granite Labs,Range Extender,Networking,North,7,518.94,347.56
+SO-134166,2026-03-10,Bluewave Group,Docking Station,Accessories,north,2,34.91,19.22
+SO-105058,2024-09-20,Delta Partners,Webcam HD,Accessories,Central,5,-347.73,182.22
+SO-141246,2025-03-10,Kabir Patel,Dev Tools Pro,Software,South,2,485.85,125.64
+SO-115623,2024-07-31,Kabir Brown,Design Studio,Software,South,1,172.06,49.07
+SO-105120,2025-12-23,Summit Industries,WorkStation Z,Laptops,West,9,12993.91,9441.28
+SO-117189,2026-04-14,Orbit Solutions,NAS 2-Bay,Storage,East,9,2713.84,1875.9
+SO-147242,2026-04-23,Maya Iyer,NAS 2-Bay,Storage,West,2,469.77,406.1
+SO-137669,2025-06-26,Ivy Taylor,USB-C Hub,Accessories,Central,2,55.64,24.72
+SO-119141,2024-07-17,Keystone Traders,Wireless Mouse,Accessories,Central,9,293.45,166.69
+SO-134823,2025-07-31,Cedar Group,Wireless Mouse,Accessories,  West,9,325.17,163.68
+SO-119711,2024-08-10,Mateo Rossi,Range Extender,Networking,West,1,75.84,52.02
+SO-109171,2026-04-14,Mateo Smith,Laptop Sleeve,Accessories,South,1,66.06,41.56
+SO-137580,2025-04-24,Evergreen Labs,View 27 QHD,Monitors,East,7,1877.66,1589.72
+SO-143575,2026-11-09,Granite Solutions,NAS 2-Bay,Storage,East,8,2089.52,1656.9
+SO-120345,2026-07-29,Apex Industries,HDD 4TB,Storage,South,8,2034.44,1421.76
+SO-149216,2024-10-12,Northstar Partners,Headset Pro,Accessories,South,8,258.72,158.58
+SO-115968,2026-11-18,Pinnacle Retail,USB-C Hub,Accessories,West,5,89.19,60.58
+SO-119378,2026-08-02,Leah Smith,UltraBook 13,Laptops,South,1,1585.86,1340.33
+SO-139909,2025-12-02,Meridian Industries,UltraBook 13,Laptops,North,20,33076.59,27398.07
+SO-101825,2025-04-09,Mateo Rossi,UltraBook 13,Laptops,West,1,1540.0,1351.47
+SO-129332,2026-06-18,Orbit Retail,UltraBook 13,Laptops,  North,22,30921.17,29063.75
+SO-125838,2025-07-21,Apex Group,NAS 2-Bay,Storage,East,21,-6165.37,4353.02
+SO-134740,2025-10-23,Orbit Industries,Dev Tools Pro,Software,East,12,2980.67,737.15
+SO-117978,10/09/2026,Pinnacle Group,Cable Pack,Accessories,North,24,1499.41,939.05
+SO-138408,2024-11-21,Horizon Traders,NAS 2-Bay,Storage,East,4,1236.93,797.56
+SO-105028,2024-09-21,Lucas Brown,Wireless Mouse,Accessories,South,1,30.69,18.56
+SO-141932,2026-03-23,Fusion Traders,NAS 2-Bay,Storage,,15,,2889.09
+SO-120614,2026-06-19,Pinnacle Retail,Wireless Mouse,Accessories,South,20,648.71,372.44
+SO-133373,2025-09-20,Summit Group,UltraBook 13,Laptops,East,10,15733.66,14164.42
+SO-135591,2025-11-03,Keystone Retail,NAS 2-Bay,Storage,West,1,306.93,203.46
+SO-128120,2024-11-29,Emma Patel,View 27 QHD,Monitors,West,3,,673.89
+SO-130943,2025-05-06,Meridian Industries,Laptop Sleeve,Accessories,North,15,1014.27,618.36
+SO-100026,2026-06-02,Apex Labs,NAS 2-Bay,Storage,South,23,6191.68,4606.16
+SO-125461,2024-06-28,Ion Systems,Webcam HD,Accessories,West,7,471.84,257.94
+SO-145955,2026-03-24,Quartz Solutions,Dev Tools Pro,Software,North,6,,363.91
+SO-110516,2026-06-11,Delta Industries,Portable 15,Monitors,East,22,6605.13,4964.05
+SO-111891,2026-10-25,Cedar Labs,HDD 4TB,Storage,North ,9,,1585.11
+SO-129173,21/06/2024,Apex Group,Range Extender,Networking,South,4,289.59,195.66
+SO-147694,2026-05-14,Meridian Industries,Range Extender,Networking,North,18,1365.92,889.82
+SO-103734,2026-03-13,Keystone Retail,Portable 15,Monitors,North,5,1446.15,1080.94
+SO-143152,2025-12-02,Keystone Group,Project Planner,Software,Central,4,502.89,216.25
+SO-126349,2026-10-15,Granite Systems,StudentBook,Laptops,West,9,7349.0,10239.11
+SO-143102,2026-06-09,Bluewave Group,NAS 2-Bay,Storage,North,11,3346.96,2151.03
+SO-145230,2026-07-09,Meridian Industries,StudentBook,Laptops,North ,18,23633.08,19154.5
+SO-119099,2025-10-31,Summit Retail,View 27 QHD,Monitors,East,4,N/A,881.35
+SO-127232,2025-07-20,Apex Labs,NAS 2-Bay,Storage,East,9,2211.0,1810.69
+SO-117476,2024-12-16,Apex Group,CurveWide 34,Monitors,South,8,2775.74,1836.15
+SO-114120,2025-04-23,Kabir Rossi,NAS 2-Bay,Storage,Central,1,285.09,202.64
+SO-109659,2026-05-20,Meridian Industries,CurveWide 34,Monitors,North,3,,688.64
+SO-147969,2024-07-06,Apex Retail,NAS 2-Bay,Storage,NORTH,1,286.45,206.87
+SO-132782,2025-10-07,Apex Traders,EcoBook Air,Laptops,South,1,1476.42,1304.83
+SO-131652,2025-01-22,Omar Nair,USB Drive 256GB,Storage,North,3,1037.9,810.25
+SO-100057,2026-03-09,Leah Garcia,NAS 2-Bay,Storage,West,3,592.27,607.86
+SO-115481,2026-05-14,Mateo Rossi,Office Suite,Software,West,1,555.02,245.33
+SO-123231,2024-04-05,Emma Chen,StudentBook,Laptops,West,3,3944.95,3474.49
+SO-122257,2025-10-22,Nora Iyer,Range Extender,Networking,,2,135.93,100.31
+SO-135018,2025-11-16,Apex Group,StudentBook,Laptops,East,11,14004.48,12168.05
+SO-142759,2025-07-25,Arjun Kumar,CurveWide 34,Monitors,North,3,963.06,720.34
+SO-122845,2026-10-28,Delta Labs,NAS 2-Bay,Storage,North,6,1524.48,1210.93
+SO-117299,2025-12-29,,View 27 QHD,Monitors,West,1,269.79,217.75
+SO-105837,2026-06-09,Bluewave Group,Laptop Sleeve,Accessories,North,6,420.61,255.54
+SO-136998,2026-10-18,Meridian Industries,Cable Pack,Accessories,North,18,1169.05,693.88
+SO-131747,2025-03-27,,WorkStation Z,Laptops,East,8,11787.33,8370.66
+SO-129749,2025-08-05,Emma Patel,Design Studio,Software,West,1,,
+SO-131008,2026-11-14,Quartz Systems,Mech Keyboard,Accessories,East,2,151.02,99.7
+SO-109840,2026-07-19,Chloe Rossi,NAS 2-Bay,Storage,south,2,,388.49
+SO-105547,2025-03-24,Ion Traders,USB Drive 256GB,Storage,Central,9,3242.75,2498.89
+SO-132352,2024-07-12,Pinnacle Retail,NAS 2-Bay,Storage,East,1,285.32,198.41
+SO-110976,2026-04-21,Granite Traders,NAS 4-Bay,Storage,Central,unknown,542.85,445.72
+SO-101471,2025-08-05,Meridian Industries,NAS 2-Bay,Storage,North,9,2711.35,1801.56
+SO-101157,2024-09-12,Ethan Lopez,Mech Keyboard,Accessories,South,3,225.85,147.16
+SO-120238,2026-03-07,Fusion Retail,Access Point,Networking,East,11,2111.32,1656.66
+SO-123049,29/03/2026,Orbit Traders,Webcam HD,Accessories,south,7,520.81,250.73
+SO-133251,2025-10-13,Bluewave Industries,USB Drive 256GB,Storage,EAST,5,1762.78,1417.87
+SO-137650,2024-07-15,Delta Solutions,UltraBook 13,Laptops,Central,19,27467.42,25673.91
+SO-133631,2026-02-09,Lumen Labs,Wireless Mouse,Accessories,South,7,201.72,129.42
+SO-104234,2025-04-24,Evergreen Labs,NAS 2-Bay,Storage,East,9,2441.03,1809.68
+SO-104932,2026-11-12,Redwood Industries,USB-C Hub,Accessories,North,14,340.8,173.74
+SO-137011,2025-10-05,Northstar Group,SSD 1TB,Storage,South,2,301.17,225.4
+SO-134059,2026-08-02,Juniper Solutions,Dev Tools Pro,Software,North,13,3221.97,804.82
+SO-120746,2026-01-11,Fusion Retail,NAS 2-Bay,Storage,Central,20,6618.63,4010.97
+SO-125158,2025-12-17,Cedar Group,NAS 2-Bay,Storage,North,3,948.83,603.27
+SO-117993,2026-10-31,Arjun Silva,NAS 2-Bay,Storage,East,1,287.44,199.64
+SO-119326,2025-09-04,Juniper Partners,UltraBook 13,Laptops,South,5,6738.41,6823.66
+SO-149928,2026-09-29,Fusion Industries,NAS 2-Bay,Storage,East,3,780.73,613.27
+SO-133999,2025-12-19,Meridian Group,NAS 2-Bay,Storage,North,7,2047.31,1405.43
+SO-120388,2026-08-16,Delta Labs,Portable SSD 1TB,Storage,Central,3,478.97,342.04
+SO-125377,2024-12-15,Emma Patel,NAS 2-Bay,Storage,West,1,300.53,198.37
+SO-105687,2024-08-19,Pinnacle Retail,Range Extender,Networking,South,3,220.83,150.77
+SO-145726,2024-10-21,Summit Retail,GamerPro 17,Laptops,West,9,14041.3,11857.83
+SO-135989,2024-07-10,Meridian Industries,UltraBook 13,Laptops,North,13,19292.46,18166.92
+SO-103838,2026-03-24,Cedar Solutions,StudentBook,Laptops,South,7,9107.14,7901.27
+SO-137838,2026-01-21,Aarav Rossi,WiFi Router AX,Networking,East,2,414.84,300.24
+SO-135743,2025-05-01,Meridian Industries,Dev Tools Pro,Software,North,20,4984.74,1237.29
+SO-105778,2025-12-28,Meridian Partners,Portable 15,Monitors,East,5,1572.96,1093.43
+SO-144389,2026-10-06,,GamerPro 17,Laptops,Central,9,12796.64,12020.42
+SO-136944,2026-08-27,Apex Labs,Range Extender,Networking,Central,1,75.04,49.15
+SO-114388,2025-09-23,Orbit Solutions,CurveWide 34,Monitors,East,8,2676.53,1820.36
+SO-100750,2025-07-27,Orbit Traders,Laptop Sleeve,Accessories,West,11,716.99,453.69
+SO-117551,2025-04-25,,Range Extender,Networking,East,13,926.58,642.22
+SO-119541,2026-10-19,Delta Partners,Portable SSD 1TB,Storage,Central,19,2791.49,2241.22
+SO-103674,2025-07-10,Ion Traders,Wireless Mouse,Accessories,Central,10,332.79,180.64
+SO-122713,2025-07-05,Delta Partners,Access Point,Networking,Central,8,1832.49,1220.11
+SO-133477,2024-09-21,Delta Solutions,Range Extender,Networking,Central,23,1724.82,1170.46
+SO-100856,2025-08-04,Zara Taylor,Laptop Sleeve,Accessories,East,1,65.25,40.92
+SO-130218,2026-07-13,Apex Partners,EcoBook Air,Laptops,West,13,15464.09,16703.49
+SO-101991,2024-11-08,,Portable SSD 1TB,Storage,Central,7,1045.8,833.17
+SO-148338,2026-11-12,Ravi Mehta,Mesh Kit 3,Networking,North,1,196.96,181.17
+SO-126168,2025-10-06,Redwood Industries,Mesh Kit 3,Networking,North,6,1349.97,1053.62
+SO-129406,2026-06-05,Granite Labs,NAS 2-Bay,Storage,North,13,3931.47,2606.68
+SO-139948,2025-06-01,Arjun Kumar,Access Point,Networking,North,2,389.69,294.11
+SO-136549,2026-03-12,Aarav Chen,NAS 2-Bay,Storage,West,3,627.36,585.92
+SO-111268,2026-09-19,Pinnacle Retail,USB-C Hub,Accessories,South,4,94.21,49.75
+SO-107137,2025-01-28,Horizon Traders,NAS 2-Bay,Storage,East,17,5042.28,3383.28
+SO-140054,2026-04-08,Ion Retail,View 27 QHD,Monitors,,6,1459.61,1358.65
+SO-121355,2026-09-15,Quartz Group,Portable 15,Monitors,South,1,272.08,221.38
+SO-147293,2025-06-16,Fusion Solutions,Access Point,Networking,East,2,437.8,290.55
+SO-113637,2026-02-02,Delta Labs,NAS 2-Bay,Storage,North,3,867.26,611.79
+SO-143156,2026-05-19,Cedar Group,CurveWide 34,Monitors,  West,5,1140.52,1183.71
+SO-110230,2026-05-04,Meridian Industries,HDD 4TB,Storage,North,20,4482.8,3384.8
+SO-118674,2025-02-26,Summit Partners,NAS 2-Bay,Storage,East,24,6872.43,5097.77
+SO-112137,2026-09-21,Chloe Kumar,NAS 2-Bay,Storage,North,3,841.41,603.04
+SO-104602,2025-01-13,Vertex Systems,USB-C Hub,Accessories,East,2,49.66,25.71
+SO-138957,2026-03-08,Keystone Solutions,Docking Station,Accessories,West,19,255.14,181.48
+SO-121289,06/08/2025,Apex Group,HDD 4TB,Storage,East,16,3305.76,2900.72
+SO-108493,2026-04-30,Pinnacle Traders,USB-C Hub,Accessories,East,3,79.75,38.09
+SO-113173,2025-06-05,Keystone Retail,Wireless Mouse,Accessories,West,1,33.24,17.92
+SO-100403,2026-11-17,Isla Khan,NAS 2-Bay,Storage,West,1,206.05,204.41
+SO-120869,09/08/2025,Pinnacle Retail,NAS 2-Bay,Storage,east,18,5445.37,3569.5
+SO-129868,2024-11-12,Leah Wilson,Portable 15,Monitors,West,2,606.38,446.02
+SO-101371,2026-08-16,Sofia Patel,Mesh Kit 3,Networking,South,2,432.65,360.06
+SO-102848,2026-04-30,Pinnacle Traders,Laptop Sleeve,Accessories,East,6,409.25,255.84
+SO-100270,2026-11-12,Meridian Industries,UltraBook 13,Laptops,North,16,18116.8,22590.04
+SO-121414,2026-01-30,Lucas Smith,Dev Tools Pro,Software,North,2,512.43,122.86
+SO-130790,2026-08-22,Orbit Retail,Dev Tools Pro,Software,West,8,1448.23,473.73
+SO-110559,2025-05-31,Granite Solutions,Laptop Sleeve,Accessories,South,8,551.44,341.43
+SO-146253,2026-08-04,Northstar Retail,Docking Station,Accessories,West,1,12.29,9.54
+SO-147700,2025-09-14,Nora Lopez,Docking Station,Accessories,North,2,34.53,19.14
+SO-136822,2026-05-28,Kabir Brown,View 27 QHD,Monitors,South,1,287.37,224.92
+SO-112095,2026-06-09,Bluewave Group,NAS 2-Bay,Storage,North,13,3637.56,2594.89
+SO-149062,2024-07-10,Meridian Industries,NAS 2-Bay,Storage,North,8,2195.66,1579.64
+SO-125626,2024-10-08,Orbit Industries,Laptop Sleeve,Accessories,East,20,1507.07,822.61
+SO-141901,2025-08-15,Meridian Industries,Wireless Mouse,Accessories,North,12,364.89,218.57
+SO-108508,2025-08-30,Summit Industries,NAS 2-Bay,Storage,East,6,1824.15,1186.54
+SO-126185,2024-09-04,Redwood Traders,Wireless Mouse,Accessories,  South,3,93.99,52.31
+SO-123154,2025-04-18,Pinnacle Systems,Webcam HD,Accessories,West,4,273.23,145.14
+SO-113591,2026-11-15,Bluewave Group,Range Extender,Networking,North,16,939.14,812.93
+SO-138276,2026-11-14,Meridian Partners,CurveWide 34,Monitors,South,3,900.38,693.32
+SO-104964,2026-08-16,Sofia Patel,Webcam HD,Accessories,South,1,70.55,36.14
+SO-102257,2026-07-20,Meridian Traders,NAS 2-Bay,Storage,East,10,2797.09,2020.08
+SO-114282,2026-04-03,Fusion Systems,CurveWide 34,Monitors,north,4,1189.89,937.31
+SO-130806,2025-10-05,Orbit Industries,NAS 2-Bay,Storage,East,6,1706.6,1177.36
+SO-105548,2026-08-22,Pinnacle Retail,View 27 QHD,Monitors,Central,9,2271.01,1973.57
+SO-104876,2024-05-31,Fusion Systems,NAS 2-Bay,Storage,,8,2483.07,1599.37
+SO-149261,2024-11-02,Orbit Solutions,View 27 QHD,Monitors,East,5,1397.81,1094.85
+SO-131397,2025-09-07,Meridian Industries,Project Planner,Software,East ,18,2425.24,968.64
+SO-113400,2026-06-05,Granite Labs,Portable 15,Monitors,North,8,2516.62,1777.05
+SO-100703,2025-10-05,Orbit Partners,View 27 QHD,Monitors,North,4,1031.99,935.25
+SO-144137,2026-04-15,Sofia Brown,NAS 2-Bay,Storage,West,3,665.42,623.84
+SO-110361,2026-11-29,Cedar Group,Range Extender,Networking,West,17,832.87,841.73
+SO-130656,2024-08-26,Lucas Mehta,NAS 2-Bay,Storage,South,1,298.14,202.8
+SO-122248,2026-11-20,Delta Retail,Switch 24P,Networking,South,2,190.0,175.37
+SO-124064,2026-06-09,Bluewave Group,WiFi Router AX,Networking,,8,1466.17,1223.99
+SO-134615,2025-06-03,Apex Labs,Laptop Sleeve,Accessories,Central,5,315.38,210.64
+SO-120901,2026-06-05,Granite Labs,NAS 2-Bay,Storage,North,24,6826.84,4646.05
+SO-126727,2026-09-17,Keystone Group,NAS 2-Bay,Storage,Central,14,3668.53,2750.51
+SO-133284,2024-12-17,Mateo Rossi,Range Extender,Networking,West,2,137.71,100.08
+SO-129547,2026-07-11,Anaya Smith,EcoBook Air,Laptops,North,1,1464.74,1340.29
+SO-103062,2025-01-18,Cedar Partners,UltraBook 13,Laptops,West,6,8445.93,8546.88
+SO-120352,2025-11-09,Omar Silva,Mech Keyboard,Accessories,East,1,83.28,48.6
+SO-100330,2026-06-11,Orbit Solutions,Dev Tools Pro,Software,North,9,2434.16,552.84
+SO-101749,2026-09-28,Bluewave Systems,View 24 FHD,Monitors,Central,1,190.61,146.78
+SO-139019,2025-08-23,Kabir Garcia,WiFi Router AX,Networking,East,3,593.39,459.68
+SO-113606,2026-04-21,Quartz Systems,NAS 2-Bay,Storage,Central,4,1213.37,787.09
+SO-118509,2024-11-25,Lumen Partners,NAS 2-Bay,Storage,Central,4,1085.59,809.63
+SO-132566,2024-03-23,Pinnacle Retail,SSD 2TB,Storage,South,9,959.27,769.97
+SO-106704,2025-09-30,Keystone Systems,UltraBook 13,Laptops,West,16,21939.29,21177.54
+SO-125917,2026-05-28,Fusion Industries,Office Suite,Software,East,24,17087.23,6052.59
+SO-142974,2024-10-01,Pinnacle Retail,Portable SSD 1TB,Storage,South,10,1498.87,1197.27
+SO-109824,2026-07-09,Orbit Partners,NAS 2-Bay,Storage,North,9,2691.24,1766.49
+SO-124201,2026-08-28,Fusion Industries,NAS 2-Bay,Storage,East,24,5653.88,4825.77
+SO-100812,2026-06-02,Granite Traders,Access Point,Networking,Central,3,630.65,451.51
+SO-143656,2025-05-20,Fusion Industries,SSD 1TB,Storage,East,17,,1866.71
+SO-138000,2024-08-10,Mateo Rossi,NAS 2-Bay,Storage,West,3,702.69,602.39
+SO-101005,2024-01-15,Fusion Systems,Dev Tools Pro,Software,West,4,1000.03,242.55
+SO-105560,2026-06-12,Ion Solutions,Headset Pro,Accessories,Central,8,251.2,156.86
+SO-103991,2026-08-14,Pinnacle Retail,UltraBook 13,Laptops,South,23,34957.01,31331.38
+SO-124176,2026-04-26,Maya Lopez,NAS 2-Bay,Storage,North,3,771.03,599.77
+SO-105449,2024-04-27,Cedar Retail,Range Extender,Networking,South,4,279.95,201.68
+SO-112577,2025-09-15,Keystone Industries,NAS 4-Bay,Storage,Central,21,6149.04,4623.3
+SO-123174,2025-03-30,Vertex Labs,View 27 QHD,Monitors,North,2,505.38,447.06
+SO-118102,2025-04-24,Evergreen Labs,NAS 2-Bay,Storage,east,7,2004.84,1366.76
+SO-103747,2024-11-05,Kabir Brown,USB-C Hub,Accessories,West,2,51.25,25.0
+SO-106446,29/04/2026,Northstar Systems,Mesh Kit 3,Networking,East,9,1934.82,1594.44
+SO-123579,2025-10-15,Omar Chen,View 27 QHD,Monitors,West,2,514.29,449.57
+SO-114401,2025-05-22,Evergreen Retail,Range Extender,Networking,North,4,297.18,198.59
+SO-107430,2025-11-02,Cedar Traders,Office Suite,Software,West,4,2639.26,1005.93
+SO-141967,2025-12-01,Granite Industries,Webcam HD,Accessories,North,9,677.55,321.41
+SO-148109,2026-05-25,Meridian Retail,Wireless Mouse,Accessories,East,1,29.19,18.21
+SO-113544,2025-07-15,Summit Industries,Laptop Sleeve,Accessories,East,4,261.5,161.71
+SO-103191,2025-04-13,Redwood Labs,SSD 1TB,Storage,East,1,145.51,111.5
+SO-107687,2025-03-17,Ivy Rossi,Laptop Sleeve,Accessories,North,3,208.33,122.22
+SO-123542,2025-10-21,Lumen Systems,NAS 2-Bay,Storage,East,20,5654.12,4025.17
+SO-122570,2026-09-02,Mateo Rossi,View 27 QHD,Monitors,West,2,347.73,438.75
+SO-149154,2024-03-16,Pinnacle Retail,Access Point,Networking,South,23,4373.65,3338.32
+SO-107612,2024-11-23,,WiFi Router AX,Networking,East,21,4073.6,3190.41
+SO-115935,2025-04-25,Keystone Retail,NAS 2-Bay,Storage,Central,23,N/A,4624.59
+SO-124735,08/06/2026,Leah Rossi,Antivirus 1Y,Software,North,2,1316.73,360.61
+SO-145611,2025-05-27,Summit Retail,Mech Keyboard,Accessories,Central,16,1221.4,802.78
+SO-137059,2025-05-06,Fusion Traders,NAS 2-Bay,Storage,North,20,5898.93,4093.5
+SO-146033,2024-07-15,Vertex Solutions,USB Drive 256GB,Storage,,8,2776.18,2126.93
+SO-141767,2025-06-02,Fusion Industries,Laptop Sleeve,Accessories,East,13,855.18,541.79
+SO-143330,2025-05-16,Keystone Retail,Laptop Sleeve,Accessories,West,1,68.6,41.57
+SO-100091,2024-05-23,Delta Industries,Wireless Mouse,Accessories,West,6,203.88,109.55
+SO-107943,2024-11-02,Meridian Industries,View 24 FHD,Monitors,North,21,3642.66,3000.55
+SO-112694,2026-06-10,Northstar Labs,WiFi Router AX,Networking,North,3,653.4,456.12
+SO-121689,2026-05-28,Keystone Group,Dev Tools Pro,Software,Central,8,1947.1,492.29
+SO-107467,2026-09-16,Lumen Traders,Design Studio,Software,West,4,459.84,196.23
+SO-125880,2026-04-13,Keystone Retail,NAS 2-Bay,Storage,West,6,1292.61,1193.52
+SO-121566,2026-09-18,Sofia Brown,NAS 2-Bay,Storage,East,3,801.82,610.47
+SO-102297,2025-07-20,Orbit Retail,Portable SSD 1TB,Storage,West,9,1324.3,1047.46
+SO-111695,2025-09-21,Apex Group,View 27 QHD,Monitors,Central,5,1332.34,1128.39
+SO-140601,2026-04-10,Meridian Retail,Laptop Sleeve,Accessories,East,7,505.84,297.72
+SO-111675,2025-07-24,Orbit Industries,Laptop Sleeve,Accessories,East,10,709.78,414.99
+SO-122297,31/08/2025,Granite Solutions,UltraBook 13,Laptops,South,22,31569.2,30218.54
+SO-124476,2025-07-12,Evergreen Industries,StudentBook,Laptops,South,19,23910.52,20981.7
+SO-131936,2026-02-18,Ion Traders,Laptop Sleeve,Accessories,Central,3,206.15,123.28
+SO-116705,2026-05-14,Mateo Rossi,Access Point,Networking,West,2,338.37,286.69
+SO-105929,2025-10-20,Meridian Industries,SSD 2TB,Storage,North,7,-706.1,594.18
+SO-113801,2026-06-15,Evergreen Group,NAS 2-Bay,Storage,North,4,1296.23,781.7
+SO-120454,2026-06-09,Meridian Industries,Mesh Kit 3,Networking,North,18,3767.69,3255.71
+SO-117788,2026-07-09,Cedar Retail,View 27 QHD,Monitors,South,11,3156.96,2488.03
+SO-111099,2026-03-17,,USB-C Hub,Accessories,South,7,158.56,88.34
+SO-122997,2025-04-28,Orbit Retail,Range Extender,Networking,North,11,702.41,557.65
+SO-116206,2026-09-20,Juniper Systems,Portable 15,Monitors,South,9,2511.01,2042.12
+SO-107765,2026-05-02,Apex Retail,USB-C Hub,Accessories,North,6,153.46,74.64
+SO-114620,2025-11-17,Ion Labs,Project Planner,Software,East,20,2962.69,1084.48
+SO-129260,2024-06-19,Maya Iyer,NAS 2-Bay,Storage,West,1,305.76,202.67
+SO-110456,2026-08-28,Cedar Retail,NAS 2-Bay,Storage,South,5,1442.2,994.12
+SO-116632,2025-09-15,Meridian Industries,Portable SSD 1TB,Storage,North,3,437.53,340.61
+SO-130903,2026-06-09,Bluewave Group,NAS 2-Bay,Storage,North,23,6746.4,4638.07
+SO-116462,2026-03-13,Redwood Traders,NAS 2-Bay,Storage,South,22,7039.48,4499.35
+SO-131269,2026-08-23,Redwood Retail,UltraBook 13,Laptops,North,8,11042.53,11350.97
+SO-139890,2026-08-02,Ethan Garcia,Laptop Sleeve,Accessories,Central,2,120.23,81.48
+SO-122605,13/10/2024,Nora Wilson,Headset Pro,Accessories,South,3,95.15,57.66
+SO-102144,2026-11-06,Orbit Industries,View 24 FHD,Monitors,East,15,2571.59,2218.13
+SO-103143,2026-09-27,Ion Partners,Portable SSD 1TB,Storage,South,5,,583.98
+SO-131181,2025-04-02,Anaya Taylor,USB-C Hub,Accessories,West,1,25.96,12.27
+SO-133425,10/01/2025,Apex Solutions,Portable 15,Monitors,Central,8,2147.62,1790.34
+SO-118420,2026-07-01,Granite Solutions,UltraBook 13,Laptops,South,10,15701.06,13746.89
+SO-132476,2026-10-09,Pinnacle Retail,NAS 2-Bay,Storage,West,18,3597.61,3656.02
+SO-144229,2026-09-03,Redwood Industries,Mesh Kit 3,Networking,North,20,4062.54,3636.61
+SO-119016,2025-05-10,Keystone Retail,HDD 4TB,Storage,West,6,1268.49,1058.36
+SO-149330,2026-11-03,Aarav Smith,GamerPro 17,Laptops,South,3,4455.05,4093.39
+SO-147918,2024-03-06,Cedar Retail,UltraBook 13,Laptops,East,7,10835.17,9511.79
+SO-134968,2026-04-25,Northstar Group,NAS 2-Bay,Storage,Central,9,2748.15,1794.59
+SO-125359,2024-12-21,Meridian Industries,Cable Pack,Accessories,North,9,643.58,357.3
+SO-106594,2026-09-21,Meridian Retail,USB-C Hub,Accessories,East,4,95.32,50.53
+SO-140103,2024-10-20,Chloe Nair,Cable Pack,Accessories,North,1,-66.34,38.68
+SO-138631,2026-04-14,Mateo Smith,Dev Tools Pro,Software,South,3,670.54,182.99
+SO-110998,2026-08-08,Northstar Solutions,Project Planner,Software,North,9,1329.46,477.25
+SO-100055,2026-11-19,,CurveWide 34,Monitors,East,8,2334.88,1834.91
+SO-148068,2025-10-03,Orbit Traders,NAS 2-Bay,Storage,West,10,3079.46,1951.46
+SO-136590,2024-04-17,Delta Labs,Range Extender,Networking,North,7,559.32,345.88
+SO-142548,2026-04-24,Liam Wilson,USB-C Hub,Accessories,,2,50.54,25.4
+SO-116948,2026-05-26,Kabir Brown,Design Studio,Software,SOUTH,3,,148.26
+SO-118826,2025-10-05,Orbit Partners,Range Extender,Networking,North,1,69.94,48.94
+SO-105593,2026-06-30,Apex Group,Range Extender,Networking,South,8,524.54,389.61
+SO-149373,2026-03-11,Meridian Retail,View 27 QHD,Monitors,East,6,1633.68,1368.16
+SO-129696,2025-12-23,Evergreen Solutions,Dev Tools Pro,Software,East,4,1036.61,242.77
+SO-140439,2025-07-21,Apex Group,Design Studio,Software,East,19,-2946.64,928.1
+SO-142105,2025-09-16,Northstar Solutions,UltraBook 13,Laptops,East,7,10553.04,9475.64
+SO-100568,2025-10-02,Redwood Systems,Portable SSD 1TB,Storage,East,2,300.4,232.84
+SO-113651,2026-07-20,Meridian Traders,USB-C Hub,Accessories,East,23,630.72,287.52
+SO-112256,2026-06-24,Mateo Mehta,Portable 15,Monitors,South,1,297.85,221.26
+SO-106248,2026-07-22,Ion Retail,USB-C Hub,Accessories,East,15,401.73,191.52
+SO-112700,2025-08-17,Fusion Labs,Mesh Kit 3,Networking,Central,18,3766.92,3177.84
+SO-116212,2025-10-10,Sofia Patel,Range Extender,Networking,North,3,179.84,146.18
+SO-139809,2026-09-16,Meridian Industries,View 27 QHD,Monitors,north,12,2855.65,2751.06
+SO-126129,2025-09-25,Redwood Industries,Dev Tools Pro,Software,North,7,1777.95,415.72
+SO-125014,2025-02-10,Bluewave Industries,Project Planner,Software,North,7,1070.94,366.46
+SO-148584,2026-08-12,Ivy Rossi,StudentBook,Laptops,North,1,1257.7,1116.77
+SO-132046,2026-09-08,Sofia Patel,UltraBook 13,Laptops,South,1,1399.64,1347.0
+SO-104260,2024-04-20,Summit Retail,Wireless Mouse,Accessories,West,2,64.42,38.21
+SO-133162,2024-09-24,Summit Group,NAS 2-Bay,Storage,East,11,2879.11,2297.23
+SO-136735,2026-03-14,Ion Retail,Portable SSD 1TB,Storage,North,6,853.38,734.27
+SO-112755,2025-05-27,Summit Retail,NAS 2-Bay,Storage,Central,23,7076.35,4537.99
+SO-119486,2025-02-14,Quartz Group,EcoBook Air,Laptops,South,3,4401.48,3934.81
+SO-112527,2026-08-27,Summit Group,Office Suite,Software,  East,10,7207.43,2523.1
+SO-127595,2026-09-17,Fusion Labs,Docking Station,Accessories,Central,16,213.32,150.76
+SO-104449,2025-02-15,Northstar Partners,USB-C Hub,Accessories,South,7,189.26,87.88
+SO-143611,2026-09-17,Juniper Partners,EcoBook Air,Laptops,South,5,7591.96,6658.2
+SO-134672,2024-12-06,Vertex Group,View 27 QHD,Monitors,,3,814.69,661.96
+SO-114025,2024-08-21,Pinnacle Retail,NAS 2-Bay,Storage,Central,7,2103.64,1387.94
+SO-132202,2025-04-19,Cedar Group,Portable SSD 1TB,Storage,West,20,3066.66,2370.68
+SO-140684,2024-10-01,Vertex Solutions,NAS 2-Bay,Storage,South,4,1151.27,798.21
+SO-114456,2026-04-20,Orbit Retail,NAS 2-Bay,Storage,West,6,1329.15,1229.96
+SO-114176,2026-07-08,Fusion Traders,Dev Tools Pro,Software,South,8,2292.21,491.12
+SO-137225,2024-10-03,Pinnacle Retail,NAS 2-Bay,Storage,Central,2,573.62,406.48
+SO-139675,08/06/2026,Noah Wilson,CurveWide 34,Monitors,South,3,970.23,697.95
+SO-137174,2024-07-02,Vertex Group,GamerPro 17,Laptops,South,16,26037.05,20817.12
+SO-147554,2026-03-30,Ion Industries,Office Suite,Software,South,1,695.72,256.78
+SO-117879,2026-09-29,Fusion Industries,Office Suite,Software,East,19,11806.95,4636.2
+SO-131797,2025-11-26,Evergreen Partners,View 27 QHD,Monitors,East,6,1694.07,1331.13
+SO-145560,2024-09-06,Orbit Traders,NAS 2-Bay,Storage,West,17,4692.57,3474.45
+SO-111699,2024-11-01,Granite Industries,View 27 QHD,Monitors,South,6,1553.14,1325.27
+SO-130609,31/07/2025,Kabir Patel,Laptop Sleeve,Accessories,East,3,204.87,127.35
+SO-108910,2024-03-25,Ivy Taylor,Laptop Sleeve,Accessories,Central,2,128.54,83.53
+SO-148987,2024-11-02,Nora Garcia,Range Extender,Networking,Central,3,195.94,146.61
+SO-135013,2026-05-29,Quartz Group,View 24 FHD,Monitors,South,8,1654.43,1195.07
+SO-108620,2026-09-05,Apex Industries,Range Extender,Networking,South,9,551.8,456.49
+SO-119379,2026-04-05,Meridian Industries,USB Drive 256GB,Storage,North,4,1306.66,1100.48
+SO-105757,2024-07-10,Meridian Industries,UltraBook 13,Laptops,North,4,5357.07,5323.48
+SO-124925,2024-08-18,Summit Group,NAS 2-Bay,Storage,East,12,3172.13,2376.24
+SO-112322,2026-07-20,Bluewave Industries,Docking Station,Accessories,East,5,80.32,48.28
+SO-140683,2026-03-23,Fusion Traders,Wireless Mouse,Accessories,South,24,780.67,436.7
+SO-105848,2025-10-23,Aarav Wilson,NAS 2-Bay,Storage,East,3,811.29,582.13
+SO-130198,23/12/2025,Granite Traders,Switch 24P,Networking,Central,6,691.3,518.05
+SO-136910,2026-05-28,Maya Mehta,NAS 2-Bay,Storage,West,2,,393.33
+SO-139182,2025-07-20,Redwood Labs,NAS 2-Bay,Storage,East,5,1330.08,998.51
+SO-118970,2025-06-10,Horizon Retail,Range Extender,Networking,North,3,220.52,154.09
+SO-101535,2026-10-15,Maya Garcia,Docking Station,Accessories,North,3,45.01,28.69
+SO-104726,2025-10-11,Lumen Industries,NAS 2-Bay,Storage,North,1,279.05,199.72
+SO-101876,2026-05-03,Anaya Silva,Laptop Sleeve,Accessories,East,1,-67.26,42.47
+SO-147846,2024-10-26,Meridian Industries,Laptop Sleeve,Accessories,NORTH,24,1693.39,1031.86
+SO-148028,2025-11-26,Lucas Silva,Dev Tools Pro,Software,Central,3,794.86,176.16
+SO-119028,2026-07-10,Meridian Industries,View 24 FHD,Monitors,North,5,1010.93,723.4
+SO-102933,2026-07-04,Meridian Partners,View 27 QHD,Monitors,South,3,927.65,645.44
+SO-142686,2026-09-03,Sofia Patel,USB Drive 256GB,Storage,South,1,322.08,282.76
+SO-102108,2024-08-23,Apex Traders,Docking Station,Accessories,East,9,149.82,85.46
+SO-122556,2024-05-13,Apex Systems,NAS 2-Bay,Storage,Central,9,2829.91,1860.07
+SO-142167,2026-06-06,Noah Chen,UltraBook 13,Laptops,south,3,4806.73,4111.57
+SO-125499,2026-05-07,Isla Shah,Portable 15,Monitors,Central,2,584.26,452.46
+SO-139168,2024-11-13,Lucas Chen,NAS 2-Bay,Storage,NORTH,2,578.44,401.06
+SO-145272,2025-09-01,Ivy Rossi,NAS 2-Bay,Storage,North,2,589.32,393.67
+SO-118059,2025-12-10,Meridian Industries,Laptop Sleeve,Accessories,North,13,901.31,543.01
+SO-133557,2026-08-16,Sofia Patel,WiFi Router AX,Networking,South,1,217.01,157.8
+SO-127658,2024-07-10,Meridian Industries,Cable Pack,Accessories,North,22,1577.8,867.45
+SO-112971,2026-06-13,Redwood Industries,Wireless Mouse,Accessories,North,10,310.33,184.42
+SO-105236,2025-12-30,Redwood Traders,Switch 24P,Networking,South,18,1943.48,1577.12
+SO-104369,2025-09-28,Aarav Garcia,NAS 2-Bay,Storage,West,3,886.28,613.83
+SO-148700,2026-01-31,Chloe Shah,Portable SSD 1TB,Storage,North ,3,398.55,352.8
+SO-122848,2026-11-29,Cedar Retail,NAS 2-Bay,Storage,South,20,5047.42,4079.71
+SO-147356,2026-08-24,Granite Labs,NAS 2-Bay,Storage,North,19,6019.44,3725.17
+SO-112729,2026-06-06,Noah Chen,Dev Tools Pro,Software,South,3,849.66,177.92
+SO-105409,2026-06-26,Mateo Iyer,Office Suite,Software,East,2,1377.92,508.01
+SO-132439,2026-03-24,Summit Solutions,WorkStation Z,Laptops,Central,5,6518.42,5423.15
+SO-118683,2024-08-10,Meridian Industries,NAS 2-Bay,Storage,,8,2331.91,1578.98
+SO-134546,19/04/2025,Cedar Group,UltraBook 13,Laptops,West,16,24547.38,21824.49
+SO-104795,2025-11-04,Maya Smith,EcoBook Air,Laptops,South,1,1404.19,1314.52
+SO-109197,2024-05-23,Pinnacle Industries,UltraBook 13,Laptops,West,4,5894.87,5395.41
+SO-117443,2026-01-25,Apex Group,Portable 15,Monitors,  Central,6,1837.78,1313.43
+SO-147531,2026-10-09,Lumen Traders,Range Extender,Networking,Central,5,342.23,251.35
+SO-103111,2026-07-21,Sofia Garcia,Laptop Sleeve,Accessories,West,3,166.98,122.71
+SO-140053,2024-03-30,Meridian Industries,NAS 2-Bay,Storage,South,9,2870.52,1824.37
+SO-121932,2026-10-14,Meridian Industries,Access Point,Networking,North,4,738.73,589.93
+SO-106145,2024-08-07,Meridian Solutions,Access Point,Networking,West,19,3892.38,2777.01
+SO-100414,2026-03-27,Lumen Industries,NAS 2-Bay,Storage,North,1,276.29,202.63
+SO-140827,2025-08-01,Quartz Systems,Portable 15,Monitors,,9,2720.71,2044.23
+SO-139289,2026-08-19,Lumen Retail,Docking Station,Accessories,Central,3,51.83,28.93
+SO-102184,2024-12-25,Orbit Traders,Cable Pack,Accessories,West,6,411.77,235.95
+SO-145456,2026-06-02,Bluewave Systems,UltraBook 13,Laptops,South,9,-13510.54,12528.46
+SO-135349,2024-09-22,Granite Solutions,View 27 QHD,Monitors,South,5,1463.93,1123.38
+SO-138237,2025-07-21,Apex Group,USB-C Hub,Accessories,East,24,648.72,293.38
+SO-103482,2024-12-29,Lumen Group,Dev Tools Pro,Software,South,1,250.68,59.23
+SO-124375,2025-11-30,Juniper Systems,Wireless Mouse,Accessories,North,14,414.35,262.69
+SO-129065,2026-01-01,Keystone Retail,View 27 QHD,Monitors,Central,8,1939.86,1708.27
+SO-107491,2026-09-07,Northstar Group,USB-C Hub,Accessories,South,24,537.3,300.13
+SO-144281,2025-03-26,Keystone Retail,UltraBook 13,Laptops,Central,3,4347.36,4141.48
+SO-147493,2026-08-13,Fusion Industries,NAS 2-Bay,Storage,East,9,2675.6,1751.72
+SO-121938,2024-11-22,Isla Khan,Docking Station,Accessories,West,3,51.66,29.74
+SO-143875,2025-12-23,Evergreen Solutions,NAS 2-Bay,Storage,East,12,3658.39,2421.37
+SO-109161,2026-11-23,Keystone Retail,Design Studio,Software,North,9,1413.09,428.96
+SO-110521,2026-01-15,Apex Labs,NAS 2-Bay,Storage,East,2,607.83,402.47
+SO-130220,2025-11-07,Lucas Shah,NAS 4-Bay,Storage,East,2,604.08,455.11
+SO-132443,2024-10-18,Meridian Industries,StudentBook,Laptops,North,5,6319.89,5530.72
+SO-129965,2026-09-21,Cedar Retail,Project Planner,Software,North,18,2383.84,941.78
+SO-112654,2026-10-26,Ion Retail,Range Extender,Networking,North,3,207.67,148.49
+SO-119906,2025-07-04,Redwood Industries,USB Drive 256GB,Storage,North,19,6352.1,5067.42
+SO-127917,2026-08-22,Apex Industries,View 24 FHD,Monitors,West,8,1148.15,1183.71
+SO-141485,2025-10-29,Isla Wilson,NAS 2-Bay,Storage,East,2,563.04,396.48
+SO-124526,2026-04-26,Vertex Systems,Laptop Sleeve,Accessories,East,4,259.87,163.36
+SO-101759,2025-09-24,Pinnacle Group,NAS 2-Bay,Storage,North,11,2913.99,2160.29
+SO-123392,2026-07-08,Meridian Solutions,View 27 QHD,Monitors,East,12,3145.22,2678.41
+SO-144309,2024-09-06,Mateo Rossi,GamerPro 17,Laptops,West,2,2864.18,2667.87
+SO-118229,2025-04-28,Northstar Systems,GamerPro 17,Laptops,South,8,11902.36,10742.03
+SO-110473,2025-12-11,Cedar Partners,Cable Pack,Accessories,North,5,334.64,198.8
+SO-117093,2026-08-04,Fusion Partners,Laptop Sleeve,Accessories,North,4,274.3,164.29
+SO-136357,2024-12-18,Meridian Partners,Portable 15,Monitors,South,9,2747.6,2027.36
+SO-109316,2024-05-08,Evergreen Partners,NAS 2-Bay,Storage,East,2,,399.53
+SO-130938,2025-08-04,Arjun Chen,View 27 QHD,Monitors,South,2,509.1,442.55
+SO-143910,2026-05-30,Vertex Labs,NAS 2-Bay,Storage,West,5,1083.83,1016.59
+SO-136661,2026-09-27,Kabir Patel,Range Extender,Networking,Central,2,133.73,101.23
+SO-143552,2025-08-07,Redwood Solutions,Mesh Kit 3,Networking,North,5,1079.27,879.74
+SO-120481,2024-07-19,Chloe Wilson,Office Suite,Software,East,3,2054.83,744.92
+SO-133847,2025-02-20,Vertex Group,NAS 2-Bay,Storage,SOUTH,14,4052.3,2830.89
+SO-125108,2024-09-16,Apex Industries,Range Extender,Networking,South,8,601.78,406.42
+SO-101421,2024-11-02,Keystone Labs,USB-C Hub,Accessories,Central,9,222.81,110.93
+SO-130271,2026-01-16,Granite Solutions,NAS 2-Bay,Storage,South,6,1850.94,1228.24
+SO-145906,2024-04-29,Omar Chen,Wireless Mouse,Accessories,West,1,26.4,18.54
+SO-131874,2025-12-11,Juniper Systems,Portable SSD 1TB,Storage,West,7,1123.41,839.2
+SO-129147,2026-08-13,Orbit Retail,CurveWide 34,Monitors,West,7,1496.92,1634.1
+SO-139705,13/11/2025,Aarav Silva,NAS 4-Bay,Storage,East,1,302.48,217.9
+SO-115344,2026-09-15,Cedar Group,UltraBook 13,Laptops,West,15,16935.78,20853.78
+SO-125295,2025-12-29,Granite Partners,UltraBook 13,Laptops,North,10,16586.72,13611.23
+SO-147415,2024-09-25,Juniper Solutions,SSD 1TB,Storage,West,9,1492.25,1009.86
+SO-123108,2025-09-28,Apex Group,Access Point,Networking,,6,1131.88,875.41
+SO-101459,2024-10-17,Kabir Rossi,NAS 2-Bay,Storage,Central,2,557.32,390.93
+SO-122184,2025-11-29,Evergreen Partners,CurveWide 34,Monitors,South,3,999.4,720.64
+SO-125593,2024-07-22,Redwood Industries,View 27 QHD,Monitors,North,13,3375.84,2819.97
+SO-106279,2024-07-10,Meridian Industries,Range Extender,Networking,North,14,954.23,717.75
+SO-106929,2025-05-14,Pinnacle Retail,NAS 2-Bay,Storage,South,3,771.48,582.06
+SO-139877,2024-08-10,Mateo Rossi,Dev Tools Pro,Software,West,3,778.82,183.85
+SO-133512,2024-06-08,Apex Group,CurveWide 34,Monitors,South,5,1495.92,1137.79
+SO-106180,2026-06-09,Bluewave Group,Portable SSD 1TB,Storage,North,16,2666.05,1907.22
+SO-127945,2026-10-21,Redwood Industries,Dev Tools Pro,Software,North,10,2614.77,613.1
+SO-109413,2031-01-15,Juniper Industries,NAS 2-Bay,Storage,North,1,295.45,205.34
+SO-122753,2026-07-20,Meridian Traders,UltraBook 13,Laptops,East,6,9333.62,8072.27
+SO-147505,2026-11-17,Meridian Industries,NAS 2-Bay,Storage,North,11,2912.03,2261.58
+SO-111740,2025-10-04,Aarav Brown,Access Point,Networking,East,1,198.51,146.74
+SO-147370,2026-05-05,Apex Industries,USB Drive 256GB,Storage,South,7,2231.64,1893.55
+SO-147662,2024-01-09,Ion Labs,Range Extender,Networking,East,6,400.48,291.84
+SO-115866,2025-02-03,Emma Nair,HDD 4TB,Storage,East,3,754.39,532.06
+SO-132722,2026-04-06,Quartz Group,CurveWide 34,Monitors,East,15,4392.69,3455.27
+SO-148559,2026-09-21,Orbit Industries,NAS 2-Bay,Storage,East,8,2053.71,1587.22
+SO-137554,2024-09-05,Horizon Retail,Docking Station,Accessories,Central,15,249.32,150.08
+SO-132362,2024-07-31,Horizon Traders,NAS 2-Bay,Storage,North,4,1188.54,760.6
+SO-111115,2025-02-17,Granite Labs,USB-C Hub,Accessories,Central,13,N/A,160.1
+SO-123166,2025-03-14,Orbit Traders,StudentBook,Laptops,West,6,6904.96,6357.14
+SO-124673,2024-06-17,Redwood Systems,WiFi Router AX,Networking,North,7,1543.7,1101.84
+SO-114365,2026-11-19,Evergreen Partners,NAS 2-Bay,Storage,East,6,1694.52,1200.61
+SO-134976,2025-12-23,Evergreen Solutions,Project Planner,Software,east,22,3000.87,1243.56
+SO-143683,2025-12-18,Granite Labs,Docking Station,Accessories,East,12,200.64,115.96
+SO-131712,2026-11-11,Quartz Group,Access Point,Networking,South,2,400.93,295.31
+SO-125721,2026-08-05,Meridian Industries,USB Drive 256GB,Storage,North,10,2995.12,2677.03
+SO-129763,2025-02-27,Pinnacle Group,EcoBook Air,Laptops,North,6,9014.41,7773.69
+SO-116075,2025-09-15,Keystone Industries,Range Extender,Networking,Central,15,1015.65,761.12
+SO-149740,2025-03-25,Keystone Group,Range Extender,Networking,Central,12,941.81,618.75
+SO-123620,2026-04-13,Kabir Garcia,USB-C Hub,Accessories,East,1,26.05,12.72
+SO-141282,2026-07-08,Omar Chen,CurveWide 34,Monitors,Central,3,916.69,696.9
+SO-136034,2025-01-22,Mateo Mehta,Headset Pro,Accessories,South,3,103.26,60.26
+SO-147925,2025-01-09,Juniper Solutions,Wireless Mouse,Accessories,North,6,164.48,112.52
+SO-130928,2026-07-12,Apex Group,Design Studio,Software,East,5,806.89,240.81
+SO-109549,2024-05-19,Pinnacle Retail,NAS 2-Bay,Storage,South,24,6507.17,4827.39
+SO-144688,2026-03-04,Meridian Industries,USB Drive 256GB,Storage,East,7,2500.31,1945.02
+SO-142287,2025-08-15,Kabir Nair,Range Extender,Networking,south,2,140.11,100.12
+SO-102206,2026-03-11,Meridian Retail,USB-C Hub,Accessories,East,7,178.29,88.46
+SO-141369,2026-06-18,Bluewave Group,Docking Station,Accessories,East,9,164.19,86.39
+SO-102022,2026-03-20,Juniper Traders,Portable SSD 1TB,Storage,West,9,923.57,1053.43
+SO-140471,04/03/2024,Apex Group,EcoBook Air,Laptops,  Central,9,14239.17,12111.5
+SO-107691,2026-06-03,,Project Planner,Software,West,10,1099.58,554.66
+SO-147952,2024-06-01,Horizon Traders,NAS 2-Bay,Storage,East,21,5930.33,4216.99
+SO-143042,05/06/2026,Granite Labs,View 24 FHD,Monitors,North,20,3702.75,2851.11
+SO-147695,2026-06-05,Granite Labs,Docking Station,Accessories,North,7,125.08,67.8
+SO-105711,2026-05-17,Isla Chen,Mech Keyboard,Accessories,North,3,250.43,152.25
+SO-138676,2026-06-05,Granite Labs,View 27 QHD,Monitors,North,17,4273.0,3738.64
+SO-135765,2024-03-20,Lumen Retail,View 24 FHD,Monitors,Central,3,534.34,436.18
+SO-143326,2024-05-10,Leah Wilson,CurveWide 34,Monitors,West,3,989.78,710.63
+SO-133724,2025-12-01,Bluewave Retail,StudentBook,Laptops,North,4,4890.39,4383.2
+SO-119915,2026-03-11,Meridian Retail,Cable Pack,Accessories,East,1,70.87,39.91
+SO-148818,2025-03-26,Meridian Industries,Design Studio,Software,North,11,1820.6,517.84
+SO-133551,2026-09-13,Meridian Industries,Design Studio,Software,North,5,813.96,240.43
+SO-128006,2026-10-10,Lucas Shah,UltraBook 13,Laptops,East,2,,2615.98
+SO-119349,2025-06-10,Horizon Retail,UltraBook 13,Laptops,North,1,1426.44,1363.81
+SO-132478,2024-10-15,Bluewave Industries,Cable Pack,Accessories,East,9,654.29,353.6
+SO-146324,2025-09-29,Apex Group,NAS 2-Bay,Storage,East,4,1152.99,840.08
+SO-136008,2026-03-07,Fusion Retail,NAS 2-Bay,Storage,East,24,7109.77,4655.77
+SO-102018,2025-08-01,Mateo Rossi,Docking Station,Accessories,West,1,16.36,
+SO-104861,2026-11-01,Isla Khan,Backup Cloud,Software,West,3,647.95,279.27
+SO-132604,2024-11-16,Pinnacle Retail,Docking Station,Accessories,South,19,331.3,178.87
+SO-118553,2025-11-07,Omar Brown,NAS 2-Bay,Storage,West,3,802.18,604.73
+SO-133416,2026-10-20,Meridian Industries,Project Planner,Software,North,22,2806.49,1203.45
+SO-111622,2026-06-29,Ion Group,Docking Station,Accessories,South,19,314.82,185.78
+SO-149585,2025-12-12,Apex Labs,NAS 2-Bay,Storage,North,4,1062.78,794.67
+SO-148413,2026-11-21,Kabir Taylor,USB-C Hub,Accessories,Central,1,23.06,12.44
+SO-103651,2024-02-29,Pinnacle Retail,NAS 2-Bay,Storage,South,5,1543.24,1005.52
+SO-143350,2024-11-09,Summit Group,View 24 FHD,Monitors,East,21,4227.83,3084.4
+SO-102656,2026-11-27,Redwood Traders,Laptop Sleeve,Accessories,South,12,768.65,502.75
+SO-111356,2026-07-07,Meridian Industries,Backup Cloud,Software,North,8,2423.74,731.59
+SO-149937,2026-01-25,Vertex Solutions,USB-C Hub,Accessories,East,4,99.71,49.37
+SO-108469,2026-03-13,Meridian Industries,Mesh Kit 3,Networking,North,16,,2849.69
+SO-138640,2024-08-12,Vertex Industries,Cable Pack,Accessories,East,21,1415.91,815.37
+SO-106515,2026-08-06,Summit Retail,NAS 2-Bay,Storage,Central,19,5477.29,3751.43
+SO-136971,2025-09-26,Kabir Rossi,NAS 2-Bay,Storage,central,1,N/A,200.41
+SO-140510,2025-12-23,Evergreen Solutions,NAS 2-Bay,Storage,East,19,5214.51,3855.68
+SO-112899,2026-03-14,Ion Retail,View 24 FHD,Monitors,north,1,204.98,150.84
+SO-144849,2026-11-25,,NAS 2-Bay,Storage,North,1,269.04,202.15
+SO-102216,2026-07-31,,USB-C Hub,Accessories,Central,9,218.78,113.47
+SO-121356,2026-03-15,Apex Solutions,View 27 QHD,Monitors,Central,9,2659.48,1976.25
+SO-128044,2024-12-23,Meridian Industries,NAS 2-Bay,Storage,North,1,275.65,198.01
+SO-148165,2025-12-20,Nora Iyer,StudentBook,Laptops,Central,1,1250.86,1141.47
+SO-120496,2025-08-29,Orbit Traders,Cable Pack,Accessories,West,8,539.7,310.42
+SO-119070,2025-08-03,Kabir Smith,Docking Station,Accessories,,2,32.95,18.66
+SO-113987,2026-02-10,Fusion Traders,Range Extender,Networking,North,7,468.18,346.03
+SO-109598,2025-06-09,Granite Traders,NAS 2-Bay,Storage,Central,4,1216.52,797.89
+SO-148451,2025-12-18,Lumen Industries,NAS 2-Bay,Storage,North,9,2306.22,1813.68
+SO-132779,2026-09-23,Maya Iyer,NAS 2-Bay,Storage,East,1,255.57,200.02
+SO-147006,2024-07-15,Vertex Solutions,Dev Tools Pro,Software,East,4,1087.76,242.56
+SO-106753,2026-03-10,Isla Patel,Range Extender,Networking,South,1,66.26,48.68
+SO-110021,2024-04-01,Fusion Industries,Docking Station,Accessories,East,18,323.08,170.41
+SO-115094,2026-04-15,Meridian Industries,NAS 2-Bay,Storage,North,6,,1225.75
+SO-103588,2024-01-24,Orbit Retail,NAS 2-Bay,Storage,North,2,590.18,406.82
+SO-132044,2025-09-14,Redwood Industries,Portable 15,Monitors,North,4,1326.36,909.64
+SO-144817,2024-11-28,Apex Group,NAS 2-Bay,Storage,Central,5,1523.69,1016.35
+SO-135701,2026-08-10,Quartz Retail,NAS 2-Bay,Storage,South,13,4120.02,2528.47
+SO-107139,11/12/2025,Meridian Industries,Mesh Kit 3,Networking,North,7,1564.99,1255.97
+SO-139321,2025-06-11,Delta Solutions,WiFi Router AX,Networking,west,1,221.31,156.29
+SO-122211,2026-11-25,Granite Labs,Design Studio,Software,East,4,653.53,188.92
+SO-136669,2024-11-25,Kabir Patel,View 27 QHD,Monitors,South,2,596.85,456.81
+SO-101160,2024-10-11,Meridian Industries,NAS 2-Bay,Storage,North,18,4779.48,3576.52
+SO-144544,2026-06-24,Orbit Partners,WorkStation Z,Laptops,Central,7,8337.44,7314.82
+SO-129286,2026-06-26,Orbit Traders,UltraBook 13,Laptops,West,23,25342.7,30796.71
+SO-103555,2026-06-26,Pinnacle Labs,USB-C Hub,Accessories,West,22,395.21,266.54
+SO-125291,2024-05-30,Ion Partners,Range Extender,Networking,West,9,616.14,439.23
+SO-107444,2026-11-04,Northstar Traders,View 27 QHD,Monitors,North,2,476.65,433.6
+SO-100127,11/03/2026,Meridian Retail,USB Drive 256GB,Storage,East,5,1831.59,1359.75
+SO-119763,2026-08-31,Delta Solutions,Mesh Kit 3,Networking,Central,17,3544.78,2972.94
+SO-104248,2025-09-22,Delta Industries,Portable 15,Monitors,East,10,3298.15,2191.62
+SO-113310,2026-06-15,Nora Wilson,Range Extender,Networking,North,2,139.25,96.75
+SO-120332,2025-07-17,Maya Garcia,USB-C Hub,Accessories,NORTH,1,-23.6,12.8
+SO-142213,2025-05-10,Keystone Retail,UltraBook 13,Laptops,West,1,1608.12,1404.71
+SO-146498,2026-03-23,Lumen Systems,View 27 QHD,Monitors,North,23,6522.94,5156.62
+SO-133419,2025-07-23,Meridian Traders,NAS 2-Bay,Storage,North,4,1270.64,817.6
+SO-115679,2026-08-22,Ion Partners,NAS 2-Bay,Storage,South,18,5644.7,3533.62
+SO-112536,2026-03-18,Vertex Group,View 27 QHD,Monitors,South,16,4325.97,3656.07
+SO-131647,2026-05-03,Vertex Group,Portable 15,Monitors,South,9,2933.54,2022.65
+SO-132271,2024-11-29,Summit Labs,NAS 2-Bay,Storage,North,1,303.65,190.72
+SO-115200,2024-04-03,Redwood Industries,Cable Pack,Accessories,north,7,450.36,280.26
+SO-149472,2024-03-17,Sofia Nair,NAS 2-Bay,Storage,West,1,294.15,204.12
+SO-143778,2026-03-14,Ion Retail,Portable SSD 1TB,Storage,North,3,421.74,340.11
+SO-125842,2026-07-08,Meridian Solutions,NAS 2-Bay,Storage,East,7,2068.85,1373.98
+SO-114218,2025-08-20,Juniper Traders,NAS 2-Bay,Storage,East,5,1345.27,1052.46
+SO-132285,2024-06-03,Vertex Solutions,USB-C Hub,Accessories,East,1,25.2,12.37
+SO-111970,2026-09-29,Horizon Traders,Dev Tools Pro,Software,East,9,2148.26,542.37
+SO-104340,12/06/2026,Granite Traders,WorkStation Z,Laptops,Central,3,3708.97,3101.71
+SO-135720,2026-11-20,Ion Retail,View 27 QHD,Monitors,North,8,2104.65,1756.31
+SO-106681,2026-10-06,Granite Labs,Backup Cloud,Software,North,5,1417.74,460.06
+SO-124859,2024-08-19,Ion Group,Office Suite,Software,South,23,14745.48,5844.24
+SO-135814,2024-09-08,Omar Chen,NAS 2-Bay,Storage,East,2,539.47,380.87
+SO-146689,18/12/2024,Orbit Retail,Docking Station,Accessories,West,8,134.58,76.51
+SO-116091,2024-07-31,Evergreen Labs,Docking Station,Accessories,North,3,43.15,28.42
+SO-138897,2026-08-10,Meridian Industries,Design Studio,Software,North,23,4321.88,1121.62
+SO-112716,2024-12-04,Pinnacle Retail,NAS 2-Bay,Storage,South,18,5303.34,3541.18
+SO-123106,2026-08-14,Evergreen Partners,Docking Station,Accessories,East,7,121.5,66.34
+SO-109293,17/09/2026,Apex Group,NAS 2-Bay,Storage,East,22,5197.83,4335.28
+SO-134000,2026-09-29,Pinnacle Retail,EcoBook Air,Laptops,South,12,15182.03,15787.06
+SO-107566,2026-10-07,Ion Solutions,USB-C Hub,Accessories,Central,3,70.14,37.26
+SO-149749,2025-02-14,Quartz Group,Wireless Mouse,Accessories,South,8,271.55,148.12
+SO-111565,2025-05-28,Pinnacle Retail,WiFi Router AX,Networking,East,14,3096.95,2191.74
+SO-116386,2025-09-24,Pinnacle Solutions,Antivirus 1Y,Software,East,4,2218.13,706.96
+SO-147646,2025-10-08,Ion Partners,CurveWide 34,Monitors,West,5,1606.17,1155.04
+SO-141558,2025-09-16,Juniper Traders,View 27 QHD,Monitors,West,9,2182.17,2106.56
+SO-134221,2026-07-31,Keystone Systems,Mesh Kit 3,Networking,Central,6,1296.1,1034.18
+SO-110300,2025-09-13,Arjun Brown,Wireless Mouse,Accessories,East,1,30.38,18.01
+SO-140134,2024-12-11,Pinnacle Retail,Wireless Mouse,Accessories,South,23,770.76,435.45
+SO-110069,2024-09-02,Apex Industries,View 27 QHD,Monitors,Central,24,5870.45,5314.24
+SO-140534,2026-01-14,Meridian Industries,USB-C Hub,Accessories,North,9,221.35,113.49
+SO-145084,2026-07-03,Ion Retail,NAS 2-Bay,Storage,North,9,2393.88,1841.04
+SO-143000,2026-11-24,Summit Retail,Portable SSD 1TB,Storage,West ,8,821.6,956.89
+SO-149639,2026-08-04,Redwood Systems,NAS 2-Bay,Storage,North,6,1875.85,1207.34
+SO-113305,2025-06-05,Meridian Industries,Design Studio,Software,North,12,,589.37
+SO-101225,09/05/2024,Aarav Wilson,NAS 2-Bay,Storage,EAST,2,554.58,400.56
+SO-134633,2026-03-07,Fusion Retail,NAS 2-Bay,Storage,East,15,4138.87,3055.85
+SO-137455,2026-07-04,Juniper Traders,Office Suite,Software,West,20,9708.77,5113.4
+SO-143986,2026-01-14,Granite Solutions,Office Suite,Software,South,1,695.78,250.14
+SO-111349,2024-08-13,Keystone Group,UltraBook 13,Laptops,Central,18,27878.49,24231.43
+SO-103335,2025-02-01,Keystone Solutions,CurveWide 34,Monitors,Central,2,662.25,473.18
+SO-140191,2026-04-10,Mateo Rossi,View 27 QHD,Monitors,West,1,183.89,217.69
+SO-112491,2024-11-12,Lucas Chen,Cable Pack,Accessories,West,3,213.29,117.13
+SO-113525,2024-12-12,Northstar Solutions,UltraBook 13,Laptops,East,4,6542.74,5582.04
+SO-126298,2026-06-21,Omar Kumar,HDD 4TB,Storage,Central,1,231.02,172.86
+SO-102460,2026-01-11,Aarav Mehta,GamerPro 17,Laptops,North,1,1552.09,
+SO-118123,2025-12-30,Evergreen Traders,View 27 QHD,Monitors,South,4,1147.97,877.13
+SO-100715,2025-07-19,Keystone Industries,NAS 2-Bay,Storage,Central,7,1639.16,1406.02
+SO-104303,2024-12-05,Vertex Partners,Docking Station,Accessories,East,19,357.64,185.32
+SO-134767,2026-04-23,Bluewave Retail,USB-C Hub,Accessories,East,22,570.92,
+SO-131884,2025-08-06,Mateo Rossi,NAS 2-Bay,Storage,West,3,869.59,612.22
+SO-100937,2025-06-10,Horizon Retail,SSD 1TB,Storage,North,8,1269.33,877.85
+SO-147123,2026-11-11,Nora Iyer,NAS 4-Bay,Storage,East,1,259.18,229.68
+SO-129851,2024-12-12,Northstar Solutions,StudentBook,Laptops,East,4,5151.5,4502.18
+SO-100421,2024-10-18,Delta Industries,SSD 2TB,Storage,East,5,488.29,423.28
+SO-131829,2026-06-23,Northstar Group,View 27 QHD,Monitors,South,3,-835.93,666.49
+SO-110239,2024-07-10,Meridian Industries,Mesh Kit 3,Networking,North,3,623.46,516.51
+SO-147118,2024-06-07,Quartz Systems,NAS 2-Bay,Storage,South,5,1498.25,1011.13
+SO-148980,2025-09-23,Ivy Shah,NAS 2-Bay,Storage,,3,919.83,613.55
+SO-127840,2025-04-15,Vertex Group,GamerPro 17,Laptops,West,5,8434.45,6526.08
+SO-149301,2026-09-27,Kabir Patel,StudentBook,Laptops,Central,3,3641.6,3353.02
+SO-131865,2025-07-03,Pinnacle Retail,NAS 2-Bay,Storage,West,5,1468.93,952.97
+SO-135802,2026-08-08,Horizon Traders,EcoBook Air,Laptops,North,4,6463.62,5100.34
+SO-106122,2024-05-22,Meridian Retail,Backup Cloud,Software,South,10,2889.68,926.1
+SO-105580,2025-05-21,Meridian Industries,NAS 2-Bay,Storage,North,5,1287.35,1027.12
+SO-116961,2026-10-14,Meridian Industries,CurveWide 34,Monitors,North,23,6645.33,5234.74
+SO-101338,2026-05-14,Orbit Retail,Wireless Mouse,Accessories,West,8,202.04,149.94
+SO-149018,2026-09-08,Northstar Retail,NAS 2-Bay,Storage,Central,5,1206.68,975.37
+SO-132938,2025-10-05,Quartz Systems,EcoBook Air,Laptops,East,24,39940.43,30533.39
+SO-134117,2026-05-23,Meridian Partners,Docking Station,Accessories,South,7,126.97,65.48
+SO-103002,2026-01-19,Ethan Brown,SSD 1TB,Storage,South,1,136.87,108.54
+SO-144588,2024-10-30,Apex Labs,Range Extender,Networking,SOUTH,unknown,768.19,549.81
+SO-125618,2025-12-01,Apex Group,NAS 2-Bay,Storage,South,7,1781.72,1362.25
+SO-144385,2026-06-23,Vertex Retail,Antivirus 1Y,Software,  West,16,7235.75,2855.15
+SO-125754,17/05/2025,Orbit Retail,View 24 FHD,Monitors,West,1,216.5,145.25
+SO-145305,2026-08-05,Fusion Solutions,Laptop Sleeve,Accessories,Central,7,499.5,297.43
+SO-103805,2025-07-01,Meridian Industries,NAS 2-Bay,Storage,,17,4459.62,3442.54
+SO-147474,2026-10-01,Ethan Brown,Portable 15,Monitors,South,3,836.17,648.72
+SO-134261,2025-12-11,Orbit Traders,NAS 2-Bay,Storage,West,19,5263.39,3908.28
+SO-147636,2025-05-28,Ethan Lopez,NAS 2-Bay,Storage,South,1,247.28,198.89
+SO-107239,2024-09-13,Pinnacle Partners,Webcam HD,Accessories,East,1,58.0,37.17
+SO-139996,2024-10-13,Pinnacle Retail,Range Extender,Networking,South,13,868.72,638.64
+SO-129918,2024-11-11,Mateo Rossi,NAS 2-Bay,Storage,West,3,861.5,584.97
+SO-110123,2024-10-09,Orbit Retail,Docking Station,Accessories,West,5,82.56,48.68
+SO-120076,2025-03-19,Redwood Industries,Docking Station,Accessories,North,3,52.26,28.29
+SO-127124,2025-03-07,Evergreen Retail,EcoBook Air,Laptops,Central,2,3025.8,2712.77
+SO-117139,2025-12-17,Orbit Partners,USB Drive 256GB,Storage,North,9,2783.46,2420.42
+SO-122970,2026-05-02,Granite Partners,Mesh Kit 3,Networking,West,6,987.86,1096.87
+SO-132085,2026-02-21,Meridian Industries,USB-C Hub,Accessories,North,12,304.79,152.38
+SO-145470,2026-04-17,Anaya Chen,UltraBook 13,Laptops,,3,3013.34,3955.52
+SO-139854,2024-07-30,Meridian Industries,USB-C Hub,Accessories,North,22,484.11,277.81
+SO-121612,2025-02-10,Summit Group,Portable SSD 1TB,Storage,East,11,1468.53,1345.5
+SO-133253,2025-10-22,Meridian Industries,USB-C Hub,Accessories,North,24,579.14,294.69
+SO-121636,2024-02-23,Redwood Traders,NAS 2-Bay,Storage,South,5,1430.51,997.68
+SO-149412,2025-12-15,Meridian Industries,Mesh Kit 3,Networking,North,7,1416.3,1246.97
+SO-107539,2025-05-10,Keystone Retail,WiFi Router AX,Networking,West,8,1655.75,1203.01
+SO-110457,2025-08-01,Evergreen Retail,CurveWide 34,Monitors,  North,3,896.33,701.71
+SO-118265,2026-06-05,Granite Labs,UltraBook 13,Laptops,North,23,34161.38,31296.75
+SO-133144,2024-01-30,Juniper Traders,View 27 QHD,Monitors,West,23,6024.23,4975.05
+SO-130203,2025-08-06,Ion Group,Range Extender,Networking,South,18,1259.17,920.31
+SO-126299,2026-06-09,Bluewave Group,NAS 2-Bay,Storage,North,16,4919.78,3220.43
+SO-141671,2024-10-14,Apex Industries,NAS 2-Bay,Storage,Central,14,4295.9,2810.17
+SO-114536,2026-07-23,Pinnacle Retail,Backup Cloud,Software,South,17,4530.35,1559.72
+SO-106509,2025-11-27,Summit Retail,Portable SSD 1TB,Storage,Central,8,1231.08,922.88
+SO-144411,2026-03-09,Juniper Systems,Design Studio,Software,North,6,1079.37,282.64
+SO-143056,2024-12-09,Ivy Rossi,View 24 FHD,Monitors,North,1,184.95,144.87
+SO-119750,2026-06-05,Granite Labs,Range Extender,Networking,North,17,1117.48,848.29
+SO-100933,2025-03-21,Meridian Industries,NAS 2-Bay,Storage,North,10,2995.67,1953.33
+SO-127021,2024-03-19,Leah Wilson,Portable SSD 1TB,Storage,West,2,320.03,239.68
+SO-119954,2026-09-29,Liam Wilson,Portable 15,Monitors,East,2,575.88,445.52
+SO-130966,2024-04-21,Ethan Lopez,NAS 2-Bay,Storage,South,3,809.29,614.89
+SO-108791,2025-12-24,Leah Shah,Docking Station,Accessories,Central,3,51.35,28.8
+SO-112702,2025-07-29,Evergreen Group,Office Suite,Software,North,2,1505.92,505.9
+SO-135348,2026-01-23,Ethan Taylor,NAS 2-Bay,Storage,East,2,599.88,414.53
+SO-120597,2025-09-09,Redwood Industries,Project Planner,Software,North,6,853.98,321.25
+SO-130238,11/12/2025,Summit Retail,WiFi Router AX,Networking,Central,8,1583.75,1240.93
+SO-109219,2026-01-25,Anaya Smith,View 24 FHD,Monitors,North,2,398.75,293.81
+SO-146892,2025-09-12,Apex Traders,GamerPro 17,Laptops,East,9,13658.3,11917.75
+SO-110819,2026-07-31,Northstar Retail,NAS 2-Bay,Storage,West,8,1646.46,1609.71
+SO-119069,2026-02-10,Horizon Traders,Range Extender,Networking,East,10,667.2,497.46
+SO-137874,2026-05-18,Meridian Industries,Switch 24P,Networking,North,22,2246.37,1895.01
+SO-142384,2025-02-21,Delta Traders,NAS 2-Bay,Storage,NORTH,6,1680.52,1209.9
+SO-123817,2025-04-28,Cedar Solutions,NAS 2-Bay,Storage,South,22,,4581.49
+SO-132780,27/01/2025,Zara Khan,Access Point,Networking,East,3,572.28,442.69
+SO-133464,2026-10-04,Kabir Taylor,NAS 2-Bay,Storage,Central,3,866.47,606.84
+SO-102278,2026-03-29,Maya Lopez,Project Planner,Software,West,unknown,218.42,108.72
+SO-105514,2025-02-15,Chloe Nair,Portable 15,Monitors,North,3,921.37,681.44
+SO-130323,2025-01-02,Orbit Traders,NAS 2-Bay,Storage,West,17,5126.32,3407.51
+SO-146770,2024-02-25,Vertex Partners,Mesh Kit 3,Networking,East,23,5112.33,4006.75
+SO-104310,2026-07-28,Horizon Retail,USB-C Hub,Accessories,North,8,197.34,99.66
+SO-147298,2025-06-05,Orbit Traders,Switch 24P,Networking,West,12,1296.05,998.73
+SO-131016,2026-04-21,Quartz Systems,Portable 15,Monitors,Central,2,584.46,455.24
+SO-129743,2025-11-26,Fusion Traders,Mech Keyboard,Accessories,West,7,N/A,352.21
+SO-114449,2026-01-07,Vertex Labs,CurveWide 34,Monitors,East,9,3173.48,2087.88
+SO-141762,2025-08-01,Quartz Systems,Access Point,Networking,East,22,4419.01,3191.49
+SO-107075,2026-11-19,Arjun Khan,Wireless Mouse,Accessories,South,1,30.33,18.89
+SO-126948,2024-09-02,Redwood Industries,Dev Tools Pro,Software,North,10,2570.96,601.94
+SO-104042,2024-10-24,Meridian Industries,Range Extender,Networking,North,6,417.54,298.74
+SO-146665,2026-09-24,Juniper Traders,UltraBook 13,Laptops,East,8,11255.6,10956.81
+SO-107485,2024-08-03,Sofia Rossi,NAS 2-Bay,Storage,East,3,861.22,620.47
+SO-138779,2025-11-26,Vertex Traders,Range Extender,Networking,North,7,492.05,343.8
+SO-138590,2026-10-16,Kabir Patel,GamerPro 17,Laptops,South,2,2454.08,2675.3
+SO-136100,2026-04-03,Redwood Labs,Cable Pack,Accessories,South,3,196.57,115.06
+SO-125630,2025-12-05,Omar Wilson,Switch 24P,Networking,East,1,103.0,84.81
+SO-137875,2026-10-09,Northstar Partners,Range Extender,Networking,South,9,555.54,461.3
+SO-100486,2024-09-03,Emma Shah,View 27 QHD,Monitors,North,3,789.03,673.3
+SO-111035,17/06/2026,Pinnacle Retail,Laptop Sleeve,Accessories,South,11,736.48,470.9
+SO-138878,07/04/2025,Juniper Solutions,Project Planner,Software,North,5,699.83,269.49
+SO-129647,2026-06-05,Granite Labs,UltraBook 13,Laptops,NORTH,19,26012.47,26141.28
+SO-112278,2026-08-15,Meridian Systems,USB-C Hub,Accessories,North,5,135.57,63.11
+SO-142597,18/04/2026,Meridian Industries,Design Studio,Software,North,23,4076.01,1152.09
+SO-136235,2026-02-16,Delta Labs,Mesh Kit 3,Networking,South,7,1627.29,1244.32
+SO-134568,2026-05-22,Apex Solutions,Access Point,Networking,North,19,4098.67,2750.94
+SO-135869,2025-02-12,Pinnacle Systems,WiFi Router AX,Networking,West,8,1570.95,1213.73
+SO-148909,2026-05-23,Meridian Partners,Portable 15,Monitors,South,3,773.76,680.05
+SO-141796,2026-03-07,Fusion Retail,NAS 2-Bay,Storage,East,8,2430.96,1636.71
+SO-130770,2026-03-14,Ion Retail,UltraBook 13,Laptops,North,6,9022.96,8007.14
+SO-139064,2025-03-06,Zara Khan,NAS 2-Bay,Storage,East,1,,199.81
+SO-122986,2026-09-23,Sofia Nair,Headset Pro,Accessories,East,1,33.98,19.08
+SO-142306,2025-03-19,Redwood Solutions,NAS 2-Bay,Storage,North,1,274.53,196.87
+SO-107354,2025-07-15,Summit Industries,StudentBook,Laptops,East,1,1247.43,1113.81
+SO-130033,2024-06-21,Meridian Industries,Range Extender,Networking,South,22,1624.13,1127.95
+SO-107586,2025-10-17,Quartz Group,Project Planner,Software,East,20,2728.02,1079.79
+SO-101887,2026-02-06,Ravi Wilson,Cable Pack,Accessories,North,1,64.44,37.72
+SO-107069,2024-12-06,Fusion Industries,Access Point,Networking,East,8,1466.65,1202.51
+SO-109097,2024-09-26,Ethan Shah,Mesh Kit 3,Networking,,3,665.16,535.61
+SO-133042,2024-08-17,Bluewave Systems,WorkStation Z,Laptops,South,3,3938.31,3127.67
+SO-103796,2026-04-05,Quartz Systems,Docking Station,Accessories,South,5,75.91,47.91
+SO-101527,2026-03-12,Ion Solutions,Headset Pro,Accessories,South,3,99.77,59.67
+SO-110977,2026-08-24,Meridian Retail,Mesh Kit 3,Networking,East,9,2085.27,1558.78
+SO-128746,2025-10-04,Granite Partners,NAS 2-Bay,Storage,North ,10,2913.2,2024.02
+SO-126598,2024-09-07,Ion Retail,StudentBook,Laptops,North,7,9488.76,8006.63
+SO-100292,2026-06-05,Granite Labs,Range Extender,Networking,North,8,523.65,392.07
+SO-132574,2025-05-03,Orbit Retail,USB Drive 256GB,Storage,West,8,2679.09,2162.55
+SO-133840,2024-05-14,Maya Silva,Dev Tools Pro,Software,North,1,270.02,62.35
+SO-128507,2024-03-16,Evergreen Traders,Dev Tools Pro,Software,South,24,6286.2,1461.39
+SO-123006,2026-07-06,Pinnacle Industries,View 27 QHD,Monitors,West,17,3534.42,3845.39
+SO-149415,2025-10-05,Evergreen Systems,HDD 4TB,Storage,East,1,234.05,
+SO-141447,2026-10-19,Apex Systems,Design Studio,Software,Central,9,1532.59,440.94
+SO-148811,2025-12-14,Redwood Solutions,NAS 2-Bay,Storage,North,5,1474.96,1016.24
+SO-111943,2026-02-09,Lumen Labs,View 27 QHD,Monitors,South,1,268.86,224.24
+SO-101651,2025-12-18,Pinnacle Industries,Mech Keyboard,Accessories,West ,9,693.47,469.24
+SO-146264,2025-07-19,Keystone Industries,NAS 2-Bay,Storage,Central,12,-3823.99,2438.86
+SO-111832,2026-04-22,Aarav Mehta,NAS 2-Bay,Storage,North,2,586.04,403.14
+SO-100896,2026-05-12,Lumen Systems,NAS 2-Bay,Storage,Central,18,5435.15,3674.06
+SO-108335,2026-10-20,Ion Partners,Headset Pro,Accessories,Central,1,29.65,19.74
+SO-108299,2025-02-25,Evergreen Systems,USB-C Hub,Accessories,South,3,81.24,37.36
+SO-122249,2026-03-17,Granite Retail,Portable 15,Monitors,East,1,288.34,222.27
+SO-114121,2026-11-28,Meridian Solutions,Range Extender,Networking,West,7,349.06,349.19
+SO-141541,2025-06-01,Pinnacle Retail,NAS 2-Bay,Storage,South,4,1184.38,769.16
+SO-118723,2025-09-19,Kabir Silva,Dev Tools Pro,Software,East,1,233.03,60.03
+SO-143846,2024-08-27,Fusion Group,USB Drive 256GB,Storage,West,8,2789.69,2192.49
+SO-123215,2024-12-27,Lumen Industries,NAS 2-Bay,Storage,North,7,2030.91,1390.48
+SO-113123,2026-02-09,Meridian Industries,Docking Station,Accessories,North,4,68.85,37.22
+SO-139486,2024-11-18,Vertex Solutions,USB-C Hub,Accessories,East,7,186.41,89.38
+SO-134193,2026-10-27,Pinnacle Retail,UltraBook 13,Laptops,South,13,17533.78,17358.17
+SO-145617,2025-06-05,Meridian Industries,Mesh Kit 3,Networking,North,14,3021.63,2481.0
+SO-102970,2025-02-14,Isla Khan,Office Suite,Software,West,2,,512.19
+SO-112210,2025-11-07,Horizon Systems,Portable 15,Monitors,Central,21,6459.93,4777.18
+SO-139050,2024-08-25,Ravi Kumar,EcoBook Air,Laptops,North,1,1572.87,1307.96
+SO-133880,2025-04-26,Isla Shah,GamerPro 17,Laptops,North,3,4665.75,3942.03
+SO-140463,2026-08-19,Chloe Brown,NAS 2-Bay,Storage,West,3,665.61,580.67
+SO-107465,2026-10-27,Keystone Industries,Portable 15,Monitors,Central,16,4451.97,3692.5
+SO-119317,05/10/2025,Northstar Group,UltraBook 13,Laptops,,7,10120.1,9633.03
+SO-108171,2026-09-30,Lumen Labs,NAS 2-Bay,Storage,South,3,787.96,602.72
+SO-148657,2025-12-09,Apex Partners,Dev Tools Pro,Software,West,3,749.67,176.56
+SO-128813,2025-10-05,Keystone Retail,NAS 2-Bay,Storage,Central,4,1073.25,813.35
+SO-140951,2025-11-26,Lucas Silva,Design Studio,Software,Central,3,526.2,147.03
+SO-108218,2025-07-15,Isla Rossi,Range Extender,Networking,  North,3,215.44,148.11
+SO-139261,2026-10-26,Summit Retail,Mesh Kit 3,Networking,East,5,967.02,926.05
+SO-102646,2024-11-16,Meridian Industries,Wireless Mouse,Accessories,North,14,470.08,250.78
+SO-136743,2025-07-21,Apex Group,Wireless Mouse,Accessories,East,8,222.74,152.52
+SO-145958,2025-11-21,Maya Garcia,NAS 2-Bay,Storage,North,1,,203.44
+SO-119886,2024-07-19,Granite Solutions,Docking Station,Accessories,South,16,275.18,155.87
+SO-148631,2026-03-27,Orbit Partners,Range Extender,Networking,West,3,162.91,145.42
+SO-139596,2025-07-20,Apex Labs,Design Studio,Software,East,3,498.53,146.79
+SO-108015,2026-05-14,Meridian Retail,Mesh Kit 3,Networking,East,6,1327.88,1078.94
+SO-131231,2025-12-01,Pinnacle Retail,Backup Cloud,Software,South,3,876.17,277.49
+SO-129707,2026-07-18,Fusion Industries,Headset Pro,Accessories,East,11,381.05,219.28
+SO-128117,2025-08-29,Fusion Industries,NAS 2-Bay,Storage,East,17,4854.98,3418.54
+SO-116952,2026-10-11,Leah Wilson,Dev Tools Pro,Software,East,3,719.55,186.79
+SO-141925,2026-07-20,Meridian Traders,Range Extender,Networking,East,7,,358.54
+SO-105390,2026-01-10,Anaya Wilson,Headset Pro,Accessories,  North,3,99.64,
+SO-111418,2026-02-12,Horizon Traders,Wireless Mouse,Accessories,East,10,297.76,182.82
+SO-108439,08/08/2024,Ion Solutions,Office Suite,Software,  Central,1,655.94,248.16
+SO-128534,2026-03-02,Pinnacle Industries,EcoBook Air,Laptops,East,1,1395.12,1321.25
+SO-135811,2025-08-07,Evergreen Industries,Docking Station,Accessories,West,19,282.67,171.72
+SO-100196,2026-09-07,Northstar Group,NAS 2-Bay,Storage,,19,5404.8,4008.4
+SO-145141,2026-03-31,Keystone Retail,NAS 2-Bay,Storage,West,7,1409.4,1426.96
+SO-128662,2026-05-03,Lucas Silva,Cable Pack,Accessories,Central,2,134.89,78.96
+SO-101114,2025-05-23,Northstar Partners,USB-C Hub,Accessories,South,8,212.4,101.28
+SO-129911,2025-02-18,Meridian Industries,Mech Keyboard,Accessories,North,18,1405.85,879.0
+SO-133539,2026-10-21,Granite Labs,View 27 QHD,Monitors,,17,4443.04,3760.05
+SO-144173,2025-01-15,Chloe Nair,EcoBook Air,Laptops,NORTH,1,1475.17,1344.19
+SO-115531,2026-03-20,Evergreen Group,USB-C Hub,Accessories,North,5,120.05,62.7
+SO-106959,2024-05-02,Apex Industries,View 27 QHD,Monitors,North,6,1592.07,1366.77
+SO-142458,2026-06-09,Bluewave Group,View 24 FHD,Monitors,North,12,2280.42,1752.95
+SO-111745,2026-11-18,Vertex Labs,StudentBook,Laptops,East,10,11363.81,11190.36
+SO-129671,2026-03-06,Meridian Industries,Wireless Mouse,Accessories,North,19,618.12,343.38
+SO-146216,2026-04-22,Zara Brown,Range Extender,Networking,West,3,150.3,154.11
+SO-129588,2026-06-06,Noah Chen,Laptop Sleeve,Accessories,SOUTH,2,137.56,85.39
+SO-137569,2025-08-13,Cedar Solutions,Design Studio,Software,South,3,515.13,144.11
+SO-108082,2026-02-06,Redwood Partners,Dev Tools Pro,Software,NORTH,23,5748.04,1384.26
+SO-145208,2026-01-04,Orbit Labs,NAS 2-Bay,Storage,North,2,592.47,407.15
+SO-101508,2024-08-23,Ion Solutions,NAS 2-Bay,Storage,Central,5,1454.23,1024.79
+SO-129958,2026-10-13,,Wireless Mouse,Accessories,Central,9,252.72,161.09
+SO-130014,2024-04-30,Meridian Industries,USB Drive 256GB,Storage,North,23,7317.58,6225.61
+SO-125663,2025-04-28,Orbit Traders,WiFi Router AX,Networking,West,4,813.59,614.47
+SO-142712,2026-08-16,Sofia Patel,USB-C Hub,Accessories,South,3,69.56,37.24
+SO-113837,2024-11-12,Ion Traders,CurveWide 34,Monitors,Central,8,2581.97,1859.64
+SO-114747,2026-06-08,Cedar Retail,Docking Station,Accessories,South,16,290.74,154.67
+SO-121850,2025-11-06,Redwood Systems,Laptop Sleeve,Accessories,North,1,71.25,41.51
+SO-128835,2026-08-21,Bluewave Group,Laptop Sleeve,Accessories,North,18,1235.16,755.27
+SO-142233,2026-01-08,Northstar Retail,Range Extender,Networking,West,3,213.7,153.39
+SO-136869,2026-08-10,Granite Labs,NAS 2-Bay,Storage,North,4,1134.56,797.63
+SO-111412,2026-10-10,Redwood Industries,Office Suite,Software,North,3,,750.29
+SO-137762,2025-10-13,Delta Labs,Dev Tools Pro,Software,Central,8,2249.64,502.26
+SO-121502,2026-03-30,Juniper Traders,NAS 2-Bay,Storage,East,20,6383.65,4035.49
+SO-117935,2026-06-12,Meridian Retail,NAS 2-Bay,Storage,  East,5,1435.43,981.87
+SO-142517,2026-05-19,Sofia Nair,Range Extender,Networking,East,1,68.77,49.38
+SO-111631,2026-06-04,Ivy Rossi,Dev Tools Pro,Software,North,1,258.66,60.42
+SO-148121,2025-04-24,Evergreen Labs,USB-C Hub,Accessories,East,5,126.82,60.32
+SO-111431,2026-06-06,Noah Chen,Laptop Sleeve,Accessories,South,2,144.67,84.06
+SO-108363,2025-05-10,Keystone Retail,Mech Keyboard,Accessories,West,5,,244.23
+SO-123445,2026-01-05,Vertex Retail,NAS 2-Bay,Storage,West,4,1180.02,775.86
+SO-124152,2026-10-19,Northstar Systems,EcoBook Air,Laptops,East,4,5188.03,5248.23
+SO-125552,2026-03-11,Meridian Retail,NAS 2-Bay,Storage,East,8,2225.43,1604.62
+SO-116037,2024-09-18,Meridian Industries,NAS 2-Bay,Storage,North,18,5256.56,3583.44
+SO-102525,2026-08-04,Granite Labs,Laptop Sleeve,Accessories,North,23,1589.14,942.99
+SO-140625,2025-05-14,Ethan Lopez,NAS 2-Bay,Storage,south,1,315.94,202.13
+SO-148398,2026-06-19,Ion Retail,Dev Tools Pro,Software,North,5,1262.32,312.32
+SO-112930,2024-05-24,Meridian Industries,Range Extender,Networking,North,7,491.35,355.91
+SO-113577,2026-11-09,Orbit Traders,UltraBook 13,Laptops,West,10,9730.9,13815.85
+SO-138989,2025-04-06,Leah Patel,Range Extender,Networking,East,1,67.76,51.49
+SO-106605,2026-01-11,Juniper Systems,EcoBook Air,Laptops,North,20,27545.92,25095.85
+SO-128295,2024-12-03,Juniper Systems,Laptop Sleeve,Accessories,Central,8,589.98,333.68
+SO-118502,2025-12-23,Evergreen Solutions,Portable 15,Monitors,East,unknown,5961.48,4747.92
+SO-106658,2026-11-09,Cedar Labs,Office Suite,Software,West,6,2648.24,1555.83
+SO-147347,2024-10-13,Bluewave Industries,WiFi Router AX,Networking,North,2,419.4,312.1
+SO-113388,2025-12-30,Ion Partners,View 27 QHD,Monitors,west,3,862.32,675.0
+SO-129877,12/08/2024,Meridian Industries,Range Extender,Networking,North,17,1140.86,818.36
+SO-127117,2026-03-14,Ion Retail,Headset Pro,Accessories,North,8,281.43,156.32
+SO-131841,2024-12-21,Pinnacle Retail,CurveWide 34,Monitors,South,5,1601.22,1182.46
+SO-103452,2026-04-02,Ivy Rossi,SSD 2TB,Storage,North,3,267.26,249.72
+SO-133304,2025-09-24,Orbit Retail,Docking Station,Accessories,West,2,35.34,19.07
+SO-114064,2026-10-23,Pinnacle Retail,Portable 15,Monitors,South,23,6709.28,5190.61
+SO-130711,2026-10-31,Granite Solutions,WiFi Router AX,Networking,South,3,565.67,477.61
+SO-141744,2026-07-08,Meridian Solutions,NAS 2-Bay,Storage,East,7,2083.02,1453.65
+SO-148924,2025-04-16,Redwood Partners,EcoBook Air,Laptops,North,13,20753.35,16414.43
+SO-114731,2026-02-23,Emma Chen,CurveWide 34,Monitors,North,3,892.72,701.54
+SO-124782,2024-10-27,Pinnacle Retail,Laptop Sleeve,Accessories,South,17,1153.14,692.47
+SO-100684,2026-09-22,Fusion Industries,Wireless Mouse,Accessories,East,10,325.39,188.97
+SO-107034,2026-10-25,,NAS 2-Bay,Storage,Central,18,4816.66,3502.2
+SO-103421,2025-09-08,Maya Khan,USB-C Hub,Accessories,West,2,54.83,24.75
+SO-126646,2026-02-22,Meridian Industries,View 27 QHD,Monitors,North,7,2012.54,1568.04
+SO-140531,2025-12-13,Summit Partners,NAS 2-Bay,Storage,,4,1142.47,822.14
+SO-137387,2025-12-24,Maya Iyer,EcoBook Air,Laptops,West,2,2916.36,2651.4
+SO-143259,2026-09-16,Horizon Traders,NAS 2-Bay,Storage,EAST,6,1483.87,1221.29
+SO-122870,2024-11-22,Mateo Rossi,Mesh Kit 3,Networking,West,1,200.97,172.07
+SO-106870,2026-06-05,Granite Labs,NAS 2-Bay,Storage,NORTH,22,5720.5,4183.93
+SO-111248,2025-12-08,Redwood Systems,NAS 2-Bay,Storage,North,1,270.65,195.77
+SO-148477,2025-04-04,Meridian Industries,Portable 15,Monitors,North,5,1526.88,1128.25
+SO-128002,18/09/2025,Meridian Industries,Wireless Mouse,Accessories,North,14,461.29,253.83
+SO-134300,2026-07-25,Mateo Khan,NAS 2-Bay,Storage,West,2,424.0,401.66
+SO-100869,2024-08-15,Kabir Wilson,NAS 2-Bay,Storage,West,3,790.23,596.5
+SO-103284,2024-10-07,Emma Shah,Portable 15,Monitors,North,3,877.82,691.9
+SO-117051,2026-06-01,Bluewave Retail,Headset Pro,Accessories,South,1,34.61,19.86
+SO-137449,2026-09-10,Keystone Retail,StudentBook,Laptops,West,4,3436.39,4450.24
+SO-113986,2025-03-07,Quartz Group,WiFi Router AX,Networking,South,5,1086.23,779.8
+SO-124284,2025-12-14,Quartz Systems,Portable 15,Monitors,East,18,5172.91,4067.72
+SO-126437,2026-09-25,Meridian Industries,Design Studio,Software,North,21,3768.43,1036.76
+SO-137852,2025-11-30,Arjun Khan,Range Extender,Networking,South,1,73.08,50.37
+SO-115599,2025-04-17,Lucas Chen,NAS 2-Bay,Storage,South,3,,595.88
+SO-143300,2025-08-09,Orbit Retail,Wireless Mouse,Accessories,North,19,602.92,341.21
+SO-135906,2024-09-05,Lucas Mehta,NAS 2-Bay,Storage,South,1,312.0,203.48
+SO-120789,2026-10-18,Apex Labs,View 27 QHD,Monitors,Central,1,273.56,219.14
+SO-143179,2025-10-20,Delta Labs,Webcam HD,Accessories,Central,6,409.26,216.73
+SO-107862,2026-02-09,,View 27 QHD,Monitors,South,8,2053.02,1789.73
+SO-132805,2024-09-30,Pinnacle Retail,UltraBook 13,Laptops,South,18,26185.32,24879.73
+SO-124496,2026-11-24,Fusion Traders,Docking Station,Accessories,North,10,172.33,92.13
+SO-121665,2025-08-24,Aarav Rossi,NAS 2-Bay,Storage,East,1,,203.75
+SO-116294,2026-06-09,Granite Labs,NAS 2-Bay,Storage,North,12,3491.99,2373.03
+SO-120205,2026-06-06,Ethan Smith,NAS 4-Bay,Storage,East,2,637.0,458.37
+SO-133320,2026-09-24,Meridian Industries,Range Extender,Networking,North,23,1501.73,1160.67
+SO-122035,2026-11-12,Pinnacle Retail,NAS 2-Bay,Storage,South,19,4841.11,3783.45
+SO-130801,2025-01-30,Northstar Retail,View 27 QHD,Monitors,West,7,1998.8,1527.04
+SO-109972,2026-04-08,Quartz Systems,Wireless Mouse,Accessories,South,6,178.77,113.31
+SO-134319,2026-04-30,Anaya Silva,EcoBook Air,Laptops,West,3,3438.93,3993.57
+SO-130820,2024-08-29,,NAS 2-Bay,Storage,West,7,1944.45,1412.52
+SO-137041,2026-06-22,Delta Retail,NAS 2-Bay,Storage,North,7,2046.54,1422.96
+SO-108866,2026-10-30,Orbit Retail,Laptop Sleeve,Accessories,North,3,203.05,126.42
+SO-122022,2024-02-16,Keystone Solutions,Dev Tools Pro,Software,Central,15,4063.43,911.15
+SO-100606,2025-04-13,Liam Garcia,Cable Pack,Accessories,North,3,203.11,119.0
+SO-108531,2024-06-19,Apex Systems,USB-C Hub,Accessories,Central ,2,54.11,24.86
+SO-109089,2026-11-14,Meridian Industries,StudentBook,Laptops,North,19,23416.02,21372.5
+SO-115283,2026-11-06,Keystone Retail,Wireless Mouse,Accessories,West,2,40.98,36.39
+SO-109925,2025-10-05,Orbit Partners,Wireless Mouse,Accessories,  North,1,31.26,18.74
+SO-112097,2025-09-26,Meridian Industries,USB-C Hub,Accessories,North,20,500.03,241.74
+SO-136128,2026-07-26,Apex Labs,NAS 2-Bay,Storage,South,9,,1806.38
+SO-143914,2026-09-07,Northstar Group,StudentBook,Laptops,South,23,26275.89,25156.8
+SO-116207,2026-08-19,Keystone Retail,View 24 FHD,Monitors,West,1,167.37,147.64
+SO-100145,2026-05-18,Meridian Industries,NAS 2-Bay,Storage,North,9,2691.86,1757.08
+SO-106799,2024-09-06,Apex Labs,Portable 15,Monitors,Central,9,2470.27,2055.46
+SO-149426,2026-03-18,Bluewave Retail,Portable 15,Monitors,North,7,2347.12,1534.94
+SO-117585,2025-12-06,Noah Taylor,View 27 QHD,Monitors,East,1,264.33,226.14
+SO-140386,2025-02-27,Ethan Lopez,Access Point,Networking,North,3,623.14,434.09
+SO-149723,2025-03-05,Meridian Systems,Laptop Sleeve,Accessories,South,10,673.75,418.24
+SO-113666,2025-10-09,Northstar Labs,Laptop Sleeve,Accessories,North,22,1562.81,921.39
+SO-131062,2026-05-19,Sofia Nair,View 27 QHD,Monitors,East ,1,262.51,221.48
+SO-118823,2026-06-05,Granite Labs,Wireless Mouse,Accessories,North,5,150.49,93.13
+SO-128920,2026-10-19,Redwood Solutions,USB-C Hub,Accessories,North,5,,61.87
+SO-104112,2025-02-14,Granite Solutions,NAS 2-Bay,Storage,South,3,887.62,589.01
+SO-101085,2025-04-12,Isla Rossi,Laptop Sleeve,Accessories,  North,3,184.48,124.46
+SO-132331,2026-04-08,Quartz Systems,NAS 2-Bay,Storage,South,6,1746.6,1166.46
+SO-128413,2026-01-09,Zara Khan,CurveWide 34,Monitors,East,3,1006.6,702.96
+SO-124848,2026-09-05,Nora Iyer,StudentBook,Laptops,Central,2,2221.14,2224.17
+SO-101699,2024-11-10,Delta Partners,USB-C Hub,Accessories,Central,18,457.33,225.54
+SO-113227,2026-09-05,Granite Labs,NAS 2-Bay,Storage,Central,6,1535.64,1196.63
+SO-110133,2026-08-25,Pinnacle Solutions,NAS 2-Bay,Storage,East,23,6872.67,4563.67
+SO-129716,2025-06-08,Maya Nair,NAS 2-Bay,Storage,West,1,313.94,192.99
+SO-121621,2025-05-10,Keystone Retail,Range Extender,Networking,West,5,319.42,
+SO-111704,2026-02-17,Meridian Industries,Portable SSD 1TB,Storage,North,10,1551.49,1209.41
+SO-101408,2025-01-09,Keystone Solutions,NAS 2-Bay,Storage,North,7,2120.79,1364.09
+SO-114689,2025-11-27,Northstar Solutions,WiFi Router AX,Networking,South,7,1452.51,1081.59
+SO-113926,2026-04-23,Isla Chen,View 27 QHD,Monitors,North,1,267.57,233.29
+SO-126201,2026-06-05,Granite Labs,Range Extender,Networking,North,4,241.96,198.36
+SO-109773,2024-06-18,Evergreen Partners,USB Drive 256GB,Storage,East,3,956.91,831.14
+SO-116848,2025-11-26,Lucas Silva,NAS 2-Bay,Storage,Central,1,293.12,202.21
+SO-119352,2025-10-17,Evergreen Industries,Portable 15,Monitors,Central,9,2989.02,2018.75
+SO-117949,2025-07-29,Keystone Traders,Mesh Kit 3,Networking,Central,1,202.79,182.46
+SO-146097,2026-04-27,Arjun Silva,NAS 2-Bay,Storage,East,3,816.67,600.15
+SO-107928,2024-05-25,Pinnacle Retail,UltraBook 13,Laptops,South,14,20431.58,19292.32
+SO-106229,2026-09-03,Isla Smith,Mesh Kit 3,Networking,East,2,394.45,351.74
+SO-109748,2025-07-21,Apex Group,Cable Pack,Accessories,East,17,1203.55,687.26
+SO-148887,2026-03-31,Fusion Systems,USB-C Hub,Accessories,West,9,152.08,112.03
+SO-118301,2026-03-19,Northstar Retail,EcoBook Air,Laptops,South,1,1372.18,1282.47
+SO-134860,2025-03-29,Cedar Partners,GamerPro 17,Laptops,North,10,14632.96,13240.33
+SO-123439,2024-04-02,Sofia Garcia,Dev Tools Pro,Software,North,2,488.68,124.77
+SO-111498,2026-03-06,Vertex Retail,View 27 QHD,Monitors,West,18,3677.34,4081.54
+SO-121214,2024-11-04,Lumen Partners,GamerPro 17,Laptops,Central,4,5764.76,5129.28
+SO-102033,2026-05-23,Meridian Partners,NAS 2-Bay,Storage,South,7,1991.88,1433.26
+SO-110588,2024-07-10,Meridian Industries,Range Extender,Networking,North,6,450.39,297.14
+SO-123978,12/12/2025,Isla Rossi,Dev Tools Pro,Software,North,2,550.12,122.73
+SO-115952,2026-02-18,Arjun Khan,Dev Tools Pro,Software,North,2,469.78,121.88
+SO-146716,2025-02-08,Ravi Wilson,Mech Keyboard,Accessories,North,3,246.98,152.47
+SO-114677,31/07/2024,Horizon Traders,USB Drive 256GB,Storage,North,4,1357.18,1068.66
+SO-125831,2025-08-20,Anaya Chen,WiFi Router AX,Networking,East,1,191.02,155.53
+SO-117675,2024-06-07,Pinnacle Retail,UltraBook 13,Laptops,South,15,23199.46,20107.36
+SO-136433,2026-01-30,Orbit Industries,Wireless Mouse,Accessories,East,11,345.05,208.69
+SO-103946,2026-05-18,Ion Solutions,View 24 FHD,Monitors,South,7,1542.14,1046.84
+SO-143242,2025-11-02,Quartz Group,StudentBook,Laptops,East,11,15180.46,12283.71
+SO-134599,2025-06-26,Keystone Retail,UltraBook 13,Laptops,West,7,10325.02,9446.81
+SO-105830,2024-01-14,Pinnacle Retail,View 24 FHD,Monitors,South,12,2471.87,1822.55
+SO-149262,2025-04-07,Redwood Industries,NAS 2-Bay,Storage,North,17,5215.03,3384.13
+SO-143913,2026-09-08,Evergreen Labs,Backup Cloud,Software,East,7,1844.37,682.88
+SO-133689,2025-08-21,Pinnacle Group,NAS 2-Bay,Storage,North,17,4742.22,3462.93
+SO-148546,2024-06-14,Pinnacle Retail,Webcam HD,Accessories,South,12,778.19,434.93
+SO-126390,2026-03-07,Fusion Retail,NAS 2-Bay,Storage,East,6,1822.11,1221.51
+SO-143055,2026-06-08,Cedar Retail,NAS 2-Bay,Storage,South,8,,1629.4
+SO-114005,2025-05-13,Pinnacle Retail,SSD 2TB,Storage,South,11,1176.45,919.29
+SO-123404,2025-01-17,Omar Khan,Docking Station,Accessories,North,3,50.23,29.36
+SO-139581,2024-04-29,Leah Wilson,USB-C Hub,Accessories,West,1,-22.87,12.5
+SO-107965,2026-06-05,Granite Labs,Switch 24P,Networking,North,4,394.42,343.65
+SO-124736,2025-05-29,Redwood Solutions,USB-C Hub,Accessories,North,9,212.94,108.94
+SO-149602,2024-04-10,Sofia Taylor,Design Studio,Software,North,3,477.51,150.72
+SO-132953,2026-11-03,Cedar Retail,Laptop Sleeve,Accessories,East,8,535.78,331.94
+SO-147142,2025-10-15,Nora Iyer,NAS 2-Bay,Storage,North,1,280.86,198.93
+SO-124055,2026-07-27,Granite Labs,NAS 2-Bay,Storage,North,5,1430.8,1046.55
+SO-103598,2024-08-02,Juniper Systems,Webcam HD,Accessories,West,4,255.18,143.85
+SO-123851,2026-10-13,Granite Traders,USB Drive 256GB,Storage,Central,1,330.21,281.61
+SO-117584,2025-07-11,Pinnacle Retail,USB-C Hub,Accessories,South,22,513.65,273.38
+SO-129718,2026-06-05,Granite Labs,Dev Tools Pro,Software,North,22,5909.95,1324.71
+SO-112968,2024-07-10,Meridian Industries,UltraBook 13,Laptops,North,19,30983.46,25782.29
+SO-127115,2025-01-08,Pinnacle Retail,Wireless Mouse,Accessories,South,10,303.58,178.11
+SO-126560,2024-07-15,Summit Group,Mesh Kit 3,Networking,East,5,1070.28,929.63
+SO-149840,2024-06-23,Ravi Lopez,USB-C Hub,Accessories,Central,3,-82.2,38.97
+SO-143703,2026-08-07,Pinnacle Systems,EcoBook Air,Laptops,West,2,2441.12,2585.89
+SO-105709,2026-06-09,Bluewave Group,Webcam HD,Accessories,North,20,1284.45,728.55
+SO-117025,2024-09-22,Anaya Lopez,USB Drive 256GB,Storage,East,3,998.54,807.58
+SO-147609,21/05/2026,Evergreen Systems,Webcam HD,Accessories,South,4,288.06,150.61
+SO-104420,2026-03-11,Meridian Retail,UltraBook 13,Laptops,East,3,4454.81,4089.66
+SO-136804,2025-06-08,Zara Taylor,NAS 2-Bay,Storage,East,3,,595.53
+SO-103073,2025-09-19,Omar Kumar,NAS 2-Bay,Storage,Central,2,622.85,397.26
+SO-142879,2026-09-11,Lumen Group,Range Extender,Networking,South,1,68.84,50.3
+SO-117351,2025-08-16,Apex Group,NAS 2-Bay,Storage,  East,17,4796.59,3416.72
+SO-133771,2025-07-21,Apex Group,Cable Pack,Accessories,East,5,310.74,196.74
+SO-132418,2025-10-15,Ivy Iyer,Mesh Kit 3,Networking,North,1,238.32,179.17
+SO-121476,2026-02-04,Quartz Traders,Dev Tools Pro,Software,North,4,1020.49,256.45
+SO-114665,2025-09-10,Apex Group,Range Extender,Networking,East,6,413.59,294.53
+SO-139772,2025-04-01,Pinnacle Retail,USB-C Hub,Accessories,South,9,,114.18
+SO-120757,2025-10-19,Juniper Retail,NAS 2-Bay,Storage,West,18,5789.89,3535.73
+SO-128687,2024-04-25,Pinnacle Retail,View 27 QHD,Monitors,,18,4839.79,
+SO-112944,2026-03-29,Meridian Industries,USB Drive 256GB,Storage,South,15,,4139.87
+SO-147734,2026-11-20,Apex Group,Laptop Sleeve,Accessories,East,21,1218.53,887.47
+SO-144284,2026-11-30,Nora Iyer,Range Extender,Networking,Central,2,124.69,97.0
+SO-146250,2026-06-09,Bluewave Group,NAS 2-Bay,Storage,North,16,4353.56,3174.31
+SO-126941,2026-03-16,Mateo Rossi,Docking Station,Accessories,West,2,26.12,18.83
+SO-145512,2025-09-03,Redwood Traders,NAS 2-Bay,Storage,South,16,4871.93,3380.87
+SO-121750,2025-01-06,Ion Solutions,Range Extender,Networking,Central,8,507.4,399.55
+SO-100427,2024-10-27,Summit Group,USB Drive 256GB,Storage,East,21,6968.9,5684.1
+SO-117033,2025-02-12,Pinnacle Systems,NAS 2-Bay,Storage,West ,7,2061.85,1446.17
+SO-143097,2026-03-13,Keystone Retail,Range Extender,Networking,North,9,677.37,449.27
+SO-107978,10/08/2024,Mateo Rossi,Office Suite,Software,West,1,723.78,262.85
+SO-121865,2026-11-17,Granite Labs,Docking Station,Accessories,North,3,49.51,28.51
+SO-118017,03/12/2025,Kabir Patel,NAS 2-Bay,Storage,South,1,297.03,201.11
+SO-123134,2024-05-24,Pinnacle Retail,View 27 QHD,Monitors,West,5,1497.71,1074.33
+SO-128152,2025-11-20,Granite Solutions,View 24 FHD,Monitors,South,23,4834.65,3325.75
+SO-137302,2025-03-18,Horizon Traders,Design Studio,Software,North,8,1179.28,391.56
+SO-145528,2026-03-18,Evergreen Industries,Laptop Sleeve,Accessories,East,6,420.45,252.74
+SO-102532,2026-06-18,Meridian Industries,Wireless Mouse,Accessories,North,15,496.41,275.81
+SO-104131,2024-06-07,Meridian Industries,Design Studio,Software,North,2,367.32,97.19
+SO-100984,2024-10-31,Ethan Wilson,Docking Station,Accessories,North,2,32.4,19.47
+SO-143284,2025-07-21,Apex Group,USB Drive 256GB,Storage,East,10,3233.14,2714.58
+SO-129337,2026-08-16,Sofia Patel,NAS 2-Bay,Storage,South,1,273.32,203.64
+SO-149810,2026-04-08,Cedar Retail,Cable Pack,Accessories,North,22,1440.24,844.53
+SO-122745,2024-08-20,Meridian Industries,Dev Tools Pro,Software,North,6,1506.38,365.27
+SO-114397,2025-12-23,Evergreen Solutions,Access Point,Networking,East,22,4478.38,3298.13
+SO-143279,2024-07-05,Lumen Industries,NAS 2-Bay,Storage,North,6,1744.17,1240.54
+SO-128973,2026-06-09,Bluewave Group,Portable SSD 1TB,Storage,North,24,3870.01,2780.51
+SO-115594,2024-05-02,Fusion Industries,Portable SSD 1TB,Storage,East,22,3310.61,2599.59
+SO-133135,2026-06-12,Leah Chen,Cable Pack,Accessories,East,2,146.57,79.13
+SO-140656,18/04/2026,Chloe Khan,Project Planner,Software,North,3,419.62,159.25
+SO-139546,2024-09-24,Summit Partners,NAS 2-Bay,Storage,East,22,6831.25,4312.18
+SO-130360,2024-09-09,Cedar Solutions,Portable SSD 1TB,Storage,South,9,1483.01,1047.28
+SO-127013,06/06/2026,Noah Chen,Portable SSD 1TB,Storage,South,3,427.14,371.16
+SO-146048,2026-03-14,Ion Retail,Laptop Sleeve,Accessories,North,5,357.5,201.42
+SO-123864,2024-08-30,Ethan Shah,Design Studio,Software,East,2,323.69,101.99
+SO-141308,2024-10-20,Evergreen Labs,NAS 2-Bay,Storage,West,1,297.51,208.02
+SO-127526,2026-09-29,Fusion Industries,NAS 2-Bay,Storage,East,12,3022.46,2431.75
+SO-140452,2026-05-23,Meridian Partners,NAS 2-Bay,Storage,South,7,,
+SO-143368,2026-01-16,Northstar Systems,Switch 24P,Networking,Central,8,792.34,676.96
+SO-119793,2025-10-21,Nora Iyer,Access Point,Networking,  Central,3,662.92,436.58
+SO-127938,2026-09-07,,Webcam HD,Accessories,  South,18,1182.21,670.99
+SO-112866,2025-09-27,Chloe Silva,UltraBook 13,Laptops,South,2,3048.38,2777.5
+SO-146754,2026-10-04,Apex Group,CurveWide 34,Monitors,South,1,255.86,227.01
+SO-133271,2026-03-23,Fusion Traders,Office Suite,Software,South,13,8441.95,3182.21
+SO-140790,2026-06-21,Vertex Traders,View 27 QHD,Monitors,East,20,5436.3,4349.24
+SO-106885,2024-11-15,Meridian Industries,NAS 2-Bay,Storage,North,15,4243.77,3100.73
+SO-132867,2026-10-11,Isla Rossi,NAS 2-Bay,Storage,North,3,669.93,607.65
+SO-123814,2025-12-05,Meridian Industries,EcoBook Air,Laptops,North,5,7804.77,6578.94
+SO-133294,2024-07-10,Meridian Industries,UltraBook 13,Laptops,North,20,31240.99,26699.84
+SO-140457,2025-07-26,Redwood Industries,NAS 2-Bay,Storage,North,11,3025.02,2199.94
+SO-126019,2026-06-05,Granite Labs,Range Extender,Networking,North,24,1848.56,1224.48
+SO-132934,2024-12-22,Bluewave Industries,Wireless Mouse,Accessories,East,2,60.49,37.15
+SO-131854,2026-08-16,Sofia Patel,Design Studio,Software,South,1,160.24,48.75
+SO-108472,2025-11-12,Quartz Retail,View 27 QHD,Monitors,South,18,5134.04,4061.17
+SO-102405,2024-04-24,Chloe Wilson,NAS 2-Bay,Storage,East,1,291.64,199.08
+SO-138001,2024-07-15,Delta Solutions,NAS 2-Bay,Storage,Central,6,1874.85,1229.91
+SO-137191,2025-12-01,Northstar Group,Portable SSD 1TB,Storage,North,5,765.06,573.3
+SO-129502,2025-08-16,Pinnacle Labs,Design Studio,Software,West,17,3117.24,848.12
+SO-143398,2025-08-28,Apex Group,Portable SSD 1TB,Storage,South,9,1367.68,1059.29
+SO-126031,2025-05-12,Apex Group,Laptop Sleeve,Accessories,south,1,71.72,40.12
+SO-110097,2026-08-07,Ethan Patel,Laptop Sleeve,Accessories,Central,2,136.08,83.15
+SO-123919,2025-09-30,Keystone Systems,WiFi Router AX,Networking,West,8,1671.11,1288.37
+SO-131477,2026-11-03,Ion Retail,Range Extender,Networking,North,7,428.64,348.73
+SO-134879,2025-12-08,Keystone Partners,Dev Tools Pro,Software,east,10,2716.03,621.41
+SO-123799,2026-11-18,Evergreen Retail,USB-C Hub,Accessories,North,7,157.29,87.16
+SO-135092,2026-08-22,Apex Industries,NAS 2-Bay,Storage,West,14,3207.54,2854.81
+SO-130302,2024-06-28,Pinnacle Retail,SSD 2TB,Storage,South,7,738.16,601.16
+SO-142412,2024-03-24,Vertex Group,Docking Station,Accessories,West,6,95.4,56.54
+SO-135061,2024-09-18,Arjun Silva,Mech Keyboard,Accessories,Central,2,165.82,98.92
+SO-120237,2025-12-08,Meridian Industries,Headset Pro,Accessories,North,7,206.36,139.85
+SO-113663,2026-04-08,Quartz Systems,Portable 15,Monitors,South,2,622.0,458.1
+SO-133046,2025-12-07,Bluewave Industries,USB-C Hub,Accessories,East,7,168.1,87.36
+SO-101863,2025-05-23,Ion Group,Access Point,Networking,Central,5,1069.48,763.16
+SO-122649,2024-01-14,Keystone Partners,NAS 2-Bay,Storage,South,6,1815.57,1165.81
+SO-141694,2025-11-18,Leah Wilson,NAS 2-Bay,Storage,West,3,861.41,602.96
+SO-118328,2024-04-29,Ivy Rossi,NAS 2-Bay,Storage,North,2,629.61,395.82
+SO-109857,2025-07-19,Meridian Solutions,View 24 FHD,Monitors,West,5,1037.0,754.0
+SO-117679,2024-11-13,,Laptop Sleeve,Accessories,East,1,70.93,41.88
+SO-105170,2026-06-05,Granite Labs,NAS 2-Bay,Storage,North,13,3971.32,2587.25
+SO-120914,2026-10-21,Northstar Group,NAS 2-Bay,Storage,South,8,2178.51,1590.87
+SO-125376,2026-09-23,Meridian Industries,NAS 2-Bay,Storage,North,11,3069.65,2153.01
+SO-138007,2026-06-05,Granite Labs,Mesh Kit 3,Networking,North,11,2435.64,1909.77
+SO-133150,2024-04-10,Northstar Retail,Webcam HD,Accessories,West,7,530.44,249.68
+SO-125952,2026-08-15,,NAS 2-Bay,Storage,North,4,1208.82,818.56
+SO-132268,2026-04-12,Aarav Patel,Design Studio,Software,Central,2,327.16,95.85
+SO-147998,2025-08-12,Aarav Silva,NAS 2-Bay,Storage,North,2,633.06,395.8
+SO-118987,2026-08-22,,Wireless Mouse,Accessories,,12,279.76,225.24
+SO-117170,2025-01-21,Apex Retail,USB Drive 256GB,Storage,North,2,607.96,536.75
+SO-132723,2024-11-27,Redwood Solutions,Laptop Sleeve,Accessories,NORTH,2,138.7,83.83
+SO-122943,2026-06-05,Granite Labs,NAS 2-Bay,Storage,North,13,3499.41,2757.15
+SO-103259,2026-07-21,Arjun Rossi,NAS 2-Bay,Storage,South,2,578.68,423.21
+SO-103806,2026-03-16,Meridian Systems,NAS 2-Bay,Storage,North,11,3225.17,2124.63
+SO-115379,2025-09-02,Summit Group,Access Point,Networking,East,9,1916.02,1345.75
+SO-118277,06/02/2024,Maya Iyer,Webcam HD,Accessories,West,2,117.33,76.09
+SO-129541,2025-01-27,Mateo Rossi,Portable 15,Monitors,west,3,923.37,682.0
+SO-146775,2026-10-13,Granite Labs,NAS 2-Bay,Storage,North,7,1972.05,1407.06
+SO-142421,2026-09-29,Fusion Industries,UltraBook 13,Laptops,East,10,13868.81,13743.52
+SO-121666,2025-05-28,Pinnacle Industries,Portable 15,Monitors,West,8,2457.37,1808.66
+SO-119575,2025-06-16,Redwood Partners,SSD 2TB,Storage,North,19,1644.13,1570.45
+SO-131518,2025-03-25,Meridian Industries,Portable SSD 1TB,Storage,North,24,3332.67,2819.69
+SO-109332,2026-06-18,Juniper Traders,Laptop Sleeve,Accessories,East,22,1304.93,919.12
+SO-116459,2026-11-23,Horizon Traders,NAS 2-Bay,Storage,North,2,503.49,408.67
+SO-124515,2026-06-05,Granite Labs,UltraBook 13,Laptops,North,14,20463.16,18495.93
+SO-119971,2025-08-01,Quartz Systems,NAS 2-Bay,Storage,East,10,2952.69,1986.56
+SO-116466,2026-11-16,Quartz Partners,Portable SSD 1TB,Storage,East,11,1526.81,1323.78
+SO-112686,2026-06-19,Emma Silva,NAS 2-Bay,Storage,South,2,572.23,399.18
+SO-128062,2025-03-06,Quartz Systems,Portable 15,Monitors,East,7,2218.71,1565.78
+SO-118336,2024-11-30,Aarav Brown,Switch 24P,Networking,Central,3,302.06,261.87
+SO-110963,2025-10-22,Keystone Retail,Range Extender,Networking,West,2,134.12,101.63
+SO-135955,2025-09-12,Lumen Industries,Mech Keyboard,Accessories,North,5,393.74,244.45
+SO-106796,2025-03-26,Delta Partners,NAS 2-Bay,Storage,Central,21,5463.16,4095.49
+SO-138661,2025-10-23,Lucas Shah,CurveWide 34,Monitors,East,1,333.61,233.2
+SO-134204,2026-08-26,Apex Group,USB Drive 256GB,Storage,East,16,5180.38,4397.14
+SO-104372,2026-11-19,Bluewave Labs,NAS 2-Bay,Storage,North,6,1507.55,1201.18
+SO-133396,2026-09-29,Fusion Industries,NAS 2-Bay,Storage,East,6,1633.78,1184.83
+SO-129602,2026-11-08,Delta Industries,SSD 1TB,Storage,East,12,1810.65,1334.99
+SO-136040,2026-07-05,Cedar Retail,EcoBook Air,Laptops,South,5,7045.0,6381.69
+SO-149820,2025-08-09,Meridian Industries,Portable 15,Monitors,East,7,1975.79,1602.71
+SO-139961,2026-11-02,Meridian Industries,View 27 QHD,Monitors,North,8,2005.56,1806.94
+SO-142197,2026-06-21,Ion Systems,NAS 2-Bay,Storage,West,9,1970.42,1813.4
+SO-136133,2026-08-15,Meridian Systems,Laptop Sleeve,Accessories,North,2,134.21,84.87
+SO-101986,2024-06-12,Redwood Industries,UltraBook 13,Laptops,North,9,14014.79,12033.26
+SO-108630,2026-07-08,Meridian Industries,HDD 4TB,Storage,,13,,2295.29
+SO-124743,2025-06-13,Kabir Kumar,NAS 2-Bay,Storage,Central,1,267.82,205.04
+SO-140484,2026-04-19,Fusion Industries,Portable 15,Monitors,East,10,3012.53,2139.62
+SO-140777,2025-09-17,Summit Industries,NAS 2-Bay,Storage,East,8,2360.31,1594.69
+SO-130377,2024-03-02,Nora Khan,Range Extender,Networking,South,2,N/A,101.61
+SO-114985,2026-05-09,Arjun Khan,Wireless Mouse,Accessories,South,1,34.2,17.95
+SO-144210,2024-04-11,Maya Khan,UltraBook 13,Laptops,west,1,1484.81,1381.99
+SO-148472,27/05/2026,Kabir Khan,StudentBook,Laptops,East,1,1228.29,1139.48
+SO-129807,2026-08-02,Juniper Solutions,Range Extender,Networking,North,12,878.37,613.93
+SO-129591,2026-09-11,Vertex Systems,NAS 2-Bay,Storage,North,7,2009.91,1425.55
+SO-103988,2026-08-08,Horizon Traders,UltraBook 13,Laptops,North,2,2848.05,2737.4
+SO-110592,2024-09-02,Meridian Industries,Project Planner,Software,North,5,747.47,270.6
+SO-115677,2026-05-17,Mateo Rossi,USB-C Hub,Accessories,West,1,19.98,12.35
+SO-145905,2025-03-18,Leah Wilson,Dev Tools Pro,Software,West,2,552.56,118.44
+SO-137079,2025-12-26,Redwood Systems,Office Suite,Software,North,9,6007.94,2221.59
+SO-122862,2025-12-16,Meridian Industries,Mech Keyboard,Accessories,North,16,1312.88,786.47
+SO-129290,2025-05-05,Vertex Retail,NAS 2-Bay,Storage,West,22,6143.64,4414.18
+SO-132456,2024-11-29,Mateo Rossi,CurveWide 34,Monitors,West,2,601.56,482.17
+SO-102422,2026-11-15,Meridian Partners,UltraBook 13,Laptops,East,6,8974.72,8139.29
+SO-148326,2026-08-16,Sofia Patel,USB-C Hub,Accessories,South,1,25.21,12.52
+SO-107524,2026-06-24,Quartz Systems,Design Studio,Software,South,4,,196.66
+SO-116536,2024-05-21,Meridian Industries,Range Extender,Networking,North,2,140.98,100.83
+SO-148839,2026-09-14,Ethan Wilson,USB-C Hub,Accessories,North,1,24.21,12.14
+SO-109237,2025-07-19,Keystone Industries,UltraBook 13,Laptops,Central,5,8577.29,6674.65
+SO-128880,2026-03-20,Granite Solutions,NAS 2-Bay,Storage,West,23,5258.32,4789.65
+SO-135600,2026-04-08,Redwood Systems,Docking Station,Accessories,North,9,151.14,87.06
+SO-135191,2026-11-06,Evergreen Labs,NAS 2-Bay,Storage,East,5,1265.0,1002.64
+SO-140571,2026-09-01,Keystone Retail,View 27 QHD,Monitors,West,3,570.41,671.38
+SO-108915,2026-02-22,Keystone Systems,Portable SSD 1TB,Storage,South,8,1254.0,939.8
+SO-102218,2024-06-17,Orbit Retail,Laptop Sleeve,Accessories,West,5,345.15,204.48
+SO-110010,2026-09-17,Orbit Solutions,Range Extender,Networking,East,unknown,542.3,401.63
+SO-142710,2025-12-22,Orbit Solutions,EcoBook Air,Laptops,East ,6,9749.46,7646.32
+SO-113601,2026-10-06,Maya Chen,CurveWide 34,Monitors,South,2,613.25,441.23
+SO-107514,2025-04-03,Orbit Retail,Range Extender,Networking,  West,6,414.86,312.91
+SO-145888,2025-06-09,Granite Traders,USB-C Hub,Accessories,Central,3,70.61,37.54
+SO-148430,2026-06-08,Cedar Retail,Portable 15,Monitors,SOUTH,16,4755.64,3652.92
+SO-109459,14/03/2026,Ion Retail,StudentBook,Laptops,North,5,6393.17,5400.89
+SO-107267,2024-10-06,Ion Solutions,UltraBook 13,Laptops,Central,3,4228.73,4119.03
+SO-126098,2026-08-16,Sofia Patel,NAS 2-Bay,Storage,South,1,276.32,203.31
+SO-114327,2025-06-18,Pinnacle Retail,Laptop Sleeve,Accessories,South,18,1145.79,769.48
+SO-116556,2026-09-21,Chloe Kumar,UltraBook 13,Laptops,North,1,1393.1,1351.03
+SO-131756,2026-07-07,Horizon Systems,USB Drive 256GB,Storage,CENTRAL,11,3751.29,
+SO-131123,2025-05-27,Summit Retail,StudentBook,Laptops,Central,19,23726.02,21819.64
+SO-119341,2026-07-10,Lucas Brown,Cable Pack,Accessories,South,1,73.18,39.79
+SO-117523,2026-11-05,Fusion Industries,Backup Cloud,Software,East,22,5522.61,2039.17
+SO-126483,2024-04-03,Leah Wilson,Wireless Mouse,Accessories,,1,32.84,18.8
+SO-138010,2026-02-18,Granite Solutions,HDD 4TB,Storage,South,3,678.48,536.3
+SO-129163,2024-08-02,Ion Traders,CurveWide 34,Monitors,Central,1,318.58,241.56
+SO-133832,2026-02-25,Summit Retail,UltraBook 13,Laptops,West,7,11125.75,9493.53
+SO-146521,2025-12-16,Meridian Industries,NAS 2-Bay,Storage,North,23,6810.58,4711.84
+SO-110067,2026-08-15,Meridian Systems,NAS 2-Bay,Storage,North,7,-2140.53,1457.84
+SO-109102,2026-02-10,Fusion Traders,Access Point,Networking,North,11,2032.2,1663.81
+SO-115230,2026-09-14,Keystone Labs,Mesh Kit 3,Networking,Central,3,609.88,537.8
+SO-129677,2024-06-13,Lumen Group,Range Extender,Networking,East,4,275.55,197.12
+SO-149896,2026-10-17,Meridian Industries,StudentBook,Laptops,North,15,18338.66,17017.35
+SO-114022,2025-03-03,Omar Khan,UltraBook 13,Laptops,South,2,3165.3,
+SO-137799,2026-08-24,Fusion Systems,Dev Tools Pro,Software,North,9,2276.43,530.58
+SO-119932,2026-08-30,Meridian Industries,UltraBook 13,Laptops,North,6,8810.86,8131.16
+SO-118856,2025-10-20,Meridian Industries,NAS 2-Bay,Storage,  North,20,5231.21,4024.93
+SO-110617,2024-06-08,Apex Group,Webcam HD,Accessories,South,7,465.55,258.84
+SO-104080,08/01/2026,Cedar Retail,NAS 2-Bay,Storage,East,9,2839.73,1819.3
+SO-146076,2024-12-28,Nora Garcia,Range Extender,Networking,Central,2,147.67,97.67
+SO-114097,2024-11-18,Juniper Industries,View 27 QHD,Monitors,North,1,299.09,225.96
+SO-141834,2025-10-05,Pinnacle Retail,View 27 QHD,Monitors,West,7,1950.58,1565.33
+SO-115835,2024-06-29,Lumen Industries,NAS 2-Bay,Storage,North,4,1054.54,783.12
+SO-134684,2025-07-18,Meridian Industries,CurveWide 34,Monitors,North,19,6355.11,4403.01
+SO-101084,2024-06-23,Apex Traders,Design Studio,Software,South,1,171.22,49.7
+SO-100660,2025-05-30,Leah Wilson,Range Extender,Networking,West,unknown,144.96,103.34
+SO-132507,2026-04-12,Granite Labs,NAS 2-Bay,Storage,East,15,4633.0,2908.86
+SO-115454,2025-05-18,Ravi Lopez,GamerPro 17,Laptops,South,3,4784.11,4107.74
+SO-128019,2026-09-01,Vertex Retail,SSD 1TB,Storage,West,16,1651.71,1761.77
+SO-137205,2025-12-18,Aarav Chen,Portable 15,Monitors,West,2,643.8,451.62
+SO-141889,2026-01-05,Maya Iyer,USB Drive 256GB,Storage,West,2,731.1,558.52
+SO-144560,2026-02-11,Quartz Labs,Webcam HD,Accessories,South,8,478.2,292.37
+SO-139828,09/01/2025,Meridian Industries,USB Drive 256GB,Storage,North,11,3641.92,3000.48
+SO-146559,2026-04-08,Cedar Retail,NAS 2-Bay,Storage,North ,24,6464.44,4913.16
+SO-149428,2026-10-19,Orbit Solutions,Cable Pack,Accessories,North,8,527.86,317.81
+SO-141215,2026-02-09,Lumen Labs,Docking Station,Accessories,South,3,53.47,29.74
+SO-148085,2026-02-09,Lumen Labs,USB Drive 256GB,Storage,South,5,1771.32,1370.49
+SO-134459,2024-12-13,Pinnacle Labs,USB Drive 256GB,Storage,,15,5574.81,4143.94
+SO-109115,2026-08-26,Pinnacle Group,Office Suite,Software,North,23,15386.84,5920.72
+SO-119874,06/06/2026,Evergreen Labs,Mesh Kit 3,Networking,NORTH,4,855.87,714.51
+SO-107853,2025-05-07,Delta Partners,Wireless Mouse,Accessories,Central,19,625.61,348.09
+SO-145841,2026-08-02,Juniper Solutions,EcoBook Air,Laptops,North,20,,26320.71
+SO-135318,2026-06-10,Redwood Industries,View 24 FHD,Monitors,North,12,2358.31,
+SO-117115,2026-11-18,Lucas Rossi,Portable 15,Monitors,North,3,807.65,664.33
+SO-143146,2025-03-10,Pinnacle Retail,Dev Tools Pro,Software,South,unknown,3217.03,728.0
+SO-124043,2024-06-12,Fusion Industries,CurveWide 34,Monitors,East,22,7522.54,5073.63
+SO-142951,2026-06-12,Juniper Systems,Mech Keyboard,Accessories,West,4,256.49,206.46
+SO-131989,2026-02-10,Kabir Mehta,Docking Station,Accessories,East,1,18.39,9.32
+SO-145564,2025-06-18,Keystone Labs,NAS 2-Bay,Storage,Central,2,610.51,401.69
+SO-113232,2024-07-10,Meridian Industries,CurveWide 34,Monitors,North,5,1556.53,1142.28
+SO-120546,2026-06-11,Orbit Solutions,View 27 QHD,Monitors,North,2,600.49,437.37
+SO-104389,2026-06-05,Meridian Industries,SSD 2TB,Storage,North,14,1582.25,1196.3
+SO-100507,2026-08-05,Aarav Kumar,NAS 2-Bay,Storage,South,3,939.66,607.74
+SO-111380,2024-08-03,Keystone Group,NAS 2-Bay,Storage,Central,14,4028.9,2777.58
+SO-105381,2026-04-02,Nora Iyer,NAS 2-Bay,Storage,East,1,267.9,202.87
+SO-123055,29/08/2025,Orbit Retail,Laptop Sleeve,Accessories,West,3,200.8,125.16
+SO-136277,2025-09-11,Quartz Labs,Portable 15,Monitors,South,3,873.85,666.9
+SO-117528,2026-06-08,Cedar Retail,NAS 2-Bay,Storage,South,11,3054.58,2146.1
+SO-114545,2026-11-14,Pinnacle Traders,NAS 2-Bay,Storage,North,24,5674.68,4783.54
+SO-109052,2025-09-17,Evergreen Labs,StudentBook,Laptops,Central,22,25629.49,23794.82
+SO-114679,2026-06-14,Apex Group,Portable SSD 1TB,Storage,East,6,945.33,700.3
+SO-105907,2026-11-23,Meridian Industries,Dev Tools Pro,Software,North,6,1312.69,372.44
+SO-147372,2026-06-08,Summit Retail,NAS 2-Bay,Storage,Central,24,6913.32,4743.88
+SO-127988,2025-01-29,Meridian Industries,Project Planner,Software,North,24,3398.21,1300.82
+SO-146161,03/12/2024,Pinnacle Retail,Design Studio,Software,South,21,3534.5,987.68
+SO-142537,2025-09-04,Evergreen Retail,Range Extender,Networking,North,4,265.54,189.12
+SO-116970,2024-12-10,Evergreen Labs,Mesh Kit 3,Networking,Central,24,5514.16,4179.62
+SO-108290,2024-11-26,Maya Iyer,NAS 2-Bay,Storage,West,3,829.37,607.5
+SO-113288,2025-11-27,Summit Industries,View 27 QHD,Monitors,East,6,1616.41,1312.22
+SO-133168,2025-03-21,Mateo Rossi,Office Suite,Software,West,3,1976.16,755.76
+SO-146103,2026-06-09,Bluewave Group,NAS 2-Bay,Storage,North,22,6526.52,4461.68
+SO-100878,2026-10-29,Apex Traders,NAS 2-Bay,Storage,East,1,261.82,208.04
+SO-130375,2025-12-14,Ethan Taylor,View 27 QHD,Monitors,North,2,555.48,446.51
+SO-138510,2025-12-01,Granite Industries,StudentBook,Laptops,North,9,10428.54,10525.26
+SO-127701,2026-02-13,Meridian Industries,USB-C Hub,Accessories,North,4,112.1,49.93
+SO-109541,25/07/2025,Granite Labs,Mech Keyboard,Accessories,East,8,723.45,388.65
+SO-129753,2026-02-10,Pinnacle Retail,View 27 QHD,Monitors,West,21,5968.17,4608.81
+SO-111338,2026-06-05,Granite Labs,Webcam HD,Accessories,North,21,1517.29,759.72
+SO-126421,2025-11-27,Keystone Industries,Wireless Mouse,Accessories,Central,24,645.67,454.1
+SO-112032,2025-08-18,Apex Group,WiFi Router AX,Networking,East,8,1701.83,1248.96
+SO-127296,2025-09-17,Juniper Partners,NAS 2-Bay,Storage,South,6,1681.19,1185.05
+SO-121223,2026-06-16,Orbit Retail,NAS 2-Bay,Storage,West,5,1119.97,1002.49
+SO-143759,2024-11-17,Emma Kumar,EcoBook Air,Laptops,North,2,3248.55,2580.64
+SO-111766,2025-05-22,Pinnacle Retail,USB Drive 256GB,Storage,  South,21,7208.27,5695.94
+SO-139850,2025-12-27,Summit Group,Laptop Sleeve,Accessories,East,13,833.37,547.6
+SO-120335,2026-05-22,Delta Systems,Webcam HD,Accessories,West,22,1174.04,805.84
+SO-102029,2026-04-12,Orbit Partners,NAS 2-Bay,Storage,North,8,2236.35,1627.3
+SO-101976,2024-01-28,Pinnacle Retail,NAS 2-Bay,Storage,South,4,1182.51,809.33
+SO-108361,2024-11-14,Mateo Rossi,Office Suite,Software,West,3,2075.26,751.84
+SO-119434,2024-06-08,Apex Group,View 27 QHD,Monitors,South,5,1403.19,1154.92
+SO-107670,2024-03-25,Sofia Nair,Range Extender,Networking,West,2,145.89,
+SO-114815,2026-10-16,Ivy Rossi,USB Drive 256GB,Storage,North,2,,560.87
+SO-113552,2026-08-19,Redwood Traders,NAS 2-Bay,Storage,South,23,6075.86,4586.77
+SO-101268,2026-07-13,Bluewave Industries,Dev Tools Pro,Software,North,1,267.92,59.14
+SO-129174,2025-07-15,Meridian Industries,NAS 2-Bay,Storage,North,6,1635.55,1221.92
+SO-130276,2026-11-29,Evergreen Labs,Mesh Kit 3,Networking,East,6,1174.22,1085.78
+SO-130517,2025-09-04,Fusion Solutions,NAS 2-Bay,Storage,Central,8,2227.88,1589.28
+SO-136339,2026-08-08,Evergreen Group,Project Planner,Software,North,3,447.61,163.06
+SO-113719,2025-09-06,Keystone Industries,StudentBook,Laptops,central,17,21812.15,19109.16
+SO-122829,2025-12-02,Pinnacle Partners,HDD 4TB,Storage,North,22,5391.73,3815.36
+SO-106416,2025-05-11,Pinnacle Retail,GamerPro 17,Laptops,,14,19465.31,18212.06
+SO-147492,2024-02-07,Quartz Systems,USB-C Hub,Accessories,South,9,222.68,113.06
+SO-149443,2026-07-15,Granite Labs,NAS 2-Bay,Storage,East,21,6107.72,4142.57
+SO-131630,2026-06-03,Orbit Partners,Dev Tools Pro,Software,North,5,1353.01,306.75
+SO-146959,2025-05-29,Meridian Industries,CurveWide 34,Monitors,North ,5,1561.24,1166.73
+SO-129618,2025-04-09,Mateo Rossi,Laptop Sleeve,Accessories,West ,1,67.48,43.14
+SO-108590,2025-09-01,Maya Garcia,Wireless Mouse,Accessories,North,3,87.23,55.36
+SO-128688,2025-09-29,Redwood Traders,View 27 QHD,Monitors,East,7,1781.88,1551.14
+SO-143808,2026-01-02,Granite Traders,NAS 2-Bay,Storage,,5,1386.61,1031.83
+SO-130226,2024-12-13,Orbit Systems,Project Planner,Software,East,4,557.33,209.69
+SO-117507,2025-09-04,Kabir Rossi,CurveWide 34,Monitors,Central,1,299.75,235.55
+SO-120701,2026-09-19,Pinnacle Partners,EcoBook Air,Laptops,East,9,13278.27,11849.29
+SO-115727,2024-02-13,Delta Retail,NAS 2-Bay,Storage,North,5,1415.57,
+SO-127224,2025-05-03,Zara Garcia,View 27 QHD,Monitors,West,2,543.76,431.82
+SO-112292,2025-02-20,Orbit Industries,Laptop Sleeve,Accessories,East,10,678.14,411.5
+SO-117142,2026-03-11,Meridian Retail,Mech Keyboard,Accessories,East,3,265.14,149.13
+SO-123319,2025-09-05,Granite Partners,Laptop Sleeve,Accessories,,24,1795.54,991.93
+SO-146742,2026-06-23,Northstar Group,Access Point,Networking,South,5,1092.6,733.61
+SO-145744,2026-02-10,Meridian Industries,Design Studio,Software,North,22,3465.27,1083.97
+SO-102945,29/03/2024,Meridian Labs,WorkStation Z,Laptops,East,8,10676.01,8444.99
+SO-126350,2024-12-10,Bluewave Systems,CurveWide 34,Monitors,Central,7,2514.83,1585.59
+SO-136284,2026-08-18,Evergreen Traders,NAS 2-Bay,Storage,South,7,2129.59,1378.03
+SO-137263,2026-03-20,Juniper Traders,Laptop Sleeve,Accessories,West,6,293.33,257.97
+SO-134833,2025-06-09,Juniper Traders,NAS 2-Bay,Storage,West,19,5647.69,3816.21
+SO-130997,2024-04-17,Vertex Partners,Wireless Mouse,Accessories,East,23,698.72,417.21
+SO-144644,2025-08-30,Leah Shah,Office Suite,Software,South,1,684.92,254.48
+SO-122346,2024-08-09,Ion Partners,NAS 2-Bay,Storage,Central,8,2409.68,1638.28
+SO-140846,2025-03-19,Redwood Solutions,StudentBook,Laptops,North,5,6335.76,5799.59
+SO-117377,2026-07-20,Meridian Traders,Portable 15,Monitors,East ,22,6437.93,5017.57
+SO-117181,2026-03-27,Redwood Partners,NAS 2-Bay,Storage,North,7,2052.46,1418.06
+SO-129940,29/01/2025,Maya Iyer,NAS 2-Bay,Storage,West,1,247.62,194.97
+SO-110530,2025-11-19,Keystone Solutions,Portable 15,Monitors,Central,1,,226.5
+SO-127390,2031-01-15,Lumen Group,USB-C Hub,Accessories,East,1,27.28,11.74
+SO-114701,2026-07-22,Evergreen Industries,NAS 2-Bay,Storage,South,21,6436.51,4069.91
+SO-130792,2026-06-09,Bluewave Group,View 27 QHD,Monitors,North,7,1923.37,1545.02
+SO-126855,2026-06-05,Granite Labs,NAS 2-Bay,Storage,North,3,813.34,601.48
+SO-101796,2024-03-04,Pinnacle Retail,NAS 2-Bay,Storage,South,17,5128.34,3409.06
+SO-144758,2026-10-10,Maya Kumar,Range Extender,Networking,Central,2,120.9,100.24
+SO-114693,2024-12-27,Granite Partners,GamerPro 17,Laptops,North,20,27799.13,27591.87
+SO-103716,2026-09-29,Mateo Rossi,Dev Tools Pro,Software,West,1,172.52,62.47
+SO-100482,2026-08-08,Keystone Traders,Access Point,Networking,South,5,1114.52,742.73
+SO-100858,2026-06-06,Noah Chen,Laptop Sleeve,Accessories,South,1,70.62,41.02
+SO-110057,2026-01-04,Evergreen Partners,Laptop Sleeve,Accessories,South,3,-210.64,123.54
+SO-118322,2026-08-07,Redwood Solutions,Mech Keyboard,Accessories,North,3,256.55,149.52
+SO-128841,2025-07-31,Quartz Group,NAS 2-Bay,Storage,South,7,N/A,1384.08
+SO-102296,2025-09-08,Orbit Traders,NAS 2-Bay,Storage,West,4,1077.48,782.27
+SO-143967,2024-07-31,Vertex Industries,NAS 2-Bay,Storage,East,24,6864.09,4735.68
+SO-109803,2025-11-18,Leah Smith,Office Suite,Software,South,2,1298.79,508.47
+SO-122275,2026-03-31,Pinnacle Systems,View 27 QHD,Monitors,Central,2,537.42,445.55
+SO-112363,2025-12-31,Keystone Industries,Docking Station,Accessories,Central,3,54.99,27.97
+SO-105696,2026-03-11,Meridian Retail,NAS 2-Bay,Storage,East,6,1605.93,1210.24
+SO-103601,2026-10-02,Aarav Kumar,UltraBook 13,Laptops,South,2,2808.22,2742.7
+SO-102081,2026-11-02,,NAS 2-Bay,Storage,West,23,4272.93,4696.55
+SO-126344,2024-08-10,Mateo Rossi,USB-C Hub,Accessories,West,1,27.56,12.74
+SO-138299,2025-08-29,Bluewave Labs,Range Extender,Networking,North,21,1566.36,1025.36
+SO-137313,2025-07-04,Mateo Rossi,Docking Station,Accessories,WEST,3,47.33,28.6
+SO-116878,2024-11-12,Ion Solutions,NAS 2-Bay,Storage,Central,6,1729.55,1191.44
+SO-125575,2026-03-14,,UltraBook 13,Laptops,North,4,5903.09,5535.62
+SO-143255,2026-03-16,Meridian Systems,Headset Pro,Accessories,North,12,432.96,239.44
+SO-124956,2026-07-28,Keystone Group,Webcam HD,Accessories,Central,4,279.54,143.45
+SO-140566,2025-06-19,Zara Shah,StudentBook,Laptops,North,3,3820.18,3472.48
+SO-125935,2024-12-20,Vertex Retail,Office Suite,Software,West,5,3276.5,1234.94
+SO-112163,2025-06-01,Meridian Industries,Design Studio,Software,North,6,991.29,296.88
+SO-127388,2026-08-02,Juniper Solutions,Wireless Mouse,Accessories,NORTH,24,775.12,442.01
+SO-128979,2024-10-07,Lumen Labs,Dev Tools Pro,Software,South,7,N/A,416.59
+SO-102941,2025-05-14,Meridian Industries,EcoBook Air,Laptops,north,18,26409.56,22418.48
+SO-105049,2026-09-15,Redwood Industries,Access Point,Networking,North,6,1145.65,865.09
+SO-138555,2025-10-13,Delta Labs,Laptop Sleeve,Accessories,Central,9,607.87,374.14
+SO-146001,2026-04-14,Meridian Industries,View 27 QHD,Monitors,North,15,3618.85,3282.0
+SO-128066,2026-06-19,Ion Retail,CurveWide 34,Monitors,Central,9,N/A,2137.3
+SO-140406,2026-09-03,Maya Smith,Webcam HD,Accessories,South,1,54.64,36.16
+SO-124458,2026-03-11,Meridian Retail,NAS 2-Bay,Storage,East,8,N/A,1591.12
+SO-120994,2024-09-20,Pinnacle Retail,Mesh Kit 3,Networking,South,12,2520.15,2178.44
+SO-109236,2024-10-05,Orbit Retail,NAS 2-Bay,Storage,West,7,2063.95,1397.38
+SO-102915,2025-04-24,Emma Mehta,Office Suite,Software,North,1,702.94,249.83
+SO-131153,2026-11-20,Bluewave Group,USB-C Hub,Accessories,NORTH,6,146.36,75.84
+SO-128192,2025-12-04,Keystone Solutions,View 27 QHD,Monitors,Central,unknown,2000.7,1820.96
+SO-145705,07/05/2025,Apex Group,Mech Keyboard,Accessories,East,6,505.79,299.29
+SO-120105,2026-06-14,Cedar Group,Webcam HD,Accessories,West,12,621.51,440.28
+SO-112552,2025-08-05,Pinnacle Retail,Dev Tools Pro,Software,South,9,2492.32,539.38
+SO-146924,2025-07-19,Keystone Industries,Dev Tools Pro,Software,Central,24,6889.9,1421.11
+SO-109944,2024-08-05,Emma Nair,Wireless Mouse,Accessories,East,3,97.93,55.28
+SO-115626,2024-07-15,Pinnacle Partners,USB Drive 256GB,Storage,East,7,2186.44,1870.57
+SO-122917,2026-06-29,Granite Labs,NAS 2-Bay,Storage,NORTH,13,3480.12,
+SO-113097,2024-07-10,Meridian Industries,GamerPro 17,Laptops,North,19,27847.85,25522.71
+SO-107460,2025-11-30,Arjun Khan,NAS 2-Bay,Storage,South,3,872.62,608.69
+SO-148956,2026-05-17,Keystone Industries,WiFi Router AX,Networking,East,21,4479.03,3301.49
+SO-134496,2024-11-23,Mateo Kumar,Dev Tools Pro,Software,Central,3,701.97,182.91
+SO-131271,2026-02-03,Apex Labs,Docking Station,Accessories,South,20,330.44,195.16
+SO-114075,2025-11-08,Juniper Systems,UltraBook 13,Laptops,North,18,26901.47,24999.97
+SO-116731,05/05/2025,Maya Iyer,View 27 QHD,Monitors,West,2,610.83,445.63
+SO-104785,2026-03-28,Quartz Traders,USB Drive 256GB,Storage,central,12,3889.6,3288.34
+SO-101607,2025-01-04,Keystone Solutions,Docking Station,Accessories,Central,23,400.54,222.29
+SO-116455,2024-07-16,Ion Solutions,Access Point,Networking,Central,4,772.0,603.49
+SO-112860,2025-07-25,Delta Industries,NAS 2-Bay,Storage,East,14,3985.26,2789.96
+SO-111601,2025-12-19,Ion Group,Docking Station,Accessories,Central,9,153.65,82.52
+SO-115404,2024-08-07,Lumen Group,Portable 15,Monitors,East,5,1471.77,1141.09
+SO-114850,2024-11-07,Northstar Systems,NAS 2-Bay,Storage,South,5,1387.66,1025.28
+SO-125980,2026-08-02,Juniper Solutions,Range Extender,Networking,North,10,724.85,493.31
+SO-131209,2025-02-03,Juniper Systems,NAS 2-Bay,Storage,Central,7,2005.91,1388.32
+SO-147598,2025-12-25,Aarav Khan,USB Drive 256GB,Storage,South,2,739.67,551.84
+SO-121623,2026-09-21,Chloe Kumar,GamerPro 17,Laptops,North,2,2664.99,2617.01
+SO-125723,2026-06-05,Granite Labs,View 27 QHD,Monitors,North,21,5826.19,4705.78
+SO-139033,2026-03-13,Isla Silva,NAS 2-Bay,Storage,Central,1,,199.09
+SO-126087,2026-09-18,Horizon Traders,Range Extender,Networking,East,2,122.38,98.04
+SO-116121,2024-12-11,Pinnacle Group,Headset Pro,Accessories,North,24,813.07,474.63
+SO-117424,2026-08-30,Mateo Rossi,GamerPro 17,Laptops,West,2,2249.72,2715.88
+SO-137085,2026-11-04,Delta Retail,View 27 QHD,Monitors,North,8,1926.57,1791.25
+SO-112190,2026-08-02,Juniper Solutions,Webcam HD,Accessories,North,23,1659.01,815.49
+SO-103941,2026-11-04,Pinnacle Retail,Webcam HD,Accessories,South,24,,850.26
+SO-114034,2025-12-24,Redwood Industries,NAS 2-Bay,Storage,North,22,6761.27,4421.02
+SO-105081,2025-10-15,Lucas Mehta,Office Suite,Software,South,2,1411.67,503.78
+SO-128995,2025-12-27,Apex Group,NAS 2-Bay,Storage,Central,7,2069.49,1421.44
+SO-115842,2025-05-18,Ravi Lopez,Portable 15,Monitors,South,2,581.32,450.93
+SO-143404,2025-10-05,Orbit Partners,Cable Pack,Accessories,North,6,435.46,230.23
+SO-136980,2025-12-16,Delta Retail,USB-C Hub,Accessories,South,19,462.54,234.9
+SO-129008,2025-11-18,Meridian Industries,View 27 QHD,Monitors,North,21,6262.58,4748.77
+SO-145320,2026-06-03,Ion Solutions,NAS 4-Bay,Storage,Central,4,1238.47,892.92
+SO-126846,2031-01-15,Noah Lopez,Portable 15,Monitors,East,1,289.6,223.83
+SO-122405,2025-10-15,Redwood Industries,USB-C Hub,Accessories,North,16,444.97,200.19
+SO-145201,2026-05-26,Pinnacle Retail,USB-C Hub,Accessories,West,23,423.43,281.63
+SO-116953,2025-05-28,Pinnacle Retail,Dev Tools Pro,Software,East,18,4495.07,1091.84
+SO-136122,2026-03-11,Meridian Retail,NAS 2-Bay,Storage,East,7,1823.71,1397.28
+SO-140122,2025-10-24,Evergreen Retail,NAS 2-Bay,Storage,North,2,557.42,413.56
+SO-111411,2025-08-18,Maya Silva,Switch 24P,Networking,Central,1,102.95,85.01
+SO-102398,2026-11-26,Meridian Systems,NAS 2-Bay,Storage,  South,4,1092.0,803.79
+SO-141370,2025-03-15,Orbit Industries,EcoBook Air,Laptops,East,10,16233.46,13111.44
+SO-109038,2025-08-03,Ravi Nair,Docking Station,Accessories,North,3,56.02,29.02
+SO-121948,2024-08-10,Mateo Rossi,Portable 15,Monitors,West,1,296.87,228.75
+SO-109885,2026-07-23,Lucas Chen,Range Extender,Networking,North,3,203.24,148.88
+SO-138708,01/09/2026,Meridian Industries,CurveWide 34,Monitors,North,23,7802.77,5490.13
+SO-113808,2026-03-25,Apex Group,Range Extender,Networking,East,6,426.97,298.8
+SO-145581,2025-07-18,Northstar Solutions,EcoBook Air,Laptops,South,6,10042.66,7871.52
+SO-149983,2025-10-05,Orbit Partners,Portable SSD 1TB,Storage,North,6,942.59,720.59
+SO-117518,2024-09-06,Apex Labs,Portable 15,Monitors,Central,8,2530.42,1790.58
+SO-110249,28/10/2025,Delta Labs,Project Planner,Software,South,3,446.93,162.19
+SO-121469,2025-03-12,Lucas Mehta,UltraBook 13,Laptops,South,2,2972.62,2771.38
+SO-112500,2024-11-06,Granite Labs,Docking Station,Accessories,North,7,125.61,66.93
+SO-100105,2025-10-05,Orbit Partners,SSD 2TB,Storage,North,6,604.28,500.79
+SO-121023,2025-05-05,Orbit Retail,View 27 QHD,Monitors,West,1,293.59,232.26
+SO-128707,2024-11-12,Arjun Mehta,USB Drive 256GB,Storage,East,3,1065.1,802.79
+SO-125066,2026-05-17,Juniper Industries,Dev Tools Pro,Software,North,5,1415.72,298.36
+SO-100017,2025-02-15,Meridian Industries,Project Planner,Software,North,15,2198.61,810.95
+SO-112138,2026-03-11,Meridian Retail,Mesh Kit 3,Networking,East,9,1744.37,1637.19
+SO-123378,2026-05-05,Apex Retail,Laptop Sleeve,Accessories,North,1,68.88,40.63
+SO-102010,2024-05-10,Ivy Taylor,Office Suite,Software,Central ,1,710.96,245.9
+SO-134724,09/07/2026,Juniper Solutions,View 27 QHD,Monitors,South,3,821.57,674.64
+SO-130107,17/08/2026,Meridian Industries,NAS 2-Bay,Storage,,20,5221.75,4043.8
+SO-108388,2025-10-15,Evergreen Traders,Range Extender,Networking,East,15,1061.14,755.18
+SO-142595,2026-07-15,Maya Khan,Switch 24P,Networking,West,1,71.4,86.11
+SO-114943,2024-11-30,Keystone Retail,View 24 FHD,Monitors,Central,7,1365.93,997.49
+SO-105851,2026-06-11,Meridian Industries,NAS 2-Bay,Storage,North,23,6732.32,4595.49
+SO-113265,2024-05-08,Lumen Systems,Range Extender,Networking,East,5,351.71,251.78
+SO-131285,2024-05-01,Pinnacle Industries,Wireless Mouse,Accessories,West,7,224.19,128.78
+SO-148222,2026-10-09,Keystone Industries,NAS 2-Bay,Storage,Central,5,1259.8,985.9
+SO-135695,2025-02-21,Pinnacle Retail,HDD 4TB,Storage,South,24,4945.41,
+SO-105289,2026-06-05,Granite Labs,View 27 QHD,Monitors,North,11,,
+SO-140086,2025-06-03,Orbit Retail,Mesh Kit 3,Networking,West,7,1367.92,1271.07
+SO-135272,2026-04-17,Ethan Brown,Laptop Sleeve,Accessories,South,3,198.28,122.86
+SO-119205,2026-03-07,Meridian Industries,NAS 4-Bay,Storage,North,8,2488.57,1743.2
+SO-132453,2025-10-05,Orbit Partners,Portable 15,Monitors,North,4,1228.11,863.51
+SO-116706,2025-09-17,Meridian Industries,USB Drive 256GB,Storage,North,19,6285.86,5103.69
+SO-134426,2025-10-16,Fusion Solutions,View 27 QHD,Monitors,Central,5,1342.8,1107.08
+SO-113361,2025-06-05,Orbit Labs,Webcam HD,Accessories,West,11,791.3,
+SO-124204,2026-09-24,Meridian Systems,USB Drive 256GB,Storage,North,4,1288.85,
+SO-132287,2026-10-26,Redwood Solutions,NAS 2-Bay,Storage,Central,16,4456.13,3112.61
+SO-149829,2026-07-29,Vertex Partners,Range Extender,Networking,East,15,1065.92,756.4
+SO-143437,27/08/2026,Redwood Industries,NAS 2-Bay,Storage,  North,16,5079.0,3215.11
+SO-124304,2026-02-20,Keystone Systems,Access Point,Networking,North,8,1657.94,1157.46
+SO-108340,2025-05-10,Keystone Retail,Mesh Kit 3,Networking,West,5,1058.44,877.68
+SO-143818,21/09/2026,Chloe Kumar,NAS 2-Bay,Storage,North,2,,404.46
+SO-104801,2026-08-16,Juniper Traders,Headset Pro,Accessories,West,15,371.62,296.39
+SO-143360,2025-12-31,Juniper Industries,EcoBook Air,Laptops,West,3,4863.94,3728.4
+SO-149403,2026-04-28,Arjun Silva,UltraBook 13,Laptops,Central,3,4275.22,4036.69
+SO-118620,2026-01-13,Meridian Group,Portable 15,Monitors,Central,4,-1280.57,895.39
+SO-138595,2026-03-14,Ion Retail,Laptop Sleeve,Accessories,North,4,265.84,166.13
+SO-140151,2024-11-20,Meridian Industries,Cable Pack,Accessories,North,6,419.6,237.25
+SO-129902,2026-06-05,Granite Labs,Laptop Sleeve,Accessories,North,11,750.64,451.75
+SO-107440,2025-03-16,Meridian Industries,USB Drive 256GB,Storage,South,23,7921.11,6332.99
+SO-123977,2024-07-21,Keystone Traders,USB-C Hub,Accessories,Central,3,80.16,36.53
+SO-127497,2026-11-26,Granite Labs,UltraBook 13,Laptops,North,13,18259.69,17306.57
+SO-103250,2026-08-19,Meridian Industries,Webcam HD,Accessories,North,6,393.61,222.2
+SO-123012,2026-06-24,Orbit Partners,Webcam HD,Accessories,Central,4,243.99,140.26
+SO-148812,2024-05-23,Vertex Solutions,Wireless Mouse,Accessories,East,8,243.62,149.61
+SO-100205,2025-02-27,Northstar Solutions,NAS 2-Bay,Storage,East,3,865.33,588.61
+SO-130047,2026-07-07,Keystone Retail,Docking Station,Accessories,West,3,38.79,28.63
+SO-125665,2026-09-02,Apex Systems,NAS 2-Bay,Storage,Central,6,1686.83,1196.94
+SO-129449,2026-05-27,Keystone Industries,NAS 2-Bay,Storage,Central,6,1632.32,1218.7
+SO-115223,2031-01-15,Cedar Retail,UltraBook 15,Laptops,  North,3,1821.6,1966.25
+SO-104960,2025-06-17,Ivy Shah,EcoBook Air,Laptops,East,3,4870.9,3880.72
+SO-111990,2025-07-07,Leah Patel,Webcam HD,Accessories,East,2,140.33,71.63
+SO-132464,2025-07-11,Maya Silva,NAS 2-Bay,Storage,North,3,931.38,596.1
+SO-129210,2026-06-06,Noah Chen,NAS 2-Bay,Storage,South,2,,403.63
+SO-115442,2026-03-26,Chloe Nair,Wireless Mouse,Accessories,North,3,84.21,54.75
+SO-143061,2026-05-27,Ion Partners,Range Extender,Networking,South,9,644.94,
+SO-143766,2025-05-27,Summit Retail,Docking Station,Accessories,Central,6,106.84,57.74
+SO-138103,2026-02-22,Kabir Chen,Docking Station,Accessories,South,2,33.62,18.72
+SO-106347,2025-11-23,Orbit Solutions,NAS 2-Bay,Storage,EAST,8,1814.97,1663.24
+SO-140822,2026-11-12,Apex Retail,Wireless Mouse,Accessories,North,5,150.56,91.74
+SO-129889,2025-03-06,Arjun Silva,Range Extender,Networking,,1,75.91,50.42
+SO-135941,2026-02-02,Orbit Industries,Mesh Kit 3,Networking,East,6,1267.68,1072.4
+SO-125275,2025-06-08,Pinnacle Retail,Mech Keyboard,Accessories,West,13,-1067.82,649.96
+SO-116310,2025-01-20,Emma Chen,SSD 2TB,Storage,West,1,104.66,83.16
+SO-139133,2025-12-11,Ethan Shah,Dev Tools Pro,Software,East,3,751.46,182.97
+SO-119716,2025-04-25,Quartz Group,HDD 4TB,Storage,East,10,2268.68,1764.31
+SO-144322,2026-02-03,Lucas Chen,Cable Pack,Accessories,North,1,73.38,36.84
+SO-104302,2026-05-22,Lucas Mehta,Access Point,Networking,South,3,626.08,436.45
+SO-103624,2024-07-10,Meridian Industries,Dev Tools Pro,Software,North,7,1854.31,438.46
+SO-133903,2025-09-10,Redwood Industries,Range Extender,Networking,North,21,1306.86,1036.75
+SO-105636,2026-06-13,Evergreen Group,WorkStation Z,Laptops,Central,2,2758.14,1971.96
+SO-121224,2025-05-27,Summit Retail,Docking Station,Accessories,Central,12,226.88,113.88
+SO-100745,2026-01-28,Ethan Kumar,Range Extender,Networking,West,3,211.7,153.76
+SO-110292,2026-07-14,Chloe Silva,UltraBook 13,Laptops,West,3,3610.7,4141.49
+SO-127419,2025-09-29,Ion Solutions,View 27 QHD,Monitors,Central,3,837.49,660.65
+SO-106054,2024-08-16,Delta Solutions,Headset Pro,Accessories,central,3,100.84,60.44
+SO-146241,2025-10-09,Pinnacle Systems,Portable SSD 1TB,Storage,Central,12,,1444.21
+SO-112818,2026-10-29,Isla Rossi,View 27 QHD,Monitors,North,2,538.74,444.95
+SO-123146,2025-06-17,Redwood Industries,Range Extender,Networking,North,16,1155.88,811.94
+SO-115050,2026-03-25,Quartz Solutions,NAS 2-Bay,Storage,South,2,606.06,403.03
+SO-144043,2026-04-09,Keystone Traders,USB Drive 256GB,Storage,South,6,1910.78,1678.0
+SO-134865,2026-07-29,Pinnacle Retail,UltraBook 13,Laptops,West,11,11996.75,15029.34
+SO-122647,2025-12-08,Meridian Industries,Laptop Sleeve,Accessories,North,24,1561.09,970.66
+SO-100523,2025-11-29,Granite Solutions,View 24 FHD,Monitors,South,2,370.88,289.95
+SO-148435,2024-09-15,Lucas Mehta,NAS 2-Bay,Storage,South,1,283.39,193.71
+SO-130901,2025-08-28,Granite Traders,USB-C Hub,Accessories,Central,8,182.66,98.87
+SO-131775,2024-06-27,Orbit Traders,NAS 2-Bay,Storage,South,4,1157.15,793.55
+SO-118531,2026-04-08,Cedar Retail,Design Studio,Software,North,22,3919.24,1106.46
+SO-124494,2025-12-12,Meridian Industries,HDD 4TB,Storage,North,19,4584.94,3351.34
+SO-142768,2025-12-08,Juniper Partners,View 27 QHD,Monitors,  South,2,587.07,437.3
+SO-132071,2025-10-08,Isla Rossi,USB Drive 256GB,Storage,North,3,1056.82,857.54
+SO-138720,2025-03-27,Omar Kumar,NAS 2-Bay,Storage,Central,2,599.61,402.49
+SO-136347,22/05/2025,Orbit Traders,EcoBook Air,Laptops,West,4,6067.23,5178.7
+SO-116100,2026-05-02,Northstar Partners,UltraBook 13,Laptops,South,7,10276.58,9740.34
+SO-122435,2024-10-30,Apex Labs,Dev Tools Pro,Software,South,7,1700.1,441.72
+SO-134364,2024-08-01,Granite Solutions,NAS 2-Bay,Storage,South,8,2042.31,1569.64
+SO-146803,2025-10-04,Keystone Retail,Mech Keyboard,Accessories,West,5,428.61,254.03
+SO-129172,2025-08-11,Meridian Industries,Range Extender,Networking,North,3,241.99,146.88
+SO-103711,2026-03-11,Meridian Retail,UltraBook 13,Laptops,East,4,5982.25,5447.78
+SO-127500,2025-07-21,Apex Group,CurveWide 34,Monitors,  East,21,6539.97,4960.6
+SO-117436,2026-05-21,Pinnacle Retail,Dev Tools Pro,Software,East,15,,900.19
+SO-135409,2026-05-13,Granite Solutions,Mesh Kit 3,Networking,South,2,415.77,361.64
+SO-118316,2025-06-26,Delta Labs,Range Extender,Networking,North,8,478.77,401.46
+SO-116460,27/07/2025,Evergreen Partners,Portable SSD 1TB,Storage,East,3,479.39,346.29
+SO-133786,2025-11-02,Pinnacle Retail,USB-C Hub,Accessories,East,20,495.47,253.43
+SO-128706,2026-01-23,Vertex Solutions,View 27 QHD,Monitors,East,7,1848.54,1579.0
+SO-111706,2026-03-24,Orbit Retail,Access Point,Networking,West,2,285.22,294.75
+SO-111485,2026-10-10,Aarav Lopez,Portable 15,Monitors,West,1,199.88,231.11
+SO-118833,2026-09-04,Chloe Khan,Dev Tools Pro,Software,North ,3,651.92,182.02
+SO-145345,2025-06-08,Anaya Patel,Docking Station,Accessories,Central,2,34.1,19.75
+SO-108552,2026-08-28,Omar Wilson,NAS 2-Bay,Storage,South,1,294.7,203.47
+SO-131298,2025-11-02,Redwood Industries,Cable Pack,Accessories,NORTH,10,683.57,388.69
+SO-108991,2025-09-16,Delta Partners,NAS 2-Bay,Storage,North,9,2293.34,1801.61
+SO-137087,2025-12-30,Meridian Industries,NAS 2-Bay,Storage,North,17,5474.49,3474.86
+SO-100847,2026-02-20,Summit Group,UltraBook 13,Laptops,East,16,24569.1,21977.09
+SO-128499,2026-11-06,Lucas Mehta,Access Point,Networking,,2,390.22,290.72
+SO-101701,2026-02-05,Quartz Group,EcoBook Air,Laptops,South,3,4563.66,4014.91
+SO-101467,2024-12-25,Vertex Partners,Wireless Mouse,Accessories,East,14,461.73,260.35
+SO-109832,2024-05-23,Lumen Partners,NAS 2-Bay,Storage,Central,2,,397.87
+SO-143014,2026-09-15,Quartz Group,USB Drive 256GB,Storage,South,5,1428.19,1356.7
+SO-138612,05/02/2024,Granite Solutions,NAS 2-Bay,Storage,South,3,957.8,585.04
+SO-134533,2026-05-24,Kabir Wilson,USB Drive 256GB,Storage,West,1,N/A,278.33
+SO-104350,2024-06-14,Evergreen Retail,View 27 QHD,Monitors,North,4,1031.9,913.9
+SO-112208,2025-08-24,Anaya Taylor,Mech Keyboard,Accessories,East,1,81.34,48.22
+SO-125693,2025-04-21,Evergreen Labs,GamerPro 17,Laptops,Central,unknown,8045.86,6492.32
+SO-106288,2025-05-19,Vertex Retail,Docking Station,Accessories,West,24,401.62,222.33
+SO-115644,2025-07-21,Apex Group,Portable 15,Monitors,East,19,5898.28,4469.8
+SO-126679,2026-01-15,Meridian Industries,View 27 QHD,Monitors,,17,4274.37,3682.32
+SO-140956,2026-10-10,Northstar Retail,Range Extender,Networking,North,3,192.38,144.84
+SO-107659,2026-08-16,Quartz Systems,USB-C Hub,Accessories,East,13,327.46,163.45
+SO-142117,2025-09-12,Evergreen Labs,NAS 2-Bay,Storage,North,4,1267.2,772.46
+SO-121363,2026-06-05,Granite Labs,NAS 2-Bay,Storage,North,23,6253.33,4649.77
+SO-137047,2025-03-21,Pinnacle Retail,USB-C Hub,Accessories,West,15,383.67,188.55
+SO-128621,2025-09-15,Meridian Industries,HDD 4TB,Storage,  North,5,1188.85,905.86
+SO-128182,2025-07-02,Nora Iyer,Range Extender,Networking,Central,3,218.03,149.83
+SO-129127,2026-05-19,Evergreen Traders,NAS 2-Bay,Storage,South ,8,2344.67,1639.2
+SO-146431,2024-07-16,Lumen Group,Wireless Mouse,Accessories,East,4,138.35,74.81
+SO-139071,2026-09-16,Lumen Traders,USB-C Hub,Accessories,West,2,38.59,24.75
+SO-122265,2024-06-06,Pinnacle Retail,View 24 FHD,Monitors,South,18,3691.17,2655.57
+SO-116199,2025-12-04,Horizon Industries,Laptop Sleeve,Accessories,West,21,1545.23,864.7
+SO-103201,2025-09-16,Meridian Industries,Dev Tools Pro,Software,North,19,4906.93,1100.11
+SO-125302,2025-07-23,Northstar Solutions,NAS 2-Bay,Storage,South,8,2329.97,1634.59
+SO-135512,2024-10-31,Orbit Labs,Backup Cloud,Software,West,19,5341.13,1831.01
+SO-122207,2025-06-07,Northstar Labs,CurveWide 34,Monitors,north,7,2389.12,1625.53
+SO-138865,2025-08-01,Cedar Partners,USB-C Hub,Accessories,Central,1,26.95,12.44
+SO-103000,2025-12-21,Quartz Systems,Access Point,Networking,  East,9,1846.73,1339.14
+SO-113907,2026-09-15,Quartz Group,NAS 2-Bay,Storage,South,2,574.02,393.13
+SO-122044,2025-07-01,Redwood Industries,View 24 FHD,Monitors,North,12,2213.1,1807.67
+SO-143460,2026-10-13,,Range Extender,Networking,East,2,,103.29
+SO-143718,2026-08-02,Juniper Retail,Mesh Kit 3,Networking,south,9,1827.41,1614.56
+SO-116724,2026-02-09,Lumen Labs,Office Suite,Software,South,5,3424.61,1256.35
+SO-144804,2024-03-04,Pinnacle Retail,Range Extender,Networking,South,14,899.3,701.01
+SO-100974,2026-01-17,,EcoBook Air,Laptops,West,1,1283.31,1356.78
+SO-126552,2024-09-22,Meridian Industries,Portable SSD 1TB,Storage,North,3,479.44,356.7
+SO-108658,2026-04-08,Cedar Retail,Portable SSD 1TB,Storage,North,13,1976.67,1561.24
+SO-117237,2026-06-18,Juniper Systems,USB-C Hub,Accessories,North,10,265.89,128.74
+SO-111019,2026-08-21,Ethan Kumar,NAS 2-Bay,Storage,West,1,206.5,203.84
+SO-144068,2026-07-15,Pinnacle Retail,USB Drive 256GB,Storage,South,7,2484.08,1860.73
+SO-105208,2026-06-05,Granite Labs,UltraBook 13,Laptops,North,14,21911.27,18981.36
+SO-146465,2025-06-04,Quartz Retail,NAS 2-Bay,Storage,South,12,3299.36,2511.81
+SO-148173,03/09/2025,Orbit Group,NAS 2-Bay,Storage,Central,9,2619.39,1802.76
+SO-110961,2024-02-24,Meridian Industries,NAS 2-Bay,Storage,South,4,1226.17,810.52
+SO-115243,2026-06-16,Meridian Partners,NAS 2-Bay,Storage,South,3,819.07,599.47
+SO-132919,2025-05-19,Mateo Taylor,Docking Station,Accessories,North,2,34.38,18.82
+SO-149282,08/02/2026,Ion Solutions,USB-C Hub,Accessories,Central,5,131.37,62.44
+SO-137401,2026-03-11,Apex Group,UltraBook 13,Laptops,CENTRAL,7,11483.99,9400.83
+SO-107356,2025-03-17,Meridian Industries,Portable 15,Monitors,North,9,2830.05,2004.33
+SO-103308,2026-03-05,Lucas Khan,WiFi Router AX,Networking,East,3,600.81,463.12
+SO-108466,2025-08-01,Kabir Taylor,EcoBook Air,Laptops,Central,1,1601.03,1298.74
+SO-116363,2024-11-28,Lumen Industries,NAS 2-Bay,Storage,North,2,559.18,409.65
+SO-119168,11/03/2026,Meridian Retail,NAS 2-Bay,Storage,East,8,2441.98,1614.33
+SO-130996,2025-05-20,Meridian Industries,Mesh Kit 3,Networking,South,8,1661.87,1454.84
+SO-129711,2024-07-10,Meridian Industries,Range Extender,Networking,North,11,742.4,565.32
+SO-103584,2024-12-03,Mateo Rossi,NAS 2-Bay,Storage,West,3,858.87,630.98
+SO-100667,2026-01-12,Meridian Industries,Switch 24P,Networking,North,23,2446.23,1940.07
+SO-141766,2024-06-25,Nora Rossi,Dev Tools Pro,Software,South,1,242.47,60.43
+SO-140919,2024-12-28,Cedar Solutions,Docking Station,Accessories,North,7,122.29,65.45
+SO-101982,2025-08-21,Orbit Retail,Dev Tools Pro,Software,West,2,509.0,119.16
+SO-109176,2026-06-22,Keystone Industries,NAS 2-Bay,Storage,North,9,2661.91,1837.85
+SO-140432,2025-10-22,Summit Retail,NAS 2-Bay,Storage,Central,14,4150.25,2840.5
+SO-137144,2026-04-05,Juniper Traders,Wireless Mouse,Accessories,East,24,746.12,443.74
+SO-124181,2025-01-23,Bluewave Industries,NAS 2-Bay,Storage,North,2,558.9,394.1
+SO-110950,2026-07-07,Redwood Partners,EcoBook Air,Laptops,North,9,14573.09,11220.78
+SO-108556,2025-08-27,Quartz Systems,UltraBook 13,Laptops,East,18,28831.9,24662.77
+SO-110437,2026-06-09,Bluewave Group,NAS 2-Bay,Storage,,14,3805.52,2871.57
+SO-115384,11/03/2026,Meridian Retail,Wireless Mouse,Accessories,East,1,31.73,17.98
+SO-148035,2026-06-05,Granite Labs,USB Drive 256GB,Storage,North,14,,3767.86
+SO-124393,2026-01-20,Bluewave Systems,Headset Pro,Accessories,North,3,104.04,58.04
+SO-113303,2026-04-11,Pinnacle Retail,Access Point,Networking,East,19,4062.06,2788.0
+SO-142112,2024-02-14,Fusion Partners,Range Extender,Networking,North,9,620.5,445.52
+SO-104855,2024-07-28,Meridian Industries,Dev Tools Pro,Software,North,4,902.84,248.26
+SO-108178,2026-06-12,Lucas Lopez,USB-C Hub,Accessories,Central,3,79.47,37.11
+SO-131451,2025-05-15,Mateo Rossi,NAS 2-Bay,Storage,West,3,963.64,621.04
+SO-107551,2024-11-18,Lumen Partners,Design Studio,Software,Central,7,N/A,337.96
+SO-144581,2024-09-22,Chloe Rossi,EcoBook Air,Laptops,South,3,4384.81,3839.0
+SO-110578,2024-11-28,Bluewave Systems,StudentBook,Laptops,North,7,9676.05,7757.09
+SO-137699,2024-11-12,Fusion Labs,Project Planner,Software,South,21,2878.24,1121.73
+SO-131734,2025-10-10,Granite Solutions,View 24 FHD,Monitors,South,21,3997.27,3176.74
+SO-104612,2026-07-16,Granite Industries,Backup Cloud,Software,North,9,2662.35,861.87
+SO-101521,2026-03-23,Keystone Group,EcoBook Air,Laptops,Central,22,32872.65,28498.47
+SO-118040,2026-02-17,Ivy Rossi,Portable 15,Monitors,North,2,595.44,452.37
+SO-126250,2026-08-15,Meridian Systems,WorkStation Z,Laptops,North,5,6862.8,5246.94
+SO-142773,2026-04-14,Keystone Labs,NAS 2-Bay,Storage,North,4,1064.27,810.85
+SO-140865,2024-02-27,Northstar Retail,Wireless Mouse,Accessories,West,1,33.57,18.25
+SO-137271,2026-08-07,Redwood Solutions,USB Drive 256GB,Storage,North,7,2477.17,1887.97
+SO-128937,02/01/2025,Delta Partners,Dev Tools Pro,Software,Central,20,4364.74,1254.72
+SO-137490,2026-04-08,Cedar Retail,NAS 2-Bay,Storage,North,10,2699.86,2036.55
+SO-133394,2025-05-01,Noah Rossi,Portable SSD 1TB,Storage,North,2,284.71,227.23
+SO-109513,2026-06-06,Pinnacle Group,Cable Pack,Accessories,East,5,321.9,196.97
+SO-104877,2025-02-24,Meridian Industries,Design Studio,Software,North,1,180.07,48.56
+SO-100123,2024-03-18,Redwood Systems,Portable 15,Monitors,North ,9,3005.99,1974.43
+SO-122288,2025-02-11,Ivy Khan,Mesh Kit 3,Networking,East,2,426.44,345.74
+SO-126658,2026-09-18,Horizon Retail,UltraBook 13,Laptops,North,4,5861.52,
+SO-141880,2025-12-05,Liam Wilson,Portable SSD 1TB,Storage,East,3,429.27,345.8
+SO-149661,2026-03-30,Meridian Traders,NAS 2-Bay,Storage,North,10,2966.36,2064.22
+SO-101419,2025-08-16,Chloe Rossi,Range Extender,Networking,South,3,219.94,158.96
+SO-139702,2026-09-11,Omar Shah,NAS 2-Bay,Storage,North,1,236.08,202.46
+SO-146034,2025-12-11,Northstar Solutions,WiFi Router AX,Networking,South,8,1678.27,1256.0
+SO-116161,2026-10-11,Pinnacle Systems,Range Extender,Networking,West,7,302.52,341.89
+SO-137032,2024-08-13,Lumen Partners,Portable SSD 1TB,Storage,Central,2,305.57,227.33
+SO-115525,2026-07-23,Cedar Retail,Wireless Mouse,Accessories,South,3,94.06,54.91
+SO-140440,2025-12-31,Evergreen Labs,NAS 2-Bay,Storage,East,3,871.1,595.01
+SO-104498,2025-09-09,Pinnacle Retail,NAS 2-Bay,Storage,East,8,2115.68,1613.81
+SO-125779,2026-08-31,Meridian Traders,Range Extender,Networking,North,17,1230.37,829.87
+SO-109308,2025-11-02,Cedar Traders,View 24 FHD,Monitors,West,6,1079.11,888.18
+SO-122772,2026-11-18,Vertex Retail,Laptop Sleeve,Accessories,West,20,1013.49,841.07
+SO-104335,2024-07-10,Meridian Industries,NAS 2-Bay,Storage,North,23,6584.47,4684.35
+SO-131837,2026-08-11,Redwood Traders,NAS 2-Bay,Storage,South,12,,2508.37
+SO-142970,2025-11-04,Anaya Rossi,CurveWide 34,Monitors,West,3,1044.39,715.12
+SO-138811,2025-08-19,Meridian Retail,Docking Station,Accessories,South,12,218.34,114.99
+SO-115861,2025-05-10,Pinnacle Retail,WiFi Router AX,Networking,West,10,2112.26,1574.25
+SO-131764,2025-03-27,Leah Wilson,UltraBook 13,Laptops,West,3,4061.38,4178.1
+SO-111047,2025-01-23,Anaya Garcia,Dev Tools Pro,Software,West,2,543.02,122.16
+SO-135328,2026-10-08,Meridian Industries,Cable Pack,Accessories,,19,1235.47,721.17
+SO-123849,2026-06-05,Granite Labs,UltraBook 13,Laptops,North,7,10672.9,9630.75
+SO-103669,2025-03-22,Orbit Solutions,Office Suite,Software,North,3,2089.13,747.93
+SO-109264,2025-05-23,Meridian Industries,NAS 2-Bay,Storage,North,20,5785.91,3999.35
+SO-142992,2025-12-16,Mateo Shah,NAS 2-Bay,Storage,Central,1,294.55,203.4
+SO-125976,2026-09-28,Ravi Kumar,UltraBook 13,Laptops,South,1,1341.72,1369.65
+SO-108930,2024-08-22,Pinnacle Partners,NAS 2-Bay,Storage,North,15,4566.73,2947.88
+SO-129997,2025-03-27,Delta Solutions,Portable 15,Monitors,Central,24,6534.22,5474.91
+SO-130175,2026-08-15,Meridian Systems,Switch 24P,Networking,North,7,726.3,611.98
+SO-136262,2025-10-31,Orbit Labs,USB Drive 256GB,Storage,South,3,985.65,826.76
+SO-113112,2026-02-13,Orbit Labs,NAS 2-Bay,Storage,West,3,846.09,625.83
+SO-144831,2026-05-02,Vertex Retail,Portable 15,Monitors,North,6,1864.82,1371.08
+SO-106294,2026-04-08,Cedar Retail,NAS 2-Bay,Storage,North,24,7254.55,4747.4
+SO-135767,2025-05-13,Ivy Patel,View 27 QHD,Monitors,East,3,858.98,678.75
+SO-115708,2025-11-25,Quartz Systems,Mesh Kit 3,Networking,South,4,884.86,674.33
+SO-129821,2025-08-03,Summit Retail,Dev Tools Pro,Software,Central,24,6561.03,1460.69
+SO-100504,2025-12-04,Granite Labs,Design Studio,Software,East,10,1643.86,497.53
+SO-115802,2026-07-31,Evergreen Group,USB-C Hub,Accessories,East,3,69.89,36.97
+SO-147583,2024-09-22,Chloe Rossi,NAS 2-Bay,Storage,South,2,568.16,405.33
+SO-132554,2025-08-04,Redwood Solutions,UltraBook 13,Laptops,North,8,11828.34,10958.01
+SO-120962,2024-02-24,Ion Solutions,NAS 2-Bay,Storage,Central,2,536.14,396.71
+SO-117343,2025-02-26,Redwood Industries,Docking Station,Accessories,North,8,144.37,76.78
+SO-130682,17/02/2025,Vertex Partners,View 27 QHD,Monitors,East,13,3933.74,2966.85
+SO-118676,2025-03-17,Meridian Industries,Range Extender,Networking,North,9,597.6,463.73
+SO-147102,2024-05-26,Keystone Group,View 27 QHD,Monitors,Central,16,4460.02,3492.94
+SO-102869,2025-10-15,Pinnacle Solutions,Mesh Kit 3,Networking,East,7,1624.57,1210.26
+SO-104167,2024-02-26,Meridian Industries,NAS 4-Bay,Storage,North,15,4701.56,3235.36
+SO-125015,2026-11-10,Cedar Labs,NAS 2-Bay,Storage,West,5,994.68,1012.69
+SO-131629,2025-11-30,Juniper Systems,View 27 QHD,Monitors,North,12,3446.14,2733.4
+SO-103068,2026-09-06,Vertex Systems,USB-C Hub,Accessories,Central,17,N/A,207.19
+SO-111939,2026-06-09,Keystone Retail,Backup Cloud,Software,West,4,897.31,372.21
+SO-139153,2024-11-30,Keystone Retail,NAS 2-Bay,Storage,Central,4,,817.9
+SO-110699,2025-09-29,Lumen Group,NAS 2-Bay,Storage,South,4,1111.33,744.27
+SO-112177,31/07/2026,Keystone Systems,Portable 15,Monitors,Central,8,2470.0,1770.36
+SO-128878,2026-07-28,Vertex Traders,NAS 2-Bay,Storage,East,7,2082.3,1475.09
+SO-114142,2026-11-02,Delta Partners,SSD 2TB,Storage,Central,21,2128.84,1736.93
+SO-142044,2026-11-24,Maya Smith,UltraBook 13,Laptops,NORTH,1,1344.49,1314.81
+SO-105535,2025-12-07,Summit Industries,WiFi Router AX,Networking,East,6,1132.73,917.64
+SO-144699,2025-03-19,Redwood Solutions,USB Drive 256GB,Storage,North,2,619.65,544.69
+SO-101224,2026-05-23,Meridian Partners,Portable 15,Monitors,South,3,,692.36
+SO-134195,2024-11-05,Mateo Rossi,Mesh Kit 3,Networking,West,3,693.25,522.75
+SO-117098,2025-11-27,Nora Iyer,Portable SSD 1TB,Storage,Central,1,147.51,117.69
+SO-112075,2026-01-28,Ethan Kumar,Headset Pro,Accessories,West,1,31.61,20.36
+SO-139987,2025-07-04,Pinnacle Retail,EcoBook Air,Laptops,Central ,4,,5239.02
+SO-108149,2025-12-04,Ivy Rossi,NAS 2-Bay,Storage,North,3,938.07,603.38
+SO-124703,2025-09-21,Summit Industries,View 27 QHD,Monitors,East,7,1813.78,1567.99
+SO-130142,2026-06-05,Granite Labs,EcoBook Air,Laptops,North,10,15591.24,13646.66
+SO-133351,2024-04-22,Lumen Group,View 24 FHD,Monitors,East,8,1681.92,1151.3
+SO-146447,2026-09-16,Ion Solutions,NAS 2-Bay,Storage,Central,5,1210.94,1040.61
+SO-111799,2026-04-12,Ravi Garcia,NAS 2-Bay,Storage,South,2,572.16,398.26
+SO-112935,2026-09-07,Northstar Group,Project Planner,Software,,8,1037.21,433.43
+SO-109887,2024-03-23,Maya Silva,NAS 2-Bay,Storage,North,1,290.55,204.2
+SO-101895,2026-08-23,Redwood Retail,NAS 2-Bay,Storage,North,15,4432.84,3049.63
+SO-116553,2024-07-10,Meridian Industries,Office Suite,Software,North,16,11457.4,4083.21
+SO-115869,2025-02-25,Meridian Industries,NAS 2-Bay,Storage,North,9,2904.41,1788.47
+SO-137692,2025-07-09,Orbit Traders,Laptop Sleeve,Accessories,West,7,502.92,282.5
+SO-110535,2025-04-07,Emma Shah,NAS 2-Bay,Storage,North,1,271.15,199.6
+SO-103986,2026-11-15,Granite Solutions,USB-C Hub,Accessories,South,9,202.22,111.96
+SO-142375,2024-05-29,Delta Industries,Switch 24P,Networking,East,24,2543.84,2006.04
+SO-127094,2026-01-12,Meridian Industries,Range Extender,Networking,North,9,582.7,460.88
+SO-110838,2024-05-30,Nora Rossi,StudentBook,Laptops,South,2,2515.77,2160.26
+SO-144983,2026-01-06,Redwood Labs,View 27 QHD,Monitors,Central,2,589.86,438.5
+SO-132760,2025-11-25,Sofia Taylor,Design Studio,Software,North,1,176.98,49.6
+SO-100870,2026-04-17,Redwood Solutions,NAS 2-Bay,Storage,North,6,1865.96,1199.74
+SO-142288,2024-08-02,Juniper Systems,Dev Tools Pro,Software,West,8,2049.05,491.14
+SO-107111,2026-09-15,Quartz Group,NAS 2-Bay,Storage,south,3,776.55,614.03
+SO-108733,2025-04-23,Leah Wilson,Access Point,Networking,West,1,189.56,142.69
+SO-125586,2026-03-06,Lumen Industries,UltraBook 13,Laptops,North,5,7488.69,6869.86
+SO-115722,2025-11-01,Orbit Group,Dev Tools Pro,Software,Central,11,2714.78,685.48
+SO-138491,2026-08-16,Sofia Patel,NAS 2-Bay,Storage,,3,822.73,598.19
+SO-129476,2026-03-31,Ion Retail,NAS 2-Bay,Storage,North,1,306.57,201.14
+SO-111780,2025-12-29,Ion Solutions,NAS 2-Bay,Storage,South,9,2592.68,1814.46
+SO-140524,2026-06-22,Quartz Labs,Dev Tools Pro,Software,South,5,1157.43,303.98
+SO-137111,2026-09-03,Apex Group,USB-C Hub,Accessories,Central,14,350.54,172.8
+SO-136391,2024-03-04,Pinnacle Retail,NAS 2-Bay,Storage,South,24,7241.2,4669.21
+SO-116662,2026-08-30,Orbit Partners,NAS 2-Bay,Storage,North,5,1574.99,1037.33
+SO-123501,2026-06-05,Granite Labs,NAS 2-Bay,Storage,North,15,4286.37,2969.42
+SO-129593,2024-11-22,Isla Khan,Laptop Sleeve,Accessories,West,2,133.29,85.41
+SO-120078,2026-08-16,Sofia Patel,NAS 2-Bay,Storage,South,1,292.7,199.29
+SO-131193,2026-11-17,Meridian Group,Portable 15,Monitors,Central,2,542.5,450.81
+SO-108794,2025-03-21,Maya Lopez,Docking Station,Accessories,North,3,52.75,28.25
+SO-110474,2024-12-19,Delta Solutions,Office Suite,Software,Central,5,3813.13,1250.34
+SO-118997,2026-01-16,Summit Solutions,USB-C Hub,Accessories,West,4,101.56,49.38
+SO-111859,2025-03-23,Aarav Nair,Webcam HD,Accessories,North,1,63.9,35.69
+SO-102769,2026-06-09,Bluewave Group,Design Studio,Software,North,11,1941.75,539.38
+SO-141537,2026-06-09,Bluewave Group,Dev Tools Pro,Software,North,3,756.02,172.88
+SO-143420,2026-06-05,Granite Labs,USB-C Hub,Accessories,North,19,508.61,231.83
+SO-119724,2026-06-05,Granite Labs,Mech Keyboard,Accessories,North,8,N/A,393.82
+SO-111276,2025-02-04,Apex Labs,Access Point,Networking,South ,10,1728.02,
+SO-119255,2025-08-12,Meridian Industries,NAS 2-Bay,Storage,North,9,2691.94,1810.58
+SO-116649,2026-06-05,Granite Labs,Wireless Mouse,Accessories,North,17,612.02,306.13
+SO-130932,2025-10-08,Apex Group,Laptop Sleeve,Accessories,South,4,268.91,171.77
+SO-105128,2024-02-22,Apex Group,View 27 QHD,Monitors,East,3,768.5,669.19
+SO-124049,2025-09-11,Quartz Labs,Mesh Kit 3,Networking,South,5,1160.94,871.93
+SO-137672,2025-12-08,Delta Partners,Range Extender,Networking,Central,8,575.45,408.17
+SO-147524,2026-10-02,Nora Iyer,Laptop Sleeve,Accessories,Central,1,58.19,40.51
+SO-124473,16/07/2026,Pinnacle Retail,View 27 QHD,Monitors,South,21,4916.36,4762.18
+SO-116761,2026-08-21,Quartz Group,Portable SSD 1TB,Storage,South,3,443.46,355.59
+SO-132709,2026-08-07,,Portable 15,Monitors,Central,3,859.05,673.81
+SO-125299,2026-08-10,Meridian Industries,View 27 QHD,Monitors,North,6,1748.6,1275.22
+SO-142400,2026-09-07,Cedar Traders,USB-C Hub,Accessories,North,4,93.84,47.28
+SO-127695,2026-08-02,Juniper Solutions,USB Drive 256GB,Storage,North,22,,6006.15
+SO-128631,2024-10-18,Meridian Industries,Range Extender,Networking,North,3,204.37,152.46
+SO-114699,2026-09-30,Meridian Industries,NAS 2-Bay,Storage,North,3,-826.62,617.44
+SO-140857,2024-02-21,Pinnacle Retail,StudentBook,Laptops,South ,20,26172.2,22060.26
+SO-149955,2026-06-10,Nora Khan,WiFi Router AX,Networking,North,1,216.98,157.46
+SO-122833,2026-02-09,Quartz Systems,USB Drive 256GB,Storage,East,13,4183.67,3445.65
+SO-141459,2026-11-10,Ivy Rossi,Webcam HD,Accessories,North,1,60.86,35.49
+SO-123533,2026-09-25,Meridian Retail,CurveWide 34,Monitors,South,6,1703.08,
+SO-133529,2025-09-18,Apex Traders,Mesh Kit 3,Networking,East,6,1391.65,1093.72
+SO-124852,2025-09-06,Maya Iyer,Dev Tools Pro,Software,West,3,756.21,184.5
+SO-112465,2025-03-15,Orbit Retail,Laptop Sleeve,Accessories,North,6,392.81,252.0
+SO-110232,2025-12-05,Delta Partners,UltraBook 13,Laptops,Central,21,32478.08,28604.73
+SO-114417,2025-06-09,Granite Traders,View 27 QHD,Monitors,Central,8,2241.04,1748.56
+SO-119964,2026-11-18,Meridian Labs,Docking Station,Accessories,East,24,369.06,230.0
+SO-109306,2025-08-28,Meridian Group,NAS 2-Bay,Storage,North,2,558.48,393.2
+SO-143501,2025-11-23,Granite Labs,Headset Pro,Accessories,East,8,,159.68
+SO-138426,2026-11-03,Meridian Industries,NAS 2-Bay,Storage,North,20,5711.21,4086.88
+SO-145682,2024-08-15,Apex Group,SSD 2TB,Storage,East,1,95.69,82.68
+SO-138759,2026-08-21,Redwood Systems,Wireless Mouse,Accessories,West,12,250.18,215.85
+SO-102411,2025-02-20,Apex Group,NAS 2-Bay,Storage,,3,855.38,611.45
+SO-117231,2026-03-07,Fusion Retail,WorkStation Z,Laptops,East,23,30444.29,23783.31
+SO-143283,2026-02-09,Lumen Labs,Portable SSD 1TB,Storage,South,4,607.03,467.12
+SO-112510,2025-07-31,Zara Khan,Wireless Mouse,Accessories,East,2,60.03,36.16
+SO-142697,2025-01-02,Maya Kumar,Docking Station,Accessories,Central,3,51.48,27.38
+SO-108497,2026-03-10,Isla Patel,Webcam HD,Accessories,South,2,138.43,71.06
+SO-146164,2025-12-19,Meridian Industries,Portable 15,Monitors,North,12,3351.48,2748.11
+SO-107442,2024-12-23,Meridian Industries,Range Extender,Networking,North,15,,763.3
+SO-126056,2026-08-25,Aarav Silva,USB-C Hub,Accessories,North,1,,12.43
+SO-124292,2026-06-08,Cedar Retail,NAS 2-Bay,Storage,SOUTH,10,2701.64,2046.9
+SO-148095,2025-08-29,Chloe Kumar,Backup Cloud,Software,East,3,879.44,281.99
+SO-126282,2026-11-16,Kabir Brown,Laptop Sleeve,Accessories,South,3,177.06,123.72
+SO-135540,2026-05-15,Summit Retail,Docking Station,Accessories,Central,3,53.25,29.74
+SO-141641,27/12/2024,Vertex Traders,NAS 2-Bay,Storage,East,4,1148.38,808.39
+SO-112444,2026-08-17,Quartz Group,USB Drive 256GB,Storage,East,4,1426.43,1095.79
+SO-105352,2026-07-17,Keystone Labs,Range Extender,Networking,Central,1,76.32,49.74
+SO-107535,2026-03-28,Juniper Traders,GamerPro 17,Laptops,North,12,17533.71,15915.64
+SO-138871,02/05/2025,Juniper Traders,StudentBook,Laptops,North,4,4893.28,4506.63
+SO-130439,2024-06-06,Delta Solutions,NAS 2-Bay,Storage,West,4,1258.02,795.81
+SO-114414,2026-04-12,Fusion Retail,NAS 2-Bay,Storage,,7,,1416.96
+SO-104976,2026-07-16,Anaya Rossi,NAS 2-Bay,Storage,Central,1,273.63,194.8
+SO-124290,2024-08-01,Vertex Solutions,View 27 QHD,Monitors,East,9,2584.39,2042.99
+SO-136876,2025-06-14,Evergreen Group,SSD 2TB,Storage,North,3,296.98,246.58
+SO-107450,2026-05-27,Ivy Rossi,Laptop Sleeve,Accessories,North,1,71.62,43.16
+SO-105211,2026-08-03,Orbit Partners,NAS 2-Bay,Storage,Central,3,800.7,609.32
+SO-148677,2026-10-05,Lucas Mehta,NAS 2-Bay,Storage,South,2,575.16,403.15
+SO-139551,2026-10-16,Vertex Solutions,Docking Station,Accessories,East,3,51.07,28.24
+SO-127480,2026-10-18,Summit Group,NAS 2-Bay,Storage,East,24,6145.02,4569.13
+SO-125608,2025-01-11,Ion Solutions,View 27 QHD,Monitors,Central,4,1073.16,888.19
+SO-111971,2024-07-10,Ivy Rossi,Mech Keyboard,Accessories,North,3,249.22,153.71
+SO-100401,2025-08-26,Meridian Industries,Mesh Kit 3,Networking,North,16,3272.14,2805.97
+SO-128652,2024-04-15,Bluewave Industries,USB Drive 256GB,Storage,South,6,1889.97,1615.96
+SO-114996,2025-10-21,Meridian Industries,Webcam HD,Accessories,North ,24,1543.77,878.65
+SO-137930,2026-10-18,Redwood Industries,UltraBook 13,Laptops,North,14,19475.01,18995.55
+SO-139441,2031-01-15,Leah Smith,Range Extender,Networking,South,1,71.35,49.39
+SO-115705,2025-09-30,Mateo Garcia,CurveWide 34,Monitors,North,2,653.0,469.14
+SO-104898,2026-11-24,Redwood Traders,NAS 2-Bay,Storage,South,13,3371.83,2605.51
+SO-126360,2024-10-04,Meridian Industries,GamerPro 17,Laptops,North,4,5712.45,5173.28
+SO-127085,2024-03-15,Fusion Industries,USB Drive 256GB,Storage,East,13,4436.74,3577.66
+SO-128240,2026-05-14,Redwood Partners,Range Extender,Networking,North,21,1591.65,1024.48
+SO-100089,2025-11-06,,StudentBook,Laptops,North,5,6051.23,5742.89
+SO-101951,2026-09-14,Juniper Retail,Portable 15,Monitors,South,8,2427.54,1850.61
+SO-118290,2025-04-05,Lumen Industries,Range Extender,Networking,North,9,676.43,448.78
+SO-108203,2026-10-05,Keystone Partners,Wireless Mouse,Accessories,East,8,222.58,147.55
+SO-120731,2025-09-14,Vertex Group,Webcam HD,Accessories,South,20,1322.65,756.62
+SO-108776,2026-04-21,Quartz Systems,Portable 15,Monitors,Central,1,298.32,222.61
+SO-132163,2026-10-05,Pinnacle Group,NAS 2-Bay,Storage,North,23,6598.2,4599.22
+SO-103302,2026-08-23,Redwood Retail,USB Drive 256GB,Storage,North,17,5903.58,4673.42
+SO-139298,26/03/2025,Apex Labs,USB-C Hub,Accessories,Central,9,224.78,110.83
+SO-109298,2024-07-10,Meridian Industries,Laptop Sleeve,Accessories,North,22,1573.96,938.47
+SO-148957,2026-01-21,Juniper Traders,Dev Tools Pro,Software,West,22,5321.43,1390.43
+SO-141562,2026-08-09,Evergreen Traders,Dev Tools Pro,Software,East,7,,427.17
+SO-112376,2026-06-21,Orbit Retail,Range Extender,Networking,West,5,255.84,249.82
+SO-129536,2025-05-27,Evergreen Traders,View 27 QHD,Monitors,SOUTH,9,2252.47,1995.53
+SO-112634,2026-11-15,Arjun Khan,USB Drive 256GB,Storage,South,2,562.99,545.84
+SO-110366,2026-05-07,Meridian Industries,Range Extender,Networking,North,2,128.26,98.41
+SO-149968,2026-08-21,Mateo Rossi,Mech Keyboard,Accessories,West,2,136.35,98.4
+SO-124644,2026-09-03,Isla Smith,View 27 QHD,Monitors,East,2,534.36,450.08
+SO-126754,2026-02-16,Orbit Retail,USB-C Hub,Accessories,West,9,225.26,112.15
+SO-118185,2026-08-02,Juniper Solutions,Backup Cloud,Software,North,18,5409.2,1654.31
+SO-132101,2026-03-03,Maya Kumar,WorkStation Z,Laptops,Central,2,2676.27,2043.96
+SO-131078,2025-01-31,Pinnacle Retail,View 27 QHD,Monitors,South,3,834.79,666.81
+SO-114661,2026-03-27,Meridian Traders,GamerPro 17,Laptops,North,18,26067.72,23227.48
+SO-141928,2026-06-09,Bluewave Group,Range Extender,Networking,North,17,1200.9,832.66
+SO-128880,2026-03-20,Granite Solutions,NAS 2-Bay,Storage,West,23,5258.32,4789.65
+SO-118322,2026-08-07,Redwood Solutions,Mech Keyboard,Accessories,North,3,256.55,149.52
+SO-101976,2024-01-28,Pinnacle Retail,NAS 2-Bay,Storage,South,4,1182.51,809.33
+SO-123579,2025-10-15,Omar Chen,View 27 QHD,Monitors,West,2,514.29,449.57
+SO-117476,2024-12-16,Apex Group,CurveWide 34,Monitors,South,8,2775.74,1836.15
+SO-124434,17/12/2024,Vertex Partners,Wireless Mouse,Accessories,East,14,433.92,263.22
+SO-140524,2026-06-22,Quartz Labs,Dev Tools Pro,Software,South,5,1157.43,303.98
+SO-116556,2026-09-21,Chloe Kumar,UltraBook 13,Laptops,North,1,1393.1,1351.03
+SO-133394,2025-05-01,Noah Rossi,Portable SSD 1TB,Storage,North,2,284.71,227.23
+SO-100091,2024-05-23,Delta Industries,Wireless Mouse,Accessories,West,6,203.88,109.55
+SO-107209,2025-09-17,Meridian Industries,Range Extender,Networking,North,15,1065.57,757.53
+SO-101224,2026-05-23,Meridian Partners,Portable 15,Monitors,South,3,,692.36
+SO-134833,2025-06-09,Juniper Traders,NAS 2-Bay,Storage,West,19,5647.69,3816.21
+SO-145230,2026-07-09,Meridian Industries,StudentBook,Laptops,North ,18,23633.08,19154.5
+SO-149740,2025-03-25,Keystone Group,Range Extender,Networking,Central,12,941.81,618.75
+SO-108658,2026-04-08,Cedar Retail,Portable SSD 1TB,Storage,North,13,1976.67,1561.24
+SO-129696,2025-12-23,Evergreen Solutions,Dev Tools Pro,Software,East,4,1036.61,242.77
+SO-128192,2025-12-04,Keystone Solutions,View 27 QHD,Monitors,Central,unknown,2000.7,1820.96
+SO-142496,2025-12-06,Evergreen Retail,Laptop Sleeve,Accessories,North,3,207.56,128.18
+SO-113265,2024-05-08,Lumen Systems,Range Extender,Networking,East,5,351.71,251.78
+SO-136357,2024-12-18,Meridian Partners,Portable 15,Monitors,South,9,2747.6,2027.36
+SO-111047,2025-01-23,Anaya Garcia,Dev Tools Pro,Software,West,2,543.02,122.16
+SO-112376,2026-06-21,Orbit Retail,Range Extender,Networking,West,5,255.84,249.82
+SO-140432,2025-10-22,Summit Retail,NAS 2-Bay,Storage,Central,14,4150.25,2840.5
+SO-132919,2025-05-19,Mateo Taylor,Docking Station,Accessories,North,2,34.38,18.82
+SO-113604,2025-08-03,Pinnacle Retail,CurveWide 34,Monitors,West,9,3014.64,2122.66
+SO-142287,2025-08-15,Kabir Nair,Range Extender,Networking,south,2,140.11,100.12
+SO-117093,2026-08-04,Fusion Partners,Laptop Sleeve,Accessories,North,4,274.3,164.29
+SO-113926,2026-04-23,Isla Chen,View 27 QHD,Monitors,North,1,267.57,233.29
+SO-129591,2026-09-11,Vertex Systems,NAS 2-Bay,Storage,North,7,2009.91,1425.55
+SO-112935,2026-09-07,Northstar Group,Project Planner,Software,,8,1037.21,433.43
+SO-131231,2025-12-01,Pinnacle Retail,Backup Cloud,Software,South,3,876.17,277.49
+SO-113305,2025-06-05,Meridian Industries,Design Studio,Software,North,12,,589.37
+SO-110998,2026-08-08,Northstar Solutions,Project Planner,Software,North,9,1329.46,477.25
+SO-101464,2026-04-08,Cedar Retail,Wireless Mouse,Accessories,North,16,490.55,291.08
+SO-138865,2025-08-01,Cedar Partners,USB-C Hub,Accessories,Central,1,26.95,12.44
+SO-112095,2026-06-09,Bluewave Group,NAS 2-Bay,Storage,North,13,3637.56,2594.89
+SO-125108,2024-09-16,Apex Industries,Range Extender,Networking,South,8,601.78,406.42
+SO-134193,2026-10-27,Pinnacle Retail,UltraBook 13,Laptops,South,13,17533.78,17358.17

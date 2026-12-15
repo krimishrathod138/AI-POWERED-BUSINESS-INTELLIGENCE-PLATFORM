@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: 255 255 255;
+  --surface-2: 248 250 252;
+  --page: 243 245 250;
+  --line: 226 232 240;
+  --fg: 15 23 42;
+  --muted: 87 98 118; /* #576276: ≥ 4.5:1 on page, surface and surface-2 (WCAG AA); #64748b was 4.36:1 on page */
+  color-scheme: light;
+}
+.dark {
+  --surface: 21 28 44;
+  --surface-2: 27 35 54;
+  --page: 12 17 29;
+  --line: 44 54 76;
+  --fg: 230 235 245;
+  --muted: 148 160 184;
+  color-scheme: dark;
+}
+
+html, body, #root { height: 100%; }
+body { @apply bg-page text-fg font-sans antialiased; }
+
+@layer components {
+  .card { @apply bg-surface border border-line rounded-xl shadow-card; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500/60; }
+  .btn-primary { @apply btn bg-indigo-600 text-white hover:bg-indigo-500; }
+  .btn-secondary { @apply btn bg-surface border border-line text-fg hover:bg-surface2; }
+  .btn-ghost { @apply btn text-muted hover:text-fg hover:bg-surface2; }
+  .btn-danger { @apply btn bg-red-600 text-white hover:bg-red-500; }
+  .input { @apply w-full rounded-lg border border-line bg-surface px-3 py-2 text-sm text-fg placeholder:text-muted/70 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 focus:border-indigo-500; }
+  .label { @apply block text-xs font-medium text-muted mb-1; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium; }
+  .table-cell { @apply px-3 py-2 text-sm whitespace-nowrap; }
+  .num { font-variant-numeric: tabular-nums; }
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: rgb(var(--line)); border-radius: 8px; border: 2px solid transparent; background-clip: content-box; }
+.prose-answer p { margin: 0.35rem 0; }
+.prose-answer strong { font-weight: 600; }
