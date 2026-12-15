@@ -28,7 +28,7 @@ ENV STORAGE_DIR=/storage
 EXPOSE 8000
 
 HEALTHCHECK --interval=15s --timeout=5s --start-period=20s --retries=5 \
-    CMD curl -fsS http://localhost:8000/api/health || exit 1
+    CMD curl -fsS http://127.0.0.1:8000/api/health || exit 1
 
 # Apply migrations, then serve. --proxy-headers: trust X-Forwarded-For from the nginx container only
 # (the API port is not published outside the compose network).
